@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smit Velani's Master Analyzer</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap');
+  :root {
+    --bg: #080b12; --surface: #0d1220; --surface2: #121929;
+    --border: #1e2d45; --accent: #00e5ff; --accent2: #ff4d6d;
+    --accent3: #a8ff3e; --accent4: #7b5ea7;
+    --text: #c8d8f0; --text-dim: #4a6280; --text-bright: #eaf4ff;
+    --glow: rgba(0,229,255,0.15);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:'Syne',sans-serif; min-height:100vh; overflow-x:hidden; }
+  body::before {
+    content:''; position:fixed; inset:0;
+    background-image: linear-gradient(rgba(0,229,255,0.03) 1px,transparent 1px), linear-gradient(90deg,rgba(0,229,255,0.03) 1px,transparent 1px);
+    background-size:40px 40px; pointer-events:none; z-index:0;
+  }
+  .app { position:relative; z-index:1; padding:24px; max-width:1400px; margin:0 auto; }
+  header { display:flex; align-items:center; justify-content:space-between; margin-bottom:32px; padding-bottom:20px; border-bottom:1px solid var(--border); }
+  .logo { display:flex; align-items:center; gap:12px; }
+  .logo-icon { width:36px; height:36px; border:2px solid var(--accent); border-radius:8px; display:flex; align-items:center; justify-content:center; position:relative; box-shadow:0 0 16px var(--glow); }
+  .logo-icon::after { content:''; width:16px; height:16px; background:var(--accent); border-radius:3px; animation:pulse 2s ease-in-out infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:0.5;transform:scale(0.8);} }
+  .logo-text { font-size:22px; font-weight:800; color:var(--text-bright); letter-spacing:-0.5px; }
+  .logo-text span { color:var(--accent); }
+  .header-meta { display:flex; gap:24px; align-items:center; }
+  .live-badge { display:flex; align-items:center; gap:6px; font-family:'Space Mono',monospace; font-size:11px; color:var(--accent3); padding:4px 10px; border:1px solid var(--accent3); border-radius:20px; }
+  .live-dot { width:6px; height:6px; background:var(--accent3); border-radius:50%; animation:pulse 1s ease-in-out infinite; }
+  .date-display { font-family:'Space Mono',monospace; font-size:11px; color:var(--text-dim); }
+  .dataset-tabs { display:flex; gap:8px; margin-bottom:24px; flex-wrap:wrap; }
+  .tab { padding:8px 18px; border:1px solid var(--border); border-radius:6px; background:var(--surface); color:var(--text-dim); font-family:'Space Mono',monospace; font-size:12px; cursor:pointer; transition:all 0.2s; }
+  .tab:hover { border-color:var(--accent); color:var(--accent); }
+  .tab.active { background:var(--accent); color:var(--bg); border-color:var(--accent); font-weight:700; box-shadow:0 0 20px var(--glow); }
+  .kpi-row { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:24px; }
+  .kpi-card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:20px; position:relative; overflow:hidden; transition:border-color 0.2s; }
+  .kpi-card::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; }
+  .kpi-card:nth-child(1)::before { background:var(--accent); }
+  .kpi-card:nth-child(2)::before { background:var(--accent2); }
+  .kpi-card:nth-child(3)::before { background:var(--accent3); }
+  .kpi-card:nth-child(4)::before { background:var(--accent4); }
+  .kpi-card:hover { border-color:var(--accent); }
+  .kpi-label { font-size:11px; color:var(--text-dim); letter-spacing:1px; text-transform:uppercase; margin-bottom:10px; font-family:'Space Mono',monospace; }
+  .kpi-value { font-size:28px; font-weight:800; color:var(--text-bright); line-height:1; margin-bottom:6px; }
+  .kpi-delta { font-size:12px; font-family:'Space Mono',monospace; }
+  .kpi-delta.pos { color:var(--accent3); } .kpi-delta.neg { color:var(--accent2); }
+  .charts-grid { display:grid; grid-template-columns:2fr 1fr; grid-template-rows:auto auto; gap:16px; margin-bottom:24px; }
+  .chart-card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:24px; transition:border-color 0.2s; }
+  .chart-card:hover { border-color:rgba(0,229,255,0.3); }
+  .chart-card.tall { grid-row:span 2; }
+  .chart-header { display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:20px; }
+  .chart-title { font-size:14px; font-weight:600; color:var(--text-bright); }
+  .chart-subtitle { font-size:11px; color:var(--text-dim); font-family:'Space Mono',monospace; margin-top:3px; }
+  .chart-controls { display:flex; gap:8px; }
+  .ctrl-btn { padding:4px 10px; font-size:10px; border:1px solid var(--border); border-radius:4px; background:transparent; color:var(--text-dim); cursor:pointer; font-family:'Space Mono',monospace; transition:all 0.15s; }
+  .ctrl-btn:hover, .ctrl-btn.active { border-color:var(--accent); color:var(--accent); }
+  svg text { font-family:'Space Mono',monospace; }
+  .bottom-row { display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; }
+  .tooltip { position:fixed; display:none; background:var(--surface2); border:1px solid var(--accent); border-radius:8px; padding:10px 14px; font-family:'Space Mono',monospace; font-size:11px; color:var(--text-bright); pointer-events:none; z-index:999; box-shadow:0 0 20px var(--glow); max-width:220px; }
+  .tooltip strong { color:var(--accent); display:block; margin-bottom:4px; }
+  ::-webkit-scrollbar { width:4px; } ::-webkit-scrollbar-track { background:var(--bg); } ::-webkit-scrollbar-thumb { background:var(--border); border-radius:2px; }
+  .sparkline-row { display:flex; align-items:center; gap:8px; }
+  .spark-label { font-size:11px; color:var(--text-dim); font-family:'Space Mono',monospace; min-width:90px; }
+  .spark-bar { height:4px; background:var(--accent); border-radius:2px; transition:width 0.8s cubic-bezier(.4,0,.2,1); }
+  .spark-val { font-size:11px; color:var(--text-bright); font-family:'Space Mono',monospace; min-width:50px; text-align:right; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; }
+  .legend-item { display:flex; align-items:center; gap:6px; font-size:11px; color:var(--text-dim); font-family:'Space Mono',monospace; }
+  .legend-dot { width:8px; height:8px; border-radius:50%; }
+  @keyframes fadeInUp { from{opacity:0;transform:translateY(20px);} to{opacity:1;transform:translateY(0);} }
+  .chart-card { animation:fadeInUp 0.5s ease both; }
+  .chart-card:nth-child(1){animation-delay:0.05s;} .chart-card:nth-child(2){animation-delay:0.1s;} .chart-card:nth-child(3){animation-delay:0.15s;} .chart-card:nth-child(4){animation-delay:0.2s;}
+  .kpi-card { animation:fadeInUp 0.4s ease both; }
+  .kpi-card:nth-child(1){animation-delay:0s;} .kpi-card:nth-child(2){animation-delay:0.05s;} .kpi-card:nth-child(3){animation-delay:0.1s;} .kpi-card:nth-child(4){animation-delay:0.15s;}
+  .loading { display:flex; align-items:center; justify-content:center; height:200px; color:var(--text-dim); font-family:'Space Mono',monospace; font-size:13px; }
+  .loading::after { content:''; width:16px; height:16px; border:2px solid var(--accent); border-top-color:transparent; border-radius:50%; animation:spin 0.8s linear infinite; margin-left:10px; }
+  @keyframes spin { to{transform:rotate(360deg);} }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="logo">
+      <div class="logo-icon"></div>
+      <div class="logo-text">Smit Velani's <span>Master Analyzer</span></div>
+    </div>
+    <div class="header-meta">
+      <div class="live-badge"><div class="live-dot"></div>LIVE CSV DATA</div>
+      <div class="date-display" id="dateDisplay"></div>
+    </div>
+  </header>
+
+  <div class="dataset-tabs">
+    <button class="tab active" onclick="switchDataset('ecommerce',this)">🛒 E-Commerce</button>
+    <button class="tab" onclick="switchDataset('climate',this)">🌍 Climate</button>
+    <button class="tab" onclick="switchDataset('stocks',this)">📈 Stock Market</button>
+  </div>
+
+  <div class="kpi-row" id="kpiRow"><div class="loading">Loading CSV data</div></div>
+
+  <div class="charts-grid">
+    <div class="chart-card" id="lineCard">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title" id="lineTitle">Loading...</div>
+          <div class="chart-subtitle" id="lineSub"></div>
+        </div>
+        <div class="chart-controls">
+          <button class="ctrl-btn active" onclick="setLineMode('line',this)">LINE</button>
+          <button class="ctrl-btn" onclick="setLineMode('area',this)">AREA</button>
+          <button class="ctrl-btn" onclick="setLineMode('bar',this)">BAR</button>
+        </div>
+      </div>
+      <svg id="lineChart"></svg>
+    </div>
+    <div class="chart-card tall" id="distCard">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title" id="distTitle">Distribution</div>
+          <div class="chart-subtitle" id="distSub">Loading...</div>
+        </div>
+      </div>
+      <svg id="donutChart"></svg>
+      <div class="legend" id="donutLegend" style="margin-top:16px;"></div>
+    </div>
+    <div class="chart-card" id="scatterCard">
+      <div class="chart-header">
+        <div>
+          <div class="chart-title" id="scatterTitle">Correlation</div>
+          <div class="chart-subtitle" id="scatterSub">Loading...</div>
+        </div>
+      </div>
+      <svg id="scatterChart"></svg>
+    </div>
+  </div>
+
+  <div class="bottom-row">
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title" id="heatTitle">Heatmap</div><div class="chart-subtitle" id="heatSub"></div></div></div>
+      <svg id="heatmap"></svg>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title" id="horizTitle">Top Items</div><div class="chart-subtitle">Ranked</div></div></div>
+      <svg id="horizBar"></svg>
+    </div>
+    <div class="chart-card">
+      <div class="chart-header"><div><div class="chart-title">Performance Index</div><div class="chart-subtitle">Live metrics</div></div></div>
+      <div id="sparklines" style="margin-top:8px;display:flex;flex-direction:column;gap:14px;"></div>
+    </div>
+  </div>
+</div>
+<div class="tooltip" id="tooltip"></div>
+
+<script>
+const COLORS = ['#00e5ff','#ff4d6d','#a8ff3e','#7b5ea7','#f4a261','#e9c46a','#2a9d8f','#e76f51'];
+let currentDataset = 'ecommerce';
+let lineMode = 'line';
+let LIVE_DATA = {};
+
+const tip = document.getElementById('tooltip');
+function showTip(e,title,lines){ tip.style.display='block'; tip.innerHTML=`<strong>${title}</strong>${lines.map(l=>`<div>${l}</div>`).join('')}`; tip.style.left=(e.clientX+14)+'px'; tip.style.top=(e.clientY-10)+'px'; }
+function hideTip(){ tip.style.display='none'; }
+document.addEventListener('mousemove',e=>{ if(tip.style.display==='block'){ tip.style.left=(e.clientX+14)+'px'; tip.style.top=(e.clientY-10)+'px'; }});
+
+function parseCSV(text) {
+  const lines = text.trim().split('\n');
+  const headers = lines[0].replace(/\r/g,'').split(',');
+  return lines.slice(1).map(line => {
+    const vals = line.replace(/\r/g,'').split(',');
+    const obj = {};
+    headers.forEach((h,i) => obj[h.trim()] = vals[i]?.trim());
+    return obj;
+  });
+}
+
+async function loadAllData() {
+  try {
+    const [ecoText, climText, stkText] = await Promise.all([
+      fetch('data/ecommerce_orders.csv').then(r=>r.text()),
+      fetch('data/climate_readings.csv').then(r=>r.text()),
+      fetch('data/stock_prices.csv').then(r=>r.text()),
+    ]);
+    LIVE_DATA.ecommerce = parseCSV(ecoText);
+    LIVE_DATA.climate   = parseCSV(climText);
+    LIVE_DATA.stocks    = parseCSV(stkText);
+    processAndRender();
+  } catch(e) {
+    document.getElementById('kpiRow').innerHTML = `<div style="color:#ff4d6d;font-family:monospace;padding:20px;">⚠️ Error loading CSV. Make sure you are using Live Server!</div>`;
+  }
+}
+
+function processEcommerce(data) {
+  const totalRev    = data.reduce((s,r)=>s+parseFloat(r.total_revenue_usd||0),0);
+  const totalOrders = data.length;
+  const avgOrder    = totalRev/totalOrders;
+  const avgReview   = data.reduce((s,r)=>s+parseFloat(r.review_score||0),0)/totalOrders;
+
+  // FIX: CSV has boolean True/False not string 'True'
+  const repeatPct = data.filter(r => String(r.is_repeat_customer).toLowerCase() === 'true').length / totalOrders * 100;
+
+  const monthOrder  = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const monthlyRev  = {}; monthOrder.forEach(m=>monthlyRev[m]=0);
+  data.forEach(r=>{ if(monthlyRev[r.month]!==undefined) monthlyRev[r.month]+=parseFloat(r.total_revenue_usd||0); });
+  const monthVals = monthOrder.map(m=>Math.round(monthlyRev[m]/1000));
+
+  const catRev = {}; data.forEach(r=>{ catRev[r.category]=(catRev[r.category]||0)+parseFloat(r.total_revenue_usd||0); });
+  const catTotal = Object.values(catRev).reduce((a,b)=>a+b,0);
+  const catSlices = Object.entries(catRev).sort((a,b)=>b[1]-a[1]).map(([k,v],i)=>({ label:k, value:Math.round(v/catTotal*100), color:COLORS[i] }));
+
+  const prodRev = {}; data.forEach(r=>{ prodRev[r.product]=(prodRev[r.product]||0)+parseFloat(r.total_revenue_usd||0); });
+  const maxProdRev = Math.max(...Object.values(prodRev)) || 1;
+  const topProds = Object.entries(prodRev).sort((a,b)=>b[1]-a[1]).slice(0,6).map(([k,v])=>({ label:k.length>14?k.slice(0,14)+'…':k, val:Math.round(v/maxProdRev*100) }));
+
+  const cityData = {}; data.forEach(r=>{ if(!cityData[r.city]) cityData[r.city]={rev:0,count:0}; cityData[r.city].rev+=parseFloat(r.total_revenue_usd||0); cityData[r.city].count++; });
+  const scatterPts = Object.entries(cityData).sort((a,b)=>b[1].rev-a[1].rev).slice(0,8).map(([city,d])=>({ x:Math.round(d.rev/d.count), y:parseFloat((d.rev/totalRev*100).toFixed(1)), r:Math.round(d.count/3), label:city }));
+
+  // FIX: date format is DD-MM-YYYY, parse correctly
+  const dowGrid = Array.from({length:7},()=>Array(12).fill(0));
+  data.forEach(r=>{
+    const parts = r.order_date.split('-');
+    if(parts.length===3){
+      const d = new Date(`${parts[2]}-${parts[1]}-${parts[0]}`);
+      if(!isNaN(d)){ dowGrid[d.getDay()][d.getMonth()]++; }
+    }
+  });
+
+  return {
+    kpis:[
+      {label:'Total Revenue',    value:`$${(totalRev/1e6).toFixed(2)}M`, delta:`${totalOrders} orders`,      pos:true},
+      {label:'Total Orders',     value:totalOrders.toLocaleString(),       delta:`Avg $${avgOrder.toFixed(0)}`, pos:true},
+      {label:'Avg Review Score', value:avgReview.toFixed(1)+' / 5',        delta:'Customer rating',            pos:avgReview>=3.5},
+      {label:'Repeat Customers', value:repeatPct.toFixed(1)+'%',           delta:'of all customers',           pos:repeatPct>40},
+    ],
+    line:{ title:'Monthly Revenue (USD)', sub:'Live from ecommerce_orders.csv', labels:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], series:[{name:'Revenue $K',color:'#00e5ff',values:monthVals}] },
+    donut:{ title:'Revenue by Category', sub:`${data.length} orders · live data`, slices:catSlices },
+    scatter:{ title:'City Revenue vs Share', sub:'Bubble = order count', xLabel:'Avg Order ($)', yLabel:'Rev Share (%)', points:scatterPts },
+    heat:{ title:'Orders by Day & Month', sub:'Day of week × Month', days:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], data:()=>dowGrid },
+    horiz:{ title:'Top Products by Revenue', items:topProds },
+    sparks:[
+      {label:'Avg Order $',   val:Math.round(avgOrder),        max:500,  color:'#00e5ff'},
+      {label:'Review Score',  val:parseFloat(avgReview.toFixed(1)), max:5, color:'#a8ff3e'},
+      {label:'Repeat Cust%',  val:Math.round(repeatPct),       max:100,  color:'#7b5ea7'},
+      {label:'Delivered%',    val:Math.round(data.filter(r=>r.order_status==='Delivered').length/totalOrders*100), max:100, color:'#f4a261'},
+      {label:'Total Orders',  val:totalOrders,                  max:2000, color:'#ff4d6d'},
+    ]
+  };
+}
+
+function processClimate(data) {
+  const avgTemp = data.reduce((s,r)=>s+parseFloat(r.temperature_c||0),0)/data.length;
+  const avgCO2  = data.reduce((s,r)=>s+parseFloat(r.co2_ppm||0),0)/data.length;
+  const avgAQI  = data.reduce((s,r)=>s+parseFloat(r.aqi||0),0)/data.length;
+  const avgHum  = data.reduce((s,r)=>s+parseFloat(r.humidity_pct||0),0)/data.length;
+
+  const cityTemp={}; data.forEach(r=>{ if(!cityTemp[r.city]) cityTemp[r.city]={sum:0,count:0}; cityTemp[r.city].sum+=parseFloat(r.temperature_c||0); cityTemp[r.city].count++; });
+  const citySlices=Object.entries(cityTemp).map(([k,v],i)=>({ label:k, value:Math.round(v.sum/v.count*10)/10, color:COLORS[i%COLORS.length] })).sort((a,b)=>b.value-a.value).slice(0,5);
+  const cityTotal=citySlices.reduce((s,c)=>s+Math.abs(c.value),0);
+  const donutSlices=citySlices.map(c=>({...c,value:Math.round(Math.abs(c.value)/cityTotal*100)}));
+
+  const monthOrder=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const monthTemp={}; const monthCount={}; monthOrder.forEach(m=>{monthTemp[m]=0;monthCount[m]=0;});
+  data.forEach(r=>{ if(monthTemp[r.month]!==undefined){monthTemp[r.month]+=parseFloat(r.temperature_c||0);monthCount[r.month]++;} });
+  const tempVals=monthOrder.map(m=>monthCount[m]>0?parseFloat((monthTemp[m]/monthCount[m]).toFixed(1)):0);
+
+  const cityAQI={}; data.forEach(r=>{ if(!cityAQI[r.city]) cityAQI[r.city]={aqi:0,co2:0,count:0,temp:0}; cityAQI[r.city].aqi+=parseFloat(r.aqi||0); cityAQI[r.city].co2+=parseFloat(r.co2_ppm||0); cityAQI[r.city].count++; cityAQI[r.city].temp+=parseFloat(r.temperature_c||0); });
+  const scatterPts=Object.entries(cityAQI).map(([city,d])=>({ x:parseFloat((d.temp/d.count).toFixed(1)), y:Math.round(d.aqi/d.count), r:Math.round(d.co2/d.count/20), label:city }));
+  const topCities=Object.entries(cityAQI).sort((a,b)=>b[1].aqi/b[1].count-a[1].aqi/a[1].count).slice(0,6).map(([city,d])=>({ label:city, val:Math.round(d.aqi/d.count) }));
+  const maxAQI=Math.max(...topCities.map(c=>c.val));
+
+  // FIX: Pre-compute city×month grid in ONE pass O(n) — old nested filter was O(n³) = 613k iterations = HANG
+  const heatCities = Object.keys(cityTemp).slice(0,7);
+  const cityMonthTemp={}, cityMonthCount={};
+  heatCities.forEach(city=>{
+    cityMonthTemp[city]={}; cityMonthCount[city]={};
+    monthOrder.forEach(m=>{ cityMonthTemp[city][m]=0; cityMonthCount[city][m]=0; });
+  });
+  const heatCitySet = new Set(heatCities);
+  data.forEach(r=>{
+    if(heatCitySet.has(r.city) && cityMonthTemp[r.city][r.month]!==undefined){
+      cityMonthTemp[r.city][r.month]+=parseFloat(r.temperature_c||0);
+      cityMonthCount[r.city][r.month]++;
+    }
+  });
+  const heatGrid=heatCities.map(city=>monthOrder.slice(0,12).map(month=>cityMonthCount[city][month]>0?Math.round(cityMonthTemp[city][month]/cityMonthCount[city][month]):0));
+
+  return {
+    kpis:[
+      {label:'Avg Temperature', value:avgTemp.toFixed(1)+'°C', delta:'Global average',    pos:avgTemp<20},
+      {label:'Avg CO₂ ppm',     value:avgCO2.toFixed(1),        delta:'Parts per million', pos:false},
+      {label:'Avg AQI',         value:avgAQI.toFixed(0),         delta:avgAQI<50?'Good air':'Monitor air', pos:avgAQI<50},
+      {label:'Avg Humidity',    value:avgHum.toFixed(1)+'%',     delta:'Relative humidity', pos:true},
+    ],
+    line:{ title:'Monthly Avg Temperature (°C)', sub:'Live from climate_readings.csv', labels:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], series:[{name:'Temp °C',color:'#ff4d6d',values:tempVals}] },
+    donut:{ title:'Avg Temp by City', sub:`${data.length} readings · live data`, slices:donutSlices },
+    scatter:{ title:'Temperature vs AQI', sub:'Bubble = CO₂ level', xLabel:'Avg Temp (°C)', yLabel:'Avg AQI', points:scatterPts },
+    heat:{ title:'Temperature Heatmap', sub:'City × Month', days:heatCities, data:()=>heatGrid },
+    horiz:{ title:'Cities by AQI Score', items:topCities.map(c=>({...c,val:Math.round(c.val/maxAQI*100)})) },
+    sparks:[
+      {label:'Avg Temp °C',  val:parseFloat(avgTemp.toFixed(1)), max:50,  color:'#ff4d6d'},
+      {label:'Avg CO₂ ppm',  val:Math.round(avgCO2),              max:500, color:'#f4a261'},
+      {label:'Avg AQI',      val:Math.round(avgAQI),              max:200, color:'#a8ff3e'},
+      {label:'Avg Humidity', val:Math.round(avgHum),              max:100, color:'#00e5ff'},
+      {label:'Good Air %',   val:Math.round(data.filter(r=>r.air_quality_category==='Good').length/data.length*100), max:100, color:'#7b5ea7'},
+    ]
+  };
+}
+
+function processStocks(data) {
+  const avgReturn = data.reduce((s,r)=>s+parseFloat(r.daily_return_pct||0),0)/data.length;
+  const avgVolume = data.reduce((s,r)=>s+parseFloat(r.volume||0),0)/data.length;
+  const upDays    = data.filter(r=>r.direction==='Up').length;
+  const upPct     = upDays/data.length*100;
+  const tickerData={};
+  data.forEach(r=>{ if(!tickerData[r.ticker]) tickerData[r.ticker]={prices:[],returns:[],volume:0,count:0}; tickerData[r.ticker].prices.push(parseFloat(r.close||0)); tickerData[r.ticker].returns.push(parseFloat(r.daily_return_pct||0)); tickerData[r.ticker].volume+=parseFloat(r.volume||0); tickerData[r.ticker].count++; });
+  const topTickers=Object.keys(tickerData).slice(0,4);
+  const series=topTickers.map((t,i)=>({ name:t, color:COLORS[i], values:tickerData[t].prices.filter((_,i)=>i%50===0).slice(0,12).map(p=>Math.round(p)) }));
+  const sectorData={}; data.forEach(r=>{ sectorData[r.sector]=(sectorData[r.sector]||0)+1; });
+  const secTotal=Object.values(sectorData).reduce((a,b)=>a+b,0);
+  const donutSlices=Object.entries(sectorData).map(([k,v],i)=>({ label:k, value:Math.round(v/secTotal*100), color:COLORS[i%COLORS.length] })).sort((a,b)=>b.value-a.value);
+  const scatterPts=Object.entries(tickerData).map(([ticker,d])=>({ x:parseFloat((Math.abs(d.returns.reduce((s,r)=>s+(r-avgReturn)**2,0)/d.returns.length)**0.5*Math.sqrt(252)).toFixed(1)), y:parseFloat((d.returns.reduce((a,b)=>a+b,0)/d.returns.length*252).toFixed(1)), r:Math.round(d.volume/d.count/1e6), label:ticker }));
+  const topMovers=Object.entries(tickerData).map(([t,d])=>({ label:t, val:Math.round(Math.abs(d.returns.reduce((a,b)=>a+b,0)/d.returns.length)*10000) })).sort((a,b)=>b.val-a.val).slice(0,6);
+  const maxVal=Math.max(...topMovers.map(t=>t.val));
+  return {
+    kpis:[
+      {label:'Avg Daily Return', value:avgReturn.toFixed(3)+'%',      delta:'Per trading day',       pos:avgReturn>=0},
+      {label:'Avg Volume',       value:(avgVolume/1e6).toFixed(1)+'M', delta:'Shares per day',        pos:true},
+      {label:'Up Days',          value:upPct.toFixed(1)+'%',           delta:`${upDays} of ${data.length}`, pos:upPct>50},
+      {label:'Tickers Tracked',  value:Object.keys(tickerData).length,  delta:'Active stocks',         pos:true},
+    ],
+    line:{ title:'Stock Price Trends', sub:'Live from stock_prices.csv', labels:['1','2','3','4','5','6','7','8','9','10','11','12'], series },
+    donut:{ title:'Records by Sector', sub:`${data.length} records · live data`, slices:donutSlices },
+    scatter:{ title:'Risk vs Return (Annualized)', sub:'Bubble = avg volume (M)', xLabel:'Volatility (%)', yLabel:'Annual Return (%)', points:scatterPts },
+    heat:{ title:'Returns Heatmap', sub:'Ticker × Period', days:Object.keys(tickerData).slice(0,7), data:()=>{ const tickers=Object.keys(tickerData).slice(0,7); return tickers.map(t=>tickerData[t].returns.filter((_,i)=>i%42===0).slice(0,12).map(r=>Math.round(Math.abs(r)*100))); } },
+    horiz:{ title:'Top Movers by Return', items:topMovers.map(t=>({...t,val:Math.round(t.val/maxVal*100)})) },
+    sparks:[
+      {label:'Avg Return%',  val:parseFloat(Math.abs(avgReturn).toFixed(3)), max:1,    color:'#a8ff3e'},
+      {label:'Up Days %',    val:Math.round(upPct),                           max:100,  color:'#00e5ff'},
+      {label:'Avg Vol (M)',  val:Math.round(avgVolume/1e6),                   max:100,  color:'#7b5ea7'},
+      {label:'Tickers',      val:Object.keys(tickerData).length,              max:20,   color:'#f4a261'},
+      {label:'Total Records',val:data.length,                                 max:5000, color:'#ff4d6d'},
+    ]
+  };
+}
+
+function renderKPIs(ds) {
+  document.getElementById('kpiRow').innerHTML=ds.kpis.map(k=>`
+    <div class="kpi-card">
+      <div class="kpi-label">${k.label}</div>
+      <div class="kpi-value">${k.value}</div>
+      <div class="kpi-delta ${k.pos?'pos':'neg'}">${k.pos?'▲':'▼'} ${k.delta}</div>
+    </div>`).join('');
+}
+
+function renderLine(ds) {
+  const {line}=ds;
+  document.getElementById('lineTitle').textContent=line.title;
+  document.getElementById('lineSub').textContent=line.sub;
+  const margin={top:10,right:20,bottom:30,left:55};
+  const W=document.getElementById('lineCard').clientWidth-48;
+  const H=220; const w=W-margin.left-margin.right; const h=H-margin.top-margin.bottom;
+  const svg=d3.select('#lineChart').attr('width',W).attr('height',H);
+  svg.selectAll('*').remove();
+  const g=svg.append('g').attr('transform',`translate(${margin.left},${margin.top})`);
+  const allVals=line.series.flatMap(s=>s.values).filter(v=>!isNaN(v));
+  const xScale=d3.scalePoint().domain(line.labels).range([0,w]);
+  const yScale=d3.scaleLinear().domain([d3.min(allVals)*0.9,d3.max(allVals)*1.05]).range([h,0]);
+  g.selectAll('.ygrid').data(yScale.ticks(4)).enter().append('line').attr('x1',0).attr('x2',w).attr('y1',d=>yScale(d)).attr('y2',d=>yScale(d)).attr('stroke','rgba(255,255,255,0.04)').attr('stroke-width',1);
+  g.append('g').attr('transform',`translate(0,${h})`).call(d3.axisBottom(xScale).tickSize(0)).select('.domain').remove();
+  g.append('g').call(d3.axisLeft(yScale).ticks(4).tickSize(0).tickFormat(d=>d3.format('.2s')(d))).select('.domain').remove();
+  g.selectAll('.tick text').attr('fill','#4a6280').attr('font-size',9);
+  line.series.forEach((s,i)=>{
+    if(lineMode==='bar'&&i===0){
+      const barW=w/line.labels.length*0.5;
+      g.selectAll(`.bar-${i}`).data(s.values).enter().append('rect').attr('x',(_,i)=>xScale(line.labels[i])-barW/2).attr('y',d=>yScale(d)).attr('width',barW).attr('height',d=>h-yScale(d)).attr('fill',s.color).attr('opacity',0.8).attr('rx',2).on('mouseover',(e,d)=>{const ii=s.values.indexOf(d);showTip(e,line.labels[ii],[`${s.name}: ${d}`]);}).on('mouseout',hideTip);
+    } else {
+      const lineGen=d3.line().x((_,i)=>xScale(line.labels[i])).y(d=>yScale(d)).curve(d3.curveCatmullRom.alpha(0.5)).defined(d=>!isNaN(d));
+      if(lineMode==='area'&&!s.dash){
+        const areaGen=d3.area().x((_,i)=>xScale(line.labels[i])).y0(h).y1(d=>yScale(d)).curve(d3.curveCatmullRom.alpha(0.5)).defined(d=>!isNaN(d));
+        const grad=svg.append('defs').append('linearGradient').attr('id',`grad-${i}`).attr('x1','0%').attr('y1','0%').attr('x2','0%').attr('y2','100%');
+        grad.append('stop').attr('offset','0%').attr('stop-color',s.color).attr('stop-opacity',0.3);
+        grad.append('stop').attr('offset','100%').attr('stop-color',s.color).attr('stop-opacity',0.01);
+        g.append('path').datum(s.values).attr('d',areaGen).attr('fill',`url(#grad-${i})`);
+      }
+      g.append('path').datum(s.values).attr('d',lineGen).attr('fill','none').attr('stroke',s.color).attr('stroke-width',s.dash?1.5:2.5).attr('stroke-dasharray',s.dash?'5,4':'none').attr('opacity',s.dash?0.6:1);
+      if(!s.dash){ g.selectAll(`.dot-${i}`).data(s.values).enter().append('circle').attr('cx',(_,i)=>xScale(line.labels[i])).attr('cy',d=>yScale(d)).attr('r',3).attr('fill',s.color).on('mouseover',(e,d)=>{const ii=s.values.indexOf(d);showTip(e,line.labels[ii],[`${s.name}: ${d}`]);}).on('mouseout',hideTip); }
+    }
+  });
+}
+
+function renderDonut(ds) {
+  const {donut}=ds;
+  document.getElementById('distTitle').textContent=donut.title;
+  document.getElementById('distSub').textContent=donut.sub;
+  const W=document.getElementById('distCard').clientWidth-48; const H=220;
+  const svg=d3.select('#donutChart').attr('width',W).attr('height',H);
+  svg.selectAll('*').remove();
+  const r=Math.min(W,H)/2-10;
+  const g=svg.append('g').attr('transform',`translate(${W/2},${H/2})`);
+  const pie=d3.pie().value(d=>d.value).sort(null).padAngle(0.03);
+  const arc=d3.arc().innerRadius(r*0.55).outerRadius(r);
+  const arcHover=d3.arc().innerRadius(r*0.55).outerRadius(r+8);
+  g.selectAll('path').data(pie(donut.slices)).enter().append('path').attr('d',arc).attr('fill',d=>d.data.color).attr('opacity',0.9)
+    .on('mouseover',function(e,d){d3.select(this).transition().duration(150).attr('d',arcHover);showTip(e,d.data.label,[`Share: ${d.data.value}%`]);})
+    .on('mouseout',function(){d3.select(this).transition().duration(150).attr('d',arc);hideTip();});
+  g.append('text').attr('text-anchor','middle').attr('dy','-0.2em').attr('fill','#eaf4ff').attr('font-size',20).attr('font-weight',800).attr('font-family','Syne,sans-serif').text(donut.slices[0]?.value+'%');
+  g.append('text').attr('text-anchor','middle').attr('dy','1.2em').attr('fill','#4a6280').attr('font-size',8).attr('font-family','Space Mono,monospace').text((donut.slices[0]?.label||'').toUpperCase());
+  document.getElementById('donutLegend').innerHTML=donut.slices.slice(0,5).map(s=>`<div class="legend-item"><div class="legend-dot" style="background:${s.color}"></div>${s.label} ${s.value}%</div>`).join('');
+}
+
+function renderScatter(ds) {
+  const {scatter}=ds;
+  document.getElementById('scatterTitle').textContent=scatter.title;
+  document.getElementById('scatterSub').textContent=scatter.sub;
+  const margin={top:10,right:20,bottom:35,left:45};
+  const W=document.getElementById('scatterCard').clientWidth-48; const H=220;
+  const w=W-margin.left-margin.right; const h=H-margin.top-margin.bottom;
+  const svg=d3.select('#scatterChart').attr('width',W).attr('height',H);
+  svg.selectAll('*').remove();
+  const g=svg.append('g').attr('transform',`translate(${margin.left},${margin.top})`);
+  const pts=scatter.points.filter(p=>!isNaN(p.x)&&!isNaN(p.y));
+  const xScale=d3.scaleLinear().domain([0,d3.max(pts,d=>d.x)*1.1||1]).range([0,w]);
+  const yScale=d3.scaleLinear().domain([0,d3.max(pts,d=>d.y)*1.15||1]).range([h,0]);
+  const rScale=d3.scaleSqrt().domain([0,d3.max(pts,d=>d.r)||1]).range([4,20]);
+  g.append('g').attr('transform',`translate(0,${h})`).call(d3.axisBottom(xScale).ticks(4).tickSize(0)).select('.domain').remove();
+  g.append('g').call(d3.axisLeft(yScale).ticks(4).tickSize(0)).select('.domain').remove();
+  g.selectAll('.tick text').attr('fill','#4a6280').attr('font-size',8);
+  g.selectAll('circle').data(pts).enter().append('circle').attr('cx',d=>xScale(d.x)).attr('cy',d=>yScale(d.y)).attr('r',d=>rScale(d.r)).attr('fill',(_,i)=>COLORS[i%COLORS.length]).attr('opacity',0.75)
+    .on('mouseover',(e,d)=>showTip(e,d.label,[`${scatter.xLabel}: ${d.x}`,`${scatter.yLabel}: ${d.y}`])).on('mouseout',hideTip);
+  g.selectAll('.pt-label').data(pts).enter().append('text').attr('x',d=>xScale(d.x)).attr('y',d=>yScale(d.y)-rScale(d.r)-4).attr('text-anchor','middle').attr('font-size',8).attr('fill','#4a6280').attr('font-family','Space Mono,monospace').text(d=>d.label);
+}
+
+function renderHeatmap(ds) {
+  const {heat}=ds;
+  document.getElementById('heatTitle').textContent=heat.title;
+  document.getElementById('heatSub').textContent=heat.sub;
+  const data2d=heat.data(); const cols=12;
+  const data2dSliced=data2d.map(row=>row.slice(0,cols));
+  const margin={top:10,right:10,bottom:20,left:70};
+  const W=document.getElementById('heatmap').parentElement.clientWidth-48; const H=200;
+  const w=W-margin.left-margin.right; const h=H-margin.top-margin.bottom;
+  const cellW=w/cols; const cellH=h/heat.days.length;
+  const svg=d3.select('#heatmap').attr('width',W).attr('height',H);
+  svg.selectAll('*').remove();
+  const g=svg.append('g').attr('transform',`translate(${margin.left},${margin.top})`);
+  const allVals=data2dSliced.flat();
+  const colorScale=d3.scaleSequential([d3.min(allVals),d3.max(allVals)],t=>d3.interpolateRgb('#0d1220',currentDataset==='climate'?'#ff4d6d':currentDataset==='stocks'?'#a8ff3e':'#00e5ff')(t));
+  data2dSliced.forEach((row,ri)=>{ row.forEach((val,ci)=>{ g.append('rect').attr('x',ci*cellW+1).attr('y',ri*cellH+1).attr('width',cellW-2).attr('height',cellH-2).attr('rx',2).attr('fill',colorScale(val)).attr('opacity',0.85).on('mouseover',(e)=>showTip(e,`${heat.days[ri]}`,[`Value: ${val}`])).on('mouseout',hideTip); }); });
+  heat.days.forEach((d,i)=>{ g.append('text').attr('x',-4).attr('y',i*cellH+cellH/2+1).attr('text-anchor','end').attr('dominant-baseline','middle').attr('font-size',8).attr('fill','#4a6280').attr('font-family','Space Mono,monospace').text(d.length>8?d.slice(0,8)+'…':d); });
+}
+
+function renderHoriz(ds) {
+  const {horiz}=ds;
+  document.getElementById('horizTitle').textContent=horiz.title;
+  const margin={top:5,right:30,bottom:10,left:90};
+  const W=document.getElementById('horizBar').parentElement.clientWidth-48; const H=200;
+  const w=W-margin.left-margin.right; const h=H-margin.top-margin.bottom;
+  const svg=d3.select('#horizBar').attr('width',W).attr('height',H);
+  svg.selectAll('*').remove();
+  const g=svg.append('g').attr('transform',`translate(${margin.left},${margin.top})`);
+  const maxVal=d3.max(horiz.items,d=>d.val)||1;
+  const xScale=d3.scaleLinear().domain([0,maxVal]).range([0,w]);
+  const yScale=d3.scaleBand().domain(horiz.items.map(d=>d.label)).range([0,h]).padding(0.3);
+  g.selectAll('rect').data(horiz.items).enter().append('rect').attr('x',0).attr('y',d=>yScale(d.label)).attr('width',0).attr('height',yScale.bandwidth()).attr('fill',(_,i)=>COLORS[i%COLORS.length]).attr('rx',3).attr('opacity',0.85).on('mouseover',(e,d)=>showTip(e,d.label,[`Score: ${d.val}`])).on('mouseout',hideTip).transition().duration(600).delay((_,i)=>i*60).attr('width',d=>xScale(d.val));
+  g.selectAll('.bar-label').data(horiz.items).enter().append('text').attr('x',-4).attr('y',d=>yScale(d.label)+yScale.bandwidth()/2).attr('text-anchor','end').attr('dominant-baseline','middle').attr('font-size',8).attr('fill','#c8d8f0').attr('font-family','Space Mono,monospace').text(d=>d.label);
+  g.selectAll('.val-label').data(horiz.items).enter().append('text').attr('x',d=>xScale(d.val)+4).attr('y',d=>yScale(d.label)+yScale.bandwidth()/2).attr('dominant-baseline','middle').attr('font-size',8).attr('fill','#4a6280').attr('font-family','Space Mono,monospace').text(d=>d.val);
+}
+
+function renderSparks(ds) {
+  document.getElementById('sparklines').innerHTML=ds.sparks.map(s=>`
+    <div class="sparkline-row">
+      <div class="spark-label">${s.label}</div>
+      <div style="flex:1;background:#1e2d45;border-radius:2px;height:4px;">
+        <div class="spark-bar" style="width:${Math.min((s.val/s.max*100),100).toFixed(1)}%;background:${s.color};"></div>
+      </div>
+      <div class="spark-val" style="color:${s.color}">${s.val}</div>
+    </div>`).join('');
+}
+
+function renderAll() {
+  const ds = currentDataset==='ecommerce' ? processEcommerce(LIVE_DATA.ecommerce)
+           : currentDataset==='climate'   ? processClimate(LIVE_DATA.climate)
+           : processStocks(LIVE_DATA.stocks);
+  renderKPIs(ds); renderLine(ds); renderDonut(ds); renderScatter(ds); renderHeatmap(ds); renderHoriz(ds); renderSparks(ds);
+}
+
+function processAndRender() { renderAll(); }
+
+function switchDataset(name,btn) {
+  currentDataset=name; lineMode='line';
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.ctrl-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.ctrl-btn')[0].classList.add('active');
+  renderAll();
+}
+
+function setLineMode(mode,btn) {
+  lineMode=mode;
+  document.querySelectorAll('.ctrl-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderLine(currentDataset==='ecommerce'?processEcommerce(LIVE_DATA.ecommerce):currentDataset==='climate'?processClimate(LIVE_DATA.climate):processStocks(LIVE_DATA.stocks));
+}
+
+document.getElementById('dateDisplay').textContent=new Date().toLocaleDateString('en-US',{weekday:'short',year:'numeric',month:'short',day:'numeric'});
+window.addEventListener('load',()=>{ loadAllData(); window.addEventListener('resize',()=>{ if(Object.keys(LIVE_DATA).length) renderAll(); }); });
+</script>
+</body>
+</html>

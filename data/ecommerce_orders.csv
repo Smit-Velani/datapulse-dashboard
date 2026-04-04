@@ -1,0 +1,1001 @@
+order_id,order_date,month,year,quarter,customer_id,city,gender,age,category,product,quantity,unit_price_usd,discount_rate,total_revenue_usd,payment_method,acquisition_channel,order_status,review_score,is_repeat_customer
+ORD-10001,22-02-2023,February,2023,Q1,CUST-9935,Los Angeles,Non-binary,45,Electronics,iPhone Case,3,158.26,0,474.78,Credit Card,Website,Shipped,1.4,TRUE
+ORD-10002,29-11-2023,November,2023,Q4,CUST-7873,Houston,Female,55,Other,Sticky Notes,1,343.33,0.15,291.83,Debit Card,Website,Shipped,4,TRUE
+ORD-10003,22-06-2023,June,2023,Q2,CUST-7224,Los Angeles,Female,40,Sports,Gym Bag,3,105.96,0.2,254.3,Google Pay,Social Media,Delivered,4.2,FALSE
+ORD-10004,18-11-2023,November,2023,Q4,CUST-6925,San Jose,Male,63,Other,Pen Set,4,61.1,0,244.4,Credit Card,Website,Shipped,3.6,FALSE
+ORD-10005,22-11-2023,November,2023,Q4,CUST-3664,Philadelphia,Female,31,Electronics,USB Hub,1,237.37,0.05,225.5,Debit Card,Website,Processing,3.4,TRUE
+ORD-10006,24-11-2023,November,2023,Q4,CUST-4598,Austin,Female,21,Other,Sunglasses,2,285.42,0,570.84,PayPal,Website,Shipped,4.2,FALSE
+ORD-10007,11-06-2023,June,2023,Q2,CUST-9179,San Antonio,Non-binary,47,Home,Coffee Maker,2,549.18,0.1,988.52,PayPal,Social Media,Delivered,1.6,FALSE
+ORD-10008,12-03-2023,March,2023,Q1,CUST-2489,Boston,Male,25,Other,Umbrella,5,248.65,0,1243.25,PayPal,Mobile App,Delivered,4.2,FALSE
+ORD-10009,28-09-2023,September,2023,Q3,CUST-1188,Austin,Non-binary,25,Other,Pen Set,4,238.25,0.05,905.35,Google Pay,Social Media,Delivered,4.1,FALSE
+ORD-10010,15-05-2023,May,2023,Q2,CUST-3927,Dallas,Male,58,Electronics,Wireless Charger,4,107.52,0,430.08,Debit Card,Organic Search,Returned,3.4,TRUE
+ORD-10011,01-01-2023,January,2023,Q1,CUST-9005,New York,Male,41,Home,Air Purifier,5,572.8,0.1,2577.6,Debit Card,Mobile App,Delivered,1.2,TRUE
+ORD-10012,06-03-2023,March,2023,Q1,CUST-8787,Dallas,Male,34,Electronics,Webcam,1,587.12,0.1,528.41,Google Pay,Organic Search,Delivered,2.7,TRUE
+ORD-10013,29-11-2023,November,2023,Q4,CUST-9479,San Diego,Male,33,Other,Sunglasses,3,248.41,0.15,633.45,PayPal,Website,Delivered,2.4,TRUE
+ORD-10014,31-01-2023,January,2023,Q1,CUST-1514,Seattle,Female,22,Other,Sunglasses,1,56.53,0.15,48.05,Google Pay,Mobile App,Delivered,2.1,FALSE
+ORD-10015,23-10-2023,October,2023,Q4,CUST-8749,Boston,Female,30,Clothing,Jeans,2,438.16,0.1,788.69,Credit Card,Website,Delivered,3.6,FALSE
+ORD-10016,11-12-2023,December,2023,Q4,CUST-2612,New York,Female,64,Sports,Foam Roller,4,520.34,0,2081.36,Debit Card,Website,Shipped,2,TRUE
+ORD-10017,25-08-2023,August,2023,Q3,CUST-2235,San Diego,Non-binary,24,Other,Travel Mug,2,261.8,0,523.6,Credit Card,Organic Search,Delivered,4.3,TRUE
+ORD-10018,25-07-2023,July,2023,Q3,CUST-3697,San Antonio,Male,42,Clothing,T-Shirt,4,299.1,0,1196.4,Debit Card,Email Campaign,Cancelled,2.1,FALSE
+ORD-10019,24-10-2023,October,2023,Q4,CUST-1998,Jacksonville,Female,21,Clothing,Hoodie,3,142.36,0,427.08,Credit Card,Organic Search,Shipped,2.9,TRUE
+ORD-10020,01-11-2023,November,2023,Q4,CUST-4853,San Antonio,Male,54,Electronics,Keyboard,1,513.04,0,513.04,PayPal,Organic Search,Delivered,3.4,TRUE
+ORD-10021,15-04-2023,April,2023,Q2,CUST-6147,Houston,Female,43,Sports,Knee Brace,5,320.83,0,1604.15,PayPal,Social Media,Shipped,2.8,TRUE
+ORD-10022,07-02-2023,February,2023,Q1,CUST-9288,Phoenix,Male,40,Electronics,Webcam,5,599.1,0,2995.5,Credit Card,Mobile App,Delivered,2.5,TRUE
+ORD-10023,01-12-2023,December,2023,Q4,CUST-5905,Denver,Non-binary,24,Sports,Protein Shaker,3,372.83,0.2,894.79,PayPal,Social Media,Delivered,1.5,TRUE
+ORD-10024,25-06-2023,June,2023,Q2,CUST-5325,Dallas,Female,34,Other,Backpack,3,179.83,0,539.49,Credit Card,Website,Delivered,3.5,FALSE
+ORD-10025,15-05-2023,May,2023,Q2,CUST-8239,Dallas,Non-binary,45,Electronics,iPhone Case,3,466.1,0.15,1188.56,Google Pay,Website,Delivered,1.4,TRUE
+ORD-10026,09-08-2023,August,2023,Q3,CUST-6050,Philadelphia,Male,40,Other,Notebook,3,355.77,0,1067.31,PayPal,Mobile App,Delivered,3.7,FALSE
+ORD-10027,25-03-2023,March,2023,Q1,CUST-3900,Denver,Female,19,Other,Umbrella,5,453.44,0,2267.2,PayPal,Social Media,Returned,4.1,FALSE
+ORD-10028,15-07-2023,July,2023,Q3,CUST-8711,Houston,Male,47,Clothing,Jacket,2,475.61,0,951.22,Debit Card,Social Media,Processing,4.3,TRUE
+ORD-10029,05-02-2023,February,2023,Q1,CUST-5573,Philadelphia,Non-binary,50,Clothing,Running Shoes,2,248.1,0,496.2,Apple Pay,Organic Search,Returned,2.3,TRUE
+ORD-10030,20-01-2023,January,2023,Q1,CUST-8119,Philadelphia,Non-binary,38,Electronics,Wireless Charger,2,354.64,0,709.28,Apple Pay,Organic Search,Delivered,4.9,TRUE
+ORD-10031,12-08-2023,August,2023,Q3,CUST-9821,Austin,Non-binary,65,Sports,Knee Brace,2,164.01,0.15,278.82,PayPal,Social Media,Delivered,2.7,FALSE
+ORD-10032,17-09-2023,September,2023,Q3,CUST-7691,Philadelphia,Female,62,Other,Wallet,1,436.06,0,436.06,Debit Card,Organic Search,Delivered,1.5,FALSE
+ORD-10033,08-10-2023,October,2023,Q4,CUST-5978,Phoenix,Male,45,Sports,Resistance Bands,5,347.93,0.05,1652.67,Google Pay,Organic Search,Processing,3.6,FALSE
+ORD-10034,28-03-2023,March,2023,Q1,CUST-5649,Dallas,Non-binary,58,Sports,Skipping Rope,2,314.04,0.2,502.46,Google Pay,Social Media,Shipped,1.4,TRUE
+ORD-10035,06-05-2023,May,2023,Q2,CUST-2193,San Diego,Female,58,Home,Blender,2,101.2,0,202.4,Google Pay,Mobile App,Returned,3.9,FALSE
+ORD-10036,03-01-2023,January,2023,Q1,CUST-2746,Boston,Female,32,Sports,Foam Roller,2,101.33,0.15,172.26,PayPal,Organic Search,Processing,2.9,TRUE
+ORD-10037,29-09-2023,September,2023,Q3,CUST-6198,Boston,Female,57,Electronics,Webcam,2,483.83,0.15,822.51,Google Pay,Email Campaign,Returned,4.3,FALSE
+ORD-10038,23-11-2023,November,2023,Q4,CUST-9540,San Diego,Non-binary,33,Clothing,Dress,4,166.63,0,666.52,Debit Card,Email Campaign,Delivered,1.3,FALSE
+ORD-10039,11-02-2023,February,2023,Q1,CUST-4788,San Antonio,Non-binary,27,Clothing,Jacket,3,202.03,0.1,545.48,PayPal,Website,Delivered,2.7,FALSE
+ORD-10040,04-08-2023,August,2023,Q3,CUST-1320,Seattle,Non-binary,42,Other,Travel Mug,4,51.43,0.2,164.58,Apple Pay,Website,Delivered,4.8,FALSE
+ORD-10041,05-11-2023,November,2023,Q4,CUST-8999,Houston,Female,45,Sports,Foam Roller,5,452.3,0.1,2035.35,Apple Pay,Website,Processing,2.6,FALSE
+ORD-10042,14-01-2023,January,2023,Q1,CUST-1444,Los Angeles,Non-binary,45,Clothing,Dress,2,588.72,0.1,1059.7,PayPal,Email Campaign,Cancelled,1.7,FALSE
+ORD-10043,14-07-2023,July,2023,Q3,CUST-7906,Phoenix,Male,48,Sports,Gym Bag,2,281,0,562,Credit Card,Organic Search,Delivered,1.2,FALSE
+ORD-10044,13-04-2023,April,2023,Q2,CUST-3496,Houston,Male,48,Clothing,Yoga Pants,1,456.23,0,456.23,Credit Card,Organic Search,Processing,4.8,FALSE
+ORD-10045,28-02-2023,February,2023,Q1,CUST-3683,Phoenix,Male,55,Home,Bed Sheets,2,369.45,0.15,628.06,Credit Card,Social Media,Shipped,3.3,FALSE
+ORD-10046,18-11-2023,November,2023,Q4,CUST-5941,Seattle,Non-binary,56,Sports,Jump Rope,1,361.38,0.2,289.1,Credit Card,Organic Search,Delivered,4.1,FALSE
+ORD-10047,24-06-2023,June,2023,Q2,CUST-7882,Seattle,Female,24,Other,Umbrella,3,55.34,0.15,141.12,Apple Pay,Social Media,Delivered,3.5,FALSE
+ORD-10048,19-05-2023,May,2023,Q2,CUST-9817,Boston,Female,47,Clothing,Shorts,2,444.27,0.15,755.26,Apple Pay,Organic Search,Shipped,2.1,TRUE
+ORD-10049,19-10-2023,October,2023,Q4,CUST-7209,Philadelphia,Male,49,Electronics,Wireless Charger,4,157.66,0.05,599.11,Debit Card,Mobile App,Shipped,3,FALSE
+ORD-10050,22-05-2023,May,2023,Q2,CUST-9464,Houston,Male,33,Home,Bed Sheets,3,529.99,0.15,1351.47,Apple Pay,Email Campaign,Delivered,3.2,TRUE
+ORD-10051,31-05-2023,May,2023,Q2,CUST-4986,Phoenix,Non-binary,55,Sports,Skipping Rope,4,478.87,0,1915.48,Debit Card,Email Campaign,Delivered,3.2,FALSE
+ORD-10052,19-05-2023,May,2023,Q2,CUST-4777,Los Angeles,Non-binary,30,Sports,Protein Shaker,3,220.81,0.05,629.31,Debit Card,Website,Delivered,4,TRUE
+ORD-10053,26-09-2023,September,2023,Q3,CUST-2647,Seattle,Male,36,Clothing,Hoodie,4,176.75,0.1,636.3,PayPal,Social Media,Delivered,1.7,TRUE
+ORD-10054,11-10-2023,October,2023,Q4,CUST-3068,Austin,Female,24,Other,Backpack,3,41.63,0,124.89,Credit Card,Organic Search,Delivered,2.1,FALSE
+ORD-10055,02-09-2023,September,2023,Q3,CUST-2070,San Antonio,Female,22,Sports,Gym Bag,2,579.82,0,1159.64,Google Pay,Website,Delivered,1.6,FALSE
+ORD-10056,07-11-2023,November,2023,Q4,CUST-4697,Boston,Non-binary,42,Electronics,USB Hub,1,341.47,0.05,324.4,Apple Pay,Email Campaign,Delivered,2.2,FALSE
+ORD-10057,20-02-2023,February,2023,Q1,CUST-4404,Austin,Male,34,Home,Plant Pot,5,50.23,0.15,213.48,Credit Card,Mobile App,Cancelled,2,TRUE
+ORD-10058,29-08-2023,August,2023,Q3,CUST-4792,Phoenix,Non-binary,36,Clothing,Running Shoes,4,278.54,0.1,1002.74,Apple Pay,Website,Delivered,3.7,FALSE
+ORD-10059,28-11-2023,November,2023,Q4,CUST-5352,Seattle,Male,22,Other,Sunglasses,4,82.14,0,328.56,Credit Card,Mobile App,Delivered,4.2,FALSE
+ORD-10060,26-07-2023,July,2023,Q3,CUST-9199,Dallas,Female,46,Sports,Dumbbells,4,417.88,0.15,1420.79,Credit Card,Organic Search,Cancelled,1.2,FALSE
+ORD-10061,12-12-2023,December,2023,Q4,CUST-1339,Boston,Non-binary,35,Home,Plant Pot,3,30.13,0,90.39,Google Pay,Website,Processing,4.1,TRUE
+ORD-10062,27-10-2023,October,2023,Q4,CUST-9056,Los Angeles,Female,40,Sports,Protein Shaker,4,550.9,0,2203.6,Apple Pay,Social Media,Delivered,2.3,TRUE
+ORD-10063,06-12-2023,December,2023,Q4,CUST-1601,San Diego,Male,38,Clothing,Sneakers,4,420.8,0,1683.2,Debit Card,Social Media,Cancelled,1.5,FALSE
+ORD-10064,07-04-2023,April,2023,Q2,CUST-9167,Austin,Female,21,Other,Notebook,5,285.26,0,1426.3,PayPal,Social Media,Delivered,3.2,FALSE
+ORD-10065,08-11-2023,November,2023,Q4,CUST-3594,Phoenix,Non-binary,18,Sports,Skipping Rope,1,31.89,0.15,27.11,Google Pay,Email Campaign,Shipped,1.4,TRUE
+ORD-10066,30-05-2023,May,2023,Q2,CUST-5479,San Antonio,Female,48,Sports,Dumbbells,2,306.55,0.15,521.13,PayPal,Email Campaign,Delivered,3.2,FALSE
+ORD-10067,05-02-2023,February,2023,Q1,CUST-7798,Philadelphia,Non-binary,35,Clothing,Cap,5,451.58,0,2257.9,Credit Card,Social Media,Delivered,3.9,FALSE
+ORD-10068,10-10-2023,October,2023,Q4,CUST-7180,San Diego,Female,30,Clothing,Dress,5,298.34,0,1491.7,PayPal,Organic Search,Shipped,2.5,FALSE
+ORD-10069,15-07-2023,July,2023,Q3,CUST-3492,San Diego,Male,26,Electronics,Smart Watch,4,427.56,0.2,1368.19,Google Pay,Organic Search,Delivered,2.3,TRUE
+ORD-10070,15-03-2023,March,2023,Q1,CUST-3529,Los Angeles,Female,34,Sports,Dumbbells,5,547.61,0,2738.05,Debit Card,Organic Search,Delivered,3.8,TRUE
+ORD-10071,07-09-2023,September,2023,Q3,CUST-1588,San Jose,Male,33,Home,Rug,4,573.17,0.15,1948.78,Debit Card,Mobile App,Processing,4,FALSE
+ORD-10072,15-01-2023,January,2023,Q1,CUST-1919,Phoenix,Female,41,Electronics,Bluetooth Speaker,4,112.32,0,449.28,Apple Pay,Mobile App,Delivered,2,FALSE
+ORD-10073,15-07-2023,July,2023,Q3,CUST-4945,San Diego,Non-binary,27,Other,Backpack,2,117.42,0.1,211.36,PayPal,Email Campaign,Shipped,3.6,FALSE
+ORD-10074,07-10-2023,October,2023,Q4,CUST-8237,Philadelphia,Non-binary,37,Home,Desk Lamp,4,542.21,0.15,1843.51,Apple Pay,Social Media,Delivered,2.8,FALSE
+ORD-10075,20-10-2023,October,2023,Q4,CUST-5847,Jacksonville,Female,19,Clothing,Shorts,4,77.39,0.05,294.08,Apple Pay,Social Media,Delivered,1,TRUE
+ORD-10076,07-11-2023,November,2023,Q4,CUST-4588,Austin,Male,57,Other,Travel Mug,3,468.81,0,1406.43,Debit Card,Mobile App,Processing,3.5,TRUE
+ORD-10077,09-03-2023,March,2023,Q1,CUST-5835,Philadelphia,Non-binary,44,Home,Curtains,1,354.05,0.15,300.94,PayPal,Mobile App,Delivered,1.5,FALSE
+ORD-10078,04-09-2023,September,2023,Q3,CUST-5835,Jacksonville,Female,25,Other,Phone Stand,3,500.83,0,1502.49,Apple Pay,Website,Returned,1.6,TRUE
+ORD-10079,08-01-2023,January,2023,Q1,CUST-3024,San Diego,Female,61,Sports,Protein Shaker,3,67.83,0.05,193.32,Debit Card,Organic Search,Delivered,2.5,FALSE
+ORD-10080,17-06-2023,June,2023,Q2,CUST-4626,Austin,Male,58,Electronics,USB Hub,4,29.64,0.1,106.7,Apple Pay,Social Media,Cancelled,3.6,TRUE
+ORD-10081,01-03-2023,March,2023,Q1,CUST-9807,Chicago,Female,47,Clothing,Running Shoes,1,193.05,0.05,183.4,Debit Card,Organic Search,Delivered,2.7,TRUE
+ORD-10082,17-01-2023,January,2023,Q1,CUST-4559,San Diego,Female,33,Sports,Dumbbells,4,375.16,0,1500.64,Debit Card,Website,Shipped,4.9,FALSE
+ORD-10083,04-03-2023,March,2023,Q1,CUST-8450,Los Angeles,Non-binary,31,Other,Wallet,1,247.91,0,247.91,Google Pay,Website,Cancelled,1.2,FALSE
+ORD-10084,11-10-2023,October,2023,Q4,CUST-4538,Seattle,Male,39,Clothing,T-Shirt,5,135.05,0.2,540.2,PayPal,Organic Search,Delivered,1,TRUE
+ORD-10085,05-12-2023,December,2023,Q4,CUST-3159,New York,Female,33,Clothing,Jeans,3,482.13,0,1446.39,Google Pay,Social Media,Processing,1.1,FALSE
+ORD-10086,02-02-2023,February,2023,Q1,CUST-6931,Dallas,Non-binary,24,Electronics,Laptop Stand,4,322.76,0.15,1097.38,Apple Pay,Organic Search,Delivered,1.9,TRUE
+ORD-10087,01-02-2023,February,2023,Q1,CUST-7580,San Antonio,Non-binary,24,Other,Watch,4,391.35,0,1565.4,Apple Pay,Email Campaign,Returned,1.3,TRUE
+ORD-10088,16-11-2023,November,2023,Q4,CUST-9984,Jacksonville,Female,42,Home,Plant Pot,2,53.42,0,106.84,Google Pay,Organic Search,Shipped,2.2,FALSE
+ORD-10089,09-08-2023,August,2023,Q3,CUST-4743,San Antonio,Female,47,Electronics,Bluetooth Speaker,5,436.69,0,2183.45,Apple Pay,Email Campaign,Delivered,3.9,FALSE
+ORD-10090,18-12-2023,December,2023,Q4,CUST-2099,Los Angeles,Male,23,Sports,Gym Bag,3,233.97,0,701.91,Apple Pay,Website,Cancelled,4,FALSE
+ORD-10091,15-10-2023,October,2023,Q4,CUST-3002,San Antonio,Female,60,Clothing,Jeans,1,358.08,0.1,322.27,Apple Pay,Website,Delivered,4.9,FALSE
+ORD-10092,03-12-2023,December,2023,Q4,CUST-2773,Philadelphia,Non-binary,41,Home,Coffee Maker,5,311.84,0,1559.2,Credit Card,Social Media,Delivered,3.3,FALSE
+ORD-10093,14-01-2023,January,2023,Q1,CUST-5381,New York,Male,35,Other,Sticky Notes,5,409.86,0.1,1844.37,Debit Card,Social Media,Shipped,2.4,TRUE
+ORD-10094,21-11-2023,November,2023,Q4,CUST-2503,Jacksonville,Non-binary,31,Clothing,Cap,4,55.71,0.15,189.41,Apple Pay,Email Campaign,Returned,2.8,TRUE
+ORD-10095,02-11-2023,November,2023,Q4,CUST-1861,Chicago,Male,57,Home,Toaster,3,469.45,0.1,1267.51,Credit Card,Website,Delivered,2.1,FALSE
+ORD-10096,20-09-2023,September,2023,Q3,CUST-8043,Los Angeles,Female,61,Sports,Knee Brace,4,257.3,0,1029.2,Google Pay,Email Campaign,Delivered,3.1,FALSE
+ORD-10097,04-01-2023,January,2023,Q1,CUST-4460,Boston,Male,34,Electronics,USB Hub,4,590.9,0,2363.6,Debit Card,Social Media,Delivered,1.5,FALSE
+ORD-10098,28-04-2023,April,2023,Q2,CUST-6802,Los Angeles,Female,65,Sports,Resistance Bands,2,237.42,0.15,403.61,Credit Card,Email Campaign,Delivered,1.1,TRUE
+ORD-10099,24-11-2023,November,2023,Q4,CUST-2887,San Antonio,Male,38,Home,Plant Pot,4,350.44,0.15,1191.5,PayPal,Organic Search,Delivered,2.8,FALSE
+ORD-10100,25-07-2023,July,2023,Q3,CUST-7484,Seattle,Female,65,Electronics,Earbuds,1,157.34,0.1,141.61,Debit Card,Mobile App,Delivered,2.3,TRUE
+ORD-10101,28-06-2023,June,2023,Q2,CUST-3419,Houston,Male,27,Electronics,Keyboard,1,325.4,0,325.4,Debit Card,Mobile App,Delivered,1.7,TRUE
+ORD-10102,24-10-2023,October,2023,Q4,CUST-6295,Seattle,Non-binary,38,Electronics,Laptop Stand,4,286.41,0.1,1031.08,PayPal,Email Campaign,Delivered,1.3,FALSE
+ORD-10103,07-02-2023,February,2023,Q1,CUST-8404,New York,Male,41,Home,Toaster,5,47.86,0.1,215.37,Debit Card,Website,Delivered,3.6,TRUE
+ORD-10104,11-10-2023,October,2023,Q4,CUST-1672,San Diego,Non-binary,59,Other,Sticky Notes,5,239.92,0.1,1079.64,PayPal,Social Media,Returned,3.4,TRUE
+ORD-10105,25-06-2023,June,2023,Q2,CUST-2381,Dallas,Non-binary,29,Electronics,Webcam,1,489.42,0.2,391.54,Credit Card,Mobile App,Returned,3.8,FALSE
+ORD-10106,25-05-2023,May,2023,Q2,CUST-6543,Austin,Non-binary,21,Other,Phone Stand,5,107.87,0,539.35,Debit Card,Website,Delivered,2.3,FALSE
+ORD-10107,11-02-2023,February,2023,Q1,CUST-3317,Denver,Female,37,Home,Toaster,5,525.87,0,2629.35,Apple Pay,Mobile App,Delivered,3.4,TRUE
+ORD-10108,07-03-2023,March,2023,Q1,CUST-9624,Los Angeles,Non-binary,60,Home,Rug,4,391.44,0,1565.76,Apple Pay,Organic Search,Shipped,2.4,FALSE
+ORD-10109,06-09-2023,September,2023,Q3,CUST-3253,Chicago,Male,36,Home,Air Purifier,2,214.91,0.2,343.86,Credit Card,Organic Search,Delivered,4.1,TRUE
+ORD-10110,25-03-2023,March,2023,Q1,CUST-3712,Jacksonville,Female,20,Home,Plant Pot,2,364.39,0,728.78,Apple Pay,Social Media,Delivered,3.7,TRUE
+ORD-10111,18-08-2023,August,2023,Q3,CUST-4918,Phoenix,Female,30,Sports,Knee Brace,3,455.15,0.2,1092.36,Debit Card,Organic Search,Delivered,4.9,FALSE
+ORD-10112,13-04-2023,April,2023,Q2,CUST-3267,Seattle,Female,21,Home,Pillow,5,323.56,0,1617.8,Apple Pay,Social Media,Processing,3.2,TRUE
+ORD-10113,20-05-2023,May,2023,Q2,CUST-9410,Chicago,Female,23,Other,Pen Set,3,64.07,0,192.21,PayPal,Email Campaign,Delivered,4.5,TRUE
+ORD-10114,17-07-2023,July,2023,Q3,CUST-7142,Houston,Male,38,Sports,Yoga Mat,4,308.67,0,1234.68,Credit Card,Social Media,Returned,4.2,TRUE
+ORD-10115,28-12-2023,December,2023,Q4,CUST-1086,Denver,Male,19,Electronics,Wireless Charger,4,422.2,0,1688.8,Debit Card,Mobile App,Delivered,4.3,FALSE
+ORD-10116,03-05-2023,May,2023,Q2,CUST-8489,Los Angeles,Male,49,Electronics,Wireless Charger,2,191.17,0,382.34,Google Pay,Organic Search,Delivered,1.1,TRUE
+ORD-10117,04-05-2023,May,2023,Q2,CUST-4068,Austin,Non-binary,23,Clothing,Jacket,4,15.92,0,63.68,Google Pay,Social Media,Delivered,1.3,TRUE
+ORD-10118,10-05-2023,May,2023,Q2,CUST-6850,Boston,Male,40,Sports,Skipping Rope,1,386.87,0,386.87,PayPal,Website,Shipped,4.1,FALSE
+ORD-10119,26-11-2023,November,2023,Q4,CUST-8612,Jacksonville,Female,58,Clothing,Running Shoes,3,334.42,0.2,802.61,PayPal,Mobile App,Delivered,1.3,FALSE
+ORD-10120,22-01-2023,January,2023,Q1,CUST-6080,Dallas,Female,52,Electronics,Wireless Charger,2,40.63,0,81.26,Apple Pay,Social Media,Delivered,1.1,TRUE
+ORD-10121,20-05-2023,May,2023,Q2,CUST-7029,San Antonio,Female,65,Home,Bed Sheets,1,521.49,0,521.49,Apple Pay,Email Campaign,Delivered,2.4,TRUE
+ORD-10122,17-05-2023,May,2023,Q2,CUST-7955,Los Angeles,Female,56,Sports,Skipping Rope,3,555.72,0.1,1500.44,PayPal,Organic Search,Processing,2.2,TRUE
+ORD-10123,07-08-2023,August,2023,Q3,CUST-8272,Philadelphia,Female,20,Electronics,Smart Watch,3,194.3,0.1,524.61,Debit Card,Organic Search,Delivered,5,FALSE
+ORD-10124,14-12-2023,December,2023,Q4,CUST-1510,Chicago,Non-binary,61,Electronics,Bluetooth Speaker,4,227.54,0.2,728.13,Apple Pay,Website,Delivered,1.5,TRUE
+ORD-10125,06-11-2023,November,2023,Q4,CUST-8371,Philadelphia,Female,46,Home,Bed Sheets,4,570.44,0,2281.76,Credit Card,Organic Search,Delivered,1.6,FALSE
+ORD-10126,14-01-2023,January,2023,Q1,CUST-9176,Dallas,Female,53,Sports,Gym Bag,3,161.02,0,483.06,Credit Card,Social Media,Shipped,4.1,FALSE
+ORD-10127,13-04-2023,April,2023,Q2,CUST-2213,San Diego,Male,63,Clothing,Cap,3,420.98,0.05,1199.79,Apple Pay,Website,Delivered,4.2,FALSE
+ORD-10128,22-03-2023,March,2023,Q1,CUST-3852,Boston,Female,50,Home,Coffee Maker,5,332.17,0,1660.85,PayPal,Website,Shipped,4.9,TRUE
+ORD-10129,08-07-2023,July,2023,Q3,CUST-3126,San Jose,Male,22,Clothing,Dress,1,226.12,0.1,203.51,Debit Card,Email Campaign,Delivered,5,FALSE
+ORD-10130,06-03-2023,March,2023,Q1,CUST-2215,San Diego,Female,61,Other,Umbrella,4,496.65,0,1986.6,Google Pay,Social Media,Returned,1.5,TRUE
+ORD-10131,05-03-2023,March,2023,Q1,CUST-5982,Chicago,Male,38,Clothing,Shorts,5,547.77,0,2738.85,PayPal,Social Media,Delivered,4.8,FALSE
+ORD-10132,21-05-2023,May,2023,Q2,CUST-5961,San Jose,Non-binary,23,Electronics,Wireless Charger,2,386.51,0.1,695.72,Google Pay,Mobile App,Delivered,3.4,TRUE
+ORD-10133,22-01-2023,January,2023,Q1,CUST-1464,Los Angeles,Male,59,Clothing,Cap,5,212.51,0.1,956.29,Google Pay,Social Media,Processing,3.6,FALSE
+ORD-10134,29-05-2023,May,2023,Q2,CUST-5949,San Diego,Male,61,Other,Notebook,4,535.06,0.1,1926.22,Apple Pay,Social Media,Shipped,2.8,TRUE
+ORD-10135,24-06-2023,June,2023,Q2,CUST-6121,Seattle,Non-binary,38,Clothing,Dress,4,298.29,0,1193.16,Debit Card,Email Campaign,Shipped,1.5,FALSE
+ORD-10136,04-03-2023,March,2023,Q1,CUST-5061,Chicago,Male,21,Other,Phone Stand,1,201.68,0.05,191.6,Debit Card,Email Campaign,Delivered,4.5,FALSE
+ORD-10137,10-06-2023,June,2023,Q2,CUST-3610,San Diego,Non-binary,47,Clothing,T-Shirt,3,561.24,0.15,1431.16,Apple Pay,Social Media,Delivered,3,TRUE
+ORD-10138,26-10-2023,October,2023,Q4,CUST-1828,Phoenix,Female,56,Sports,Protein Shaker,4,580.51,0,2322.04,Apple Pay,Social Media,Delivered,3.1,TRUE
+ORD-10139,26-07-2023,July,2023,Q3,CUST-7563,New York,Non-binary,53,Sports,Resistance Bands,3,440.59,0.2,1057.42,PayPal,Social Media,Delivered,3.2,TRUE
+ORD-10140,16-11-2023,November,2023,Q4,CUST-2946,Chicago,Male,43,Sports,Protein Shaker,4,462.18,0,1848.72,Debit Card,Social Media,Shipped,3.2,FALSE
+ORD-10141,21-01-2023,January,2023,Q1,CUST-3245,Jacksonville,Female,48,Clothing,Hoodie,5,312.84,0.1,1407.78,Google Pay,Email Campaign,Delivered,1.6,TRUE
+ORD-10142,03-06-2023,June,2023,Q2,CUST-9311,Seattle,Non-binary,52,Home,Plant Pot,3,110.06,0.1,297.16,Apple Pay,Organic Search,Delivered,2.2,TRUE
+ORD-10143,07-06-2023,June,2023,Q2,CUST-1436,San Jose,Female,34,Home,Bed Sheets,1,588.24,0.1,529.42,Google Pay,Organic Search,Shipped,1.9,TRUE
+ORD-10144,14-11-2023,November,2023,Q4,CUST-7229,Chicago,Non-binary,33,Other,Travel Mug,2,321.68,0.15,546.86,Credit Card,Organic Search,Shipped,4.8,TRUE
+ORD-10145,31-07-2023,July,2023,Q3,CUST-7723,Dallas,Non-binary,48,Clothing,Running Shoes,4,198.51,0,794.04,Credit Card,Mobile App,Shipped,3.1,FALSE
+ORD-10146,24-08-2023,August,2023,Q3,CUST-6608,Dallas,Female,61,Sports,Protein Shaker,4,198.55,0,794.2,Debit Card,Organic Search,Cancelled,2.9,TRUE
+ORD-10147,28-05-2023,May,2023,Q2,CUST-9011,Philadelphia,Female,40,Home,Rug,3,146.55,0,439.65,Google Pay,Social Media,Shipped,2.2,FALSE
+ORD-10148,10-02-2023,February,2023,Q1,CUST-8247,Austin,Female,65,Sports,Gym Bag,2,184.91,0,369.82,Apple Pay,Mobile App,Delivered,1.8,FALSE
+ORD-10149,28-10-2023,October,2023,Q4,CUST-1831,Austin,Non-binary,32,Other,Watch,2,78.9,0.15,134.13,PayPal,Website,Delivered,1.4,FALSE
+ORD-10150,22-03-2023,March,2023,Q1,CUST-8793,San Diego,Non-binary,30,Sports,Dumbbells,2,18.03,0.1,32.45,Debit Card,Social Media,Delivered,2.1,TRUE
+ORD-10151,20-01-2023,January,2023,Q1,CUST-3868,San Antonio,Male,20,Electronics,Monitor,2,328.06,0.15,557.7,Apple Pay,Email Campaign,Cancelled,1.7,FALSE
+ORD-10152,21-06-2023,June,2023,Q2,CUST-9901,Dallas,Female,26,Electronics,iPhone Case,3,347.26,0,1041.78,Google Pay,Email Campaign,Delivered,2.1,TRUE
+ORD-10153,06-04-2023,April,2023,Q2,CUST-6523,Boston,Female,54,Home,Air Purifier,4,394.25,0.15,1340.45,PayPal,Mobile App,Delivered,3.4,FALSE
+ORD-10154,18-02-2023,February,2023,Q1,CUST-3303,San Diego,Female,33,Sports,Protein Shaker,3,65.74,0.15,167.64,Credit Card,Social Media,Delivered,2.5,FALSE
+ORD-10155,06-01-2023,January,2023,Q1,CUST-6890,Jacksonville,Male,21,Home,Bed Sheets,3,355.74,0.1,960.5,Credit Card,Email Campaign,Delivered,2.2,FALSE
+ORD-10156,08-07-2023,July,2023,Q3,CUST-4590,Chicago,Female,27,Other,Watch,1,388.65,0,388.65,Apple Pay,Organic Search,Shipped,2.5,FALSE
+ORD-10157,11-02-2023,February,2023,Q1,CUST-9653,Jacksonville,Female,22,Other,Sunglasses,2,413,0.1,743.4,Google Pay,Website,Delivered,1.2,TRUE
+ORD-10158,24-09-2023,September,2023,Q3,CUST-4365,Jacksonville,Non-binary,49,Other,Phone Stand,2,111.25,0.2,178,Credit Card,Organic Search,Delivered,2.8,TRUE
+ORD-10159,30-01-2023,January,2023,Q1,CUST-6049,Jacksonville,Male,43,Sports,Resistance Bands,5,258.02,0.1,1161.09,Debit Card,Website,Delivered,4,TRUE
+ORD-10160,31-01-2023,January,2023,Q1,CUST-2130,Denver,Female,20,Electronics,Earbuds,3,424.73,0.1,1146.77,Debit Card,Email Campaign,Cancelled,1.7,TRUE
+ORD-10161,12-07-2023,July,2023,Q3,CUST-9835,Chicago,Non-binary,40,Sports,Gym Bag,4,277.39,0.05,1054.08,Credit Card,Mobile App,Delivered,5,FALSE
+ORD-10162,12-01-2023,January,2023,Q1,CUST-8585,Austin,Non-binary,52,Other,Backpack,2,503.37,0.2,805.39,Apple Pay,Organic Search,Returned,2.5,TRUE
+ORD-10163,27-02-2023,February,2023,Q1,CUST-7868,San Jose,Male,33,Clothing,Dress,3,105.75,0,317.25,PayPal,Website,Delivered,1.4,TRUE
+ORD-10164,25-07-2023,July,2023,Q3,CUST-9843,Houston,Male,26,Sports,Knee Brace,1,158.17,0,158.17,Google Pay,Social Media,Delivered,1.9,FALSE
+ORD-10165,05-12-2023,December,2023,Q4,CUST-7775,Phoenix,Female,21,Other,Sticky Notes,3,153.59,0,460.77,Google Pay,Organic Search,Delivered,4.5,TRUE
+ORD-10166,26-11-2023,November,2023,Q4,CUST-9592,Philadelphia,Non-binary,44,Sports,Protein Shaker,4,42.43,0,169.72,Apple Pay,Mobile App,Shipped,2.2,TRUE
+ORD-10167,29-12-2023,December,2023,Q4,CUST-8586,Denver,Male,53,Other,Travel Mug,2,511.86,0,1023.72,Apple Pay,Email Campaign,Delivered,3.2,TRUE
+ORD-10168,10-02-2023,February,2023,Q1,CUST-7079,Los Angeles,Non-binary,64,Sports,Jump Rope,3,133.95,0.15,341.57,PayPal,Website,Cancelled,2.1,TRUE
+ORD-10169,22-04-2023,April,2023,Q2,CUST-6455,Phoenix,Male,31,Electronics,USB Hub,5,438.72,0.1,1974.24,PayPal,Website,Delivered,4,FALSE
+ORD-10170,10-10-2023,October,2023,Q4,CUST-5637,San Antonio,Female,52,Clothing,Cap,2,247.03,0,494.06,Debit Card,Social Media,Delivered,2,FALSE
+ORD-10171,15-04-2023,April,2023,Q2,CUST-7781,New York,Non-binary,32,Sports,Dumbbells,4,460.55,0,1842.2,PayPal,Website,Delivered,2,FALSE
+ORD-10172,19-10-2023,October,2023,Q4,CUST-9180,Dallas,Non-binary,61,Home,Air Purifier,2,207.97,0.05,395.14,Debit Card,Social Media,Processing,4.1,FALSE
+ORD-10173,28-03-2023,March,2023,Q1,CUST-9954,San Diego,Male,52,Sports,Skipping Rope,2,443.67,0,887.34,Credit Card,Organic Search,Delivered,1.1,TRUE
+ORD-10174,29-04-2023,April,2023,Q2,CUST-3474,New York,Male,50,Electronics,iPhone Case,4,95.43,0.15,324.46,Apple Pay,Social Media,Delivered,1.2,FALSE
+ORD-10175,07-01-2023,January,2023,Q1,CUST-5501,Dallas,Female,19,Sports,Yoga Mat,1,326.34,0.05,310.02,Google Pay,Email Campaign,Delivered,4.2,TRUE
+ORD-10176,14-11-2023,November,2023,Q4,CUST-6807,Phoenix,Female,23,Electronics,Bluetooth Speaker,5,102.11,0,510.55,Debit Card,Email Campaign,Delivered,2.8,TRUE
+ORD-10177,29-11-2023,November,2023,Q4,CUST-2531,San Antonio,Female,42,Clothing,Jacket,1,397.44,0.2,317.95,Google Pay,Email Campaign,Shipped,1.2,TRUE
+ORD-10178,19-06-2023,June,2023,Q2,CUST-2562,Denver,Non-binary,20,Clothing,Yoga Pants,4,509.52,0.15,1732.37,PayPal,Mobile App,Delivered,4.6,FALSE
+ORD-10179,06-10-2023,October,2023,Q4,CUST-1539,Chicago,Female,19,Home,Desk Lamp,1,415.39,0,415.39,PayPal,Organic Search,Delivered,1.6,FALSE
+ORD-10180,19-07-2023,July,2023,Q3,CUST-9856,Philadelphia,Female,65,Electronics,Wireless Charger,2,344.92,0.1,620.86,PayPal,Website,Shipped,3,FALSE
+ORD-10181,24-06-2023,June,2023,Q2,CUST-7499,Boston,Female,19,Electronics,Bluetooth Speaker,4,150.8,0,603.2,Debit Card,Email Campaign,Shipped,3,FALSE
+ORD-10182,05-12-2023,December,2023,Q4,CUST-5839,Boston,Male,63,Other,Umbrella,4,123.66,0.1,445.18,Credit Card,Website,Delivered,2.1,FALSE
+ORD-10183,03-01-2023,January,2023,Q1,CUST-8286,Philadelphia,Female,24,Clothing,Shorts,3,226.01,0,678.03,PayPal,Website,Cancelled,1.7,FALSE
+ORD-10184,15-02-2023,February,2023,Q1,CUST-2524,San Jose,Non-binary,38,Other,Phone Stand,5,253.71,0,1268.55,Apple Pay,Website,Delivered,2.2,FALSE
+ORD-10185,17-12-2023,December,2023,Q4,CUST-3274,Phoenix,Female,35,Electronics,Keyboard,2,349.6,0,699.2,Apple Pay,Mobile App,Delivered,1.3,FALSE
+ORD-10186,04-07-2023,July,2023,Q3,CUST-5040,Jacksonville,Non-binary,49,Home,Pillow,3,298.28,0,894.84,Google Pay,Organic Search,Delivered,1.8,TRUE
+ORD-10187,14-11-2023,November,2023,Q4,CUST-6399,San Diego,Female,45,Clothing,Jacket,1,570.06,0,570.06,Google Pay,Mobile App,Delivered,2.2,TRUE
+ORD-10188,30-05-2023,May,2023,Q2,CUST-9044,San Jose,Male,38,Sports,Gym Bag,2,579.28,0,1158.56,Apple Pay,Social Media,Shipped,4.3,FALSE
+ORD-10189,03-04-2023,April,2023,Q2,CUST-1440,Jacksonville,Female,63,Home,Coffee Maker,5,131.88,0.1,593.46,PayPal,Email Campaign,Shipped,4.2,TRUE
+ORD-10190,10-05-2023,May,2023,Q2,CUST-7932,Boston,Female,22,Sports,Skipping Rope,2,385.5,0,771,Apple Pay,Organic Search,Shipped,2.9,FALSE
+ORD-10191,04-07-2023,July,2023,Q3,CUST-9796,San Jose,Non-binary,23,Other,Phone Stand,4,333.03,0.2,1065.7,Credit Card,Mobile App,Shipped,3.6,FALSE
+ORD-10192,13-12-2023,December,2023,Q4,CUST-6432,Boston,Female,24,Clothing,Cap,1,344.48,0.15,292.81,Credit Card,Website,Shipped,2,TRUE
+ORD-10193,29-10-2023,October,2023,Q4,CUST-3469,Philadelphia,Male,48,Sports,Gym Bag,4,285.89,0.15,972.03,Credit Card,Social Media,Shipped,2.7,TRUE
+ORD-10194,16-04-2023,April,2023,Q2,CUST-6706,San Diego,Male,46,Electronics,Laptop Stand,3,197.46,0.05,562.76,Apple Pay,Social Media,Delivered,1.3,TRUE
+ORD-10195,26-03-2023,March,2023,Q1,CUST-4996,Dallas,Male,53,Electronics,iPhone Case,3,394.06,0.15,1004.85,PayPal,Social Media,Cancelled,3.2,FALSE
+ORD-10196,10-08-2023,August,2023,Q3,CUST-4232,San Diego,Non-binary,45,Clothing,Shorts,2,124.04,0.15,210.87,Apple Pay,Website,Delivered,3.8,TRUE
+ORD-10197,02-10-2023,October,2023,Q4,CUST-6340,Houston,Female,25,Home,Coffee Maker,5,74.52,0.2,298.08,Debit Card,Email Campaign,Delivered,3.1,FALSE
+ORD-10198,28-06-2023,June,2023,Q2,CUST-8501,San Jose,Male,61,Other,Umbrella,5,244.64,0,1223.2,Debit Card,Organic Search,Delivered,3.4,TRUE
+ORD-10199,11-07-2023,July,2023,Q3,CUST-9369,San Antonio,Female,56,Home,Coffee Maker,2,193.65,0,387.3,PayPal,Organic Search,Shipped,2.5,TRUE
+ORD-10200,28-05-2023,May,2023,Q2,CUST-6154,Seattle,Female,57,Sports,Protein Shaker,2,339.62,0.05,645.28,Credit Card,Social Media,Delivered,4.8,FALSE
+ORD-10201,01-12-2023,December,2023,Q4,CUST-9056,San Antonio,Non-binary,46,Clothing,Hoodie,4,578.84,0.1,2083.82,Apple Pay,Mobile App,Delivered,1.3,TRUE
+ORD-10202,28-05-2023,May,2023,Q2,CUST-8492,San Jose,Non-binary,49,Clothing,Jacket,1,175.79,0.1,158.21,Google Pay,Organic Search,Delivered,1.5,TRUE
+ORD-10203,22-01-2023,January,2023,Q1,CUST-8231,Dallas,Male,45,Home,Rug,3,332.1,0.2,797.04,Credit Card,Mobile App,Shipped,2.2,TRUE
+ORD-10204,13-08-2023,August,2023,Q3,CUST-2923,Boston,Male,31,Sports,Water Bottle,3,519.39,0,1558.17,Google Pay,Social Media,Processing,4.4,FALSE
+ORD-10205,16-04-2023,April,2023,Q2,CUST-6747,Dallas,Female,56,Clothing,Cap,2,474.14,0.2,758.62,Google Pay,Mobile App,Processing,2.3,FALSE
+ORD-10206,14-12-2023,December,2023,Q4,CUST-3221,Boston,Female,21,Home,Plant Pot,3,572.15,0.1,1544.8,Debit Card,Mobile App,Processing,3.8,TRUE
+ORD-10207,13-12-2023,December,2023,Q4,CUST-3329,San Jose,Non-binary,35,Clothing,T-Shirt,3,499.66,0.2,1199.18,Apple Pay,Email Campaign,Delivered,2.8,TRUE
+ORD-10208,21-08-2023,August,2023,Q3,CUST-6362,San Jose,Male,64,Sports,Protein Shaker,3,421.4,0,1264.2,Credit Card,Email Campaign,Returned,3.5,FALSE
+ORD-10209,19-04-2023,April,2023,Q2,CUST-6289,Seattle,Female,39,Electronics,Keyboard,4,142.43,0.05,541.23,Google Pay,Organic Search,Delivered,1.5,FALSE
+ORD-10210,24-08-2023,August,2023,Q3,CUST-3588,San Diego,Female,18,Home,Desk Lamp,1,73.25,0.2,58.6,Apple Pay,Mobile App,Delivered,5,TRUE
+ORD-10211,09-05-2023,May,2023,Q2,CUST-3711,New York,Female,58,Home,Air Purifier,3,69.6,0,208.8,Debit Card,Mobile App,Delivered,2.7,TRUE
+ORD-10212,31-10-2023,October,2023,Q4,CUST-8291,New York,Male,62,Electronics,iPhone Case,2,293.93,0,587.86,Debit Card,Website,Delivered,5,FALSE
+ORD-10213,22-02-2023,February,2023,Q1,CUST-7022,Denver,Female,26,Clothing,Dress,1,148.93,0,148.93,Apple Pay,Mobile App,Delivered,3.6,TRUE
+ORD-10214,26-03-2023,March,2023,Q1,CUST-4490,Austin,Non-binary,27,Electronics,Keyboard,5,19.96,0.15,84.83,Apple Pay,Organic Search,Delivered,3.7,TRUE
+ORD-10215,16-07-2023,July,2023,Q3,CUST-8035,Philadelphia,Male,33,Electronics,Bluetooth Speaker,2,455.18,0.1,819.32,Debit Card,Website,Delivered,2,FALSE
+ORD-10216,07-04-2023,April,2023,Q2,CUST-5842,Austin,Male,33,Electronics,Wireless Charger,2,317.88,0.1,572.18,Apple Pay,Email Campaign,Shipped,1.5,FALSE
+ORD-10217,04-07-2023,July,2023,Q3,CUST-3162,San Antonio,Non-binary,44,Other,Pen Set,5,534.9,0,2674.5,Debit Card,Organic Search,Cancelled,3.7,FALSE
+ORD-10218,21-04-2023,April,2023,Q2,CUST-1990,Boston,Female,50,Electronics,iPhone Case,5,54.51,0,272.55,Debit Card,Organic Search,Delivered,4.1,FALSE
+ORD-10219,23-05-2023,May,2023,Q2,CUST-2294,Dallas,Male,27,Sports,Dumbbells,5,329.53,0,1647.65,Google Pay,Social Media,Delivered,2.6,TRUE
+ORD-10220,11-08-2023,August,2023,Q3,CUST-1901,Phoenix,Non-binary,65,Home,Pillow,2,48.87,0,97.74,PayPal,Website,Delivered,1.1,TRUE
+ORD-10221,22-09-2023,September,2023,Q3,CUST-5247,Chicago,Female,26,Electronics,Laptop Stand,4,572.51,0.1,2061.04,Debit Card,Website,Shipped,4.1,TRUE
+ORD-10222,31-12-2023,December,2023,Q4,CUST-2262,San Diego,Female,50,Home,Pillow,3,321.45,0,964.35,Debit Card,Website,Returned,3,TRUE
+ORD-10223,12-12-2023,December,2023,Q4,CUST-4742,Jacksonville,Non-binary,18,Home,Air Purifier,3,467.4,0.1,1261.98,Credit Card,Website,Shipped,2,FALSE
+ORD-10224,19-01-2023,January,2023,Q1,CUST-7870,Houston,Female,33,Home,Pillow,2,119.69,0.2,191.5,Apple Pay,Social Media,Delivered,2.1,TRUE
+ORD-10225,02-04-2023,April,2023,Q2,CUST-9450,New York,Female,22,Other,Wallet,1,308.69,0,308.69,Apple Pay,Social Media,Delivered,4.1,FALSE
+ORD-10226,13-04-2023,April,2023,Q2,CUST-5979,Jacksonville,Non-binary,33,Home,Coffee Maker,5,282.2,0,1411,Apple Pay,Social Media,Delivered,3.4,FALSE
+ORD-10227,13-01-2023,January,2023,Q1,CUST-6675,Austin,Non-binary,18,Clothing,Jeans,2,103.08,0.05,195.85,Debit Card,Website,Delivered,4,FALSE
+ORD-10228,03-08-2023,August,2023,Q3,CUST-1981,Chicago,Non-binary,35,Home,Coffee Maker,2,324.94,0,649.88,Credit Card,Website,Delivered,4.7,FALSE
+ORD-10229,10-03-2023,March,2023,Q1,CUST-7461,Los Angeles,Non-binary,54,Home,Curtains,1,354.75,0.1,319.28,Credit Card,Email Campaign,Shipped,3.6,TRUE
+ORD-10230,21-07-2023,July,2023,Q3,CUST-6345,Philadelphia,Female,35,Clothing,Jacket,3,512.78,0.2,1230.67,PayPal,Website,Shipped,4.8,TRUE
+ORD-10231,27-08-2023,August,2023,Q3,CUST-2978,Dallas,Female,31,Other,Pen Set,2,76.81,0.05,145.94,Apple Pay,Social Media,Delivered,2.9,TRUE
+ORD-10232,05-11-2023,November,2023,Q4,CUST-6370,Chicago,Male,63,Electronics,Laptop Stand,3,498.44,0.15,1271.02,PayPal,Social Media,Delivered,2.6,TRUE
+ORD-10233,20-08-2023,August,2023,Q3,CUST-5093,Los Angeles,Female,24,Home,Toaster,2,33.18,0.05,63.04,PayPal,Website,Delivered,1,TRUE
+ORD-10234,27-11-2023,November,2023,Q4,CUST-5240,Denver,Male,19,Clothing,Hoodie,4,232.76,0.15,791.38,Credit Card,Mobile App,Delivered,4.6,FALSE
+ORD-10235,26-01-2023,January,2023,Q1,CUST-8096,Seattle,Non-binary,43,Clothing,Yoga Pants,3,86.68,0.05,247.04,Apple Pay,Website,Delivered,2.5,FALSE
+ORD-10236,24-05-2023,May,2023,Q2,CUST-3435,New York,Non-binary,57,Clothing,Sneakers,2,546.36,0,1092.72,Google Pay,Mobile App,Delivered,3.6,FALSE
+ORD-10237,16-07-2023,July,2023,Q3,CUST-4267,Austin,Non-binary,33,Sports,Protein Shaker,4,50.67,0,202.68,Google Pay,Website,Delivered,5,FALSE
+ORD-10238,15-09-2023,September,2023,Q3,CUST-5430,Chicago,Male,38,Sports,Protein Shaker,4,216.26,0.1,778.54,Google Pay,Mobile App,Delivered,1.1,FALSE
+ORD-10239,30-04-2023,April,2023,Q2,CUST-2640,Houston,Non-binary,33,Electronics,Webcam,5,224.1,0.1,1008.45,Debit Card,Organic Search,Returned,4.3,TRUE
+ORD-10240,30-03-2023,March,2023,Q1,CUST-6210,Boston,Non-binary,62,Clothing,Cap,4,222.56,0.2,712.19,Debit Card,Organic Search,Delivered,1.1,FALSE
+ORD-10241,10-09-2023,September,2023,Q3,CUST-3876,San Diego,Male,23,Other,Sticky Notes,2,344.42,0,688.84,Credit Card,Mobile App,Delivered,3.4,TRUE
+ORD-10242,14-04-2023,April,2023,Q2,CUST-6582,Jacksonville,Male,38,Other,Travel Mug,1,209.06,0.1,188.15,Credit Card,Website,Processing,1.6,TRUE
+ORD-10243,27-12-2023,December,2023,Q4,CUST-7481,San Jose,Male,39,Electronics,Keyboard,3,576.93,0,1730.79,Debit Card,Social Media,Cancelled,1.5,TRUE
+ORD-10244,22-12-2023,December,2023,Q4,CUST-6846,Houston,Non-binary,55,Sports,Skipping Rope,3,116.91,0.1,315.66,PayPal,Email Campaign,Processing,2.2,FALSE
+ORD-10245,20-07-2023,July,2023,Q3,CUST-1530,Chicago,Non-binary,38,Clothing,T-Shirt,1,570.04,0.1,513.04,Google Pay,Mobile App,Processing,3.6,TRUE
+ORD-10246,27-06-2023,June,2023,Q2,CUST-3750,Austin,Male,63,Sports,Resistance Bands,3,451.03,0,1353.09,Debit Card,Email Campaign,Returned,1,TRUE
+ORD-10247,01-01-2023,January,2023,Q1,CUST-8179,Jacksonville,Female,28,Clothing,Yoga Pants,3,165.14,0,495.42,Apple Pay,Email Campaign,Delivered,4.5,FALSE
+ORD-10248,23-10-2023,October,2023,Q4,CUST-4695,Chicago,Female,22,Other,Umbrella,1,499.85,0.2,399.88,Credit Card,Social Media,Shipped,1.1,FALSE
+ORD-10249,24-03-2023,March,2023,Q1,CUST-9962,Denver,Male,39,Electronics,Bluetooth Speaker,3,114.51,0.05,326.35,Google Pay,Organic Search,Shipped,4.6,TRUE
+ORD-10250,28-01-2023,January,2023,Q1,CUST-4367,Houston,Female,62,Sports,Resistance Bands,5,535.51,0,2677.55,Google Pay,Organic Search,Delivered,2.1,FALSE
+ORD-10251,09-10-2023,October,2023,Q4,CUST-3516,New York,Female,18,Home,Blender,1,44.04,0.1,39.64,Apple Pay,Website,Processing,2.2,FALSE
+ORD-10252,30-05-2023,May,2023,Q2,CUST-8758,Seattle,Male,37,Clothing,Yoga Pants,1,136.07,0.15,115.66,Apple Pay,Email Campaign,Returned,3,FALSE
+ORD-10253,09-07-2023,July,2023,Q3,CUST-1731,Phoenix,Female,47,Electronics,Keyboard,4,123.16,0.05,468.01,Debit Card,Mobile App,Delivered,4.3,TRUE
+ORD-10254,05-10-2023,October,2023,Q4,CUST-4727,Dallas,Male,42,Clothing,Yoga Pants,1,405.86,0.2,324.69,Google Pay,Email Campaign,Delivered,4.9,FALSE
+ORD-10255,18-01-2023,January,2023,Q1,CUST-9467,Boston,Non-binary,61,Other,Sunglasses,4,189.83,0.05,721.35,Google Pay,Mobile App,Delivered,1.5,FALSE
+ORD-10256,22-01-2023,January,2023,Q1,CUST-8133,Houston,Non-binary,27,Clothing,T-Shirt,2,487.95,0,975.9,Google Pay,Social Media,Delivered,2.3,TRUE
+ORD-10257,22-05-2023,May,2023,Q2,CUST-1202,Boston,Non-binary,57,Electronics,Earbuds,5,247.45,0,1237.25,Google Pay,Organic Search,Delivered,4.1,TRUE
+ORD-10258,21-02-2023,February,2023,Q1,CUST-2654,Boston,Female,52,Sports,Resistance Bands,2,346.46,0.1,623.63,Debit Card,Email Campaign,Cancelled,2.1,FALSE
+ORD-10259,26-07-2023,July,2023,Q3,CUST-7581,New York,Female,39,Other,Sticky Notes,4,36.92,0,147.68,PayPal,Website,Delivered,4,FALSE
+ORD-10260,09-06-2023,June,2023,Q2,CUST-9054,Seattle,Non-binary,61,Home,Desk Lamp,3,493.17,0,1479.51,Credit Card,Mobile App,Delivered,1.5,FALSE
+ORD-10261,07-04-2023,April,2023,Q2,CUST-7671,Jacksonville,Female,51,Home,Toaster,4,368.91,0,1475.64,Debit Card,Website,Delivered,3.1,TRUE
+ORD-10262,26-09-2023,September,2023,Q3,CUST-1474,Chicago,Male,30,Electronics,Wireless Charger,5,250.98,0.2,1003.92,Credit Card,Mobile App,Processing,1.1,TRUE
+ORD-10263,16-09-2023,September,2023,Q3,CUST-3029,Austin,Male,33,Home,Blender,3,230.49,0.05,656.9,Debit Card,Email Campaign,Delivered,3.4,TRUE
+ORD-10264,13-05-2023,May,2023,Q2,CUST-2480,Phoenix,Male,42,Sports,Knee Brace,5,219.61,0,1098.05,Credit Card,Mobile App,Shipped,4.4,TRUE
+ORD-10265,20-09-2023,September,2023,Q3,CUST-1145,San Diego,Male,59,Clothing,Hoodie,2,172.41,0.05,327.58,PayPal,Organic Search,Delivered,4.2,TRUE
+ORD-10266,26-11-2023,November,2023,Q4,CUST-7168,Seattle,Female,47,Home,Plant Pot,3,431.95,0.15,1101.47,Debit Card,Mobile App,Delivered,2.9,FALSE
+ORD-10267,11-07-2023,July,2023,Q3,CUST-5631,Phoenix,Non-binary,24,Other,Pen Set,1,314.24,0.15,267.1,Apple Pay,Website,Delivered,2.3,FALSE
+ORD-10268,02-06-2023,June,2023,Q2,CUST-9475,Boston,Male,21,Home,Toaster,3,398.83,0.15,1017.02,Google Pay,Email Campaign,Delivered,3.6,TRUE
+ORD-10269,27-07-2023,July,2023,Q3,CUST-1578,San Jose,Non-binary,54,Electronics,Webcam,3,166.76,0.05,475.27,PayPal,Social Media,Delivered,3.9,TRUE
+ORD-10270,29-03-2023,March,2023,Q1,CUST-3967,Phoenix,Male,48,Other,Travel Mug,3,311.78,0.2,748.27,PayPal,Social Media,Processing,3.9,TRUE
+ORD-10271,07-06-2023,June,2023,Q2,CUST-6428,Philadelphia,Female,55,Home,Coffee Maker,2,222.84,0.15,378.83,Debit Card,Email Campaign,Delivered,4.4,FALSE
+ORD-10272,30-08-2023,August,2023,Q3,CUST-9199,Los Angeles,Non-binary,42,Electronics,Monitor,5,567.42,0,2837.1,Google Pay,Social Media,Processing,2.7,TRUE
+ORD-10273,23-08-2023,August,2023,Q3,CUST-3954,Boston,Male,49,Clothing,Hoodie,3,254.38,0.1,686.83,Debit Card,Mobile App,Delivered,2.3,TRUE
+ORD-10274,28-03-2023,March,2023,Q1,CUST-3595,San Diego,Male,26,Electronics,Webcam,3,137.49,0.2,329.98,Google Pay,Email Campaign,Delivered,3.5,FALSE
+ORD-10275,13-04-2023,April,2023,Q2,CUST-1230,Denver,Female,51,Sports,Skipping Rope,4,17.73,0.1,63.83,PayPal,Website,Shipped,3.7,TRUE
+ORD-10276,15-09-2023,September,2023,Q3,CUST-3736,Los Angeles,Male,37,Clothing,Sneakers,3,90.42,0.05,257.7,Debit Card,Email Campaign,Delivered,3.9,FALSE
+ORD-10277,03-07-2023,July,2023,Q3,CUST-3701,Denver,Female,19,Sports,Resistance Bands,3,597.74,0.05,1703.56,PayPal,Mobile App,Shipped,3.9,TRUE
+ORD-10278,07-07-2023,July,2023,Q3,CUST-1612,San Antonio,Non-binary,34,Clothing,Running Shoes,5,310.21,0,1551.05,Google Pay,Organic Search,Shipped,1.2,TRUE
+ORD-10279,16-08-2023,August,2023,Q3,CUST-9966,Phoenix,Female,62,Electronics,iPhone Case,1,418.5,0.05,397.57,PayPal,Mobile App,Delivered,3.8,TRUE
+ORD-10280,15-11-2023,November,2023,Q4,CUST-3247,San Antonio,Male,50,Home,Pillow,1,402.55,0,402.55,Google Pay,Website,Shipped,2.1,TRUE
+ORD-10281,25-09-2023,September,2023,Q3,CUST-6864,Jacksonville,Female,36,Sports,Jump Rope,5,131.85,0,659.25,PayPal,Website,Returned,3.2,TRUE
+ORD-10282,15-02-2023,February,2023,Q1,CUST-9095,Chicago,Male,50,Sports,Gym Bag,2,16.6,0.15,28.22,Credit Card,Website,Cancelled,4.6,TRUE
+ORD-10283,31-03-2023,March,2023,Q1,CUST-5760,Philadelphia,Non-binary,38,Sports,Water Bottle,3,286.6,0,859.8,Apple Pay,Website,Processing,1.4,TRUE
+ORD-10284,15-11-2023,November,2023,Q4,CUST-2522,Philadelphia,Female,29,Electronics,Laptop Stand,2,207.27,0.05,393.81,Credit Card,Email Campaign,Delivered,2.6,FALSE
+ORD-10285,27-03-2023,March,2023,Q1,CUST-1960,Seattle,Male,24,Home,Pillow,4,482.94,0.15,1642,Apple Pay,Organic Search,Delivered,2.9,FALSE
+ORD-10286,15-01-2023,January,2023,Q1,CUST-3140,San Diego,Female,25,Clothing,Cap,4,470.81,0.1,1694.92,Apple Pay,Email Campaign,Processing,1.2,FALSE
+ORD-10287,17-10-2023,October,2023,Q4,CUST-6542,Dallas,Non-binary,62,Home,Desk Lamp,5,464,0.1,2088,Google Pay,Website,Delivered,2.7,TRUE
+ORD-10288,13-10-2023,October,2023,Q4,CUST-1894,New York,Non-binary,28,Sports,Gym Bag,4,101.96,0.2,326.27,Google Pay,Email Campaign,Processing,4.4,TRUE
+ORD-10289,26-01-2023,January,2023,Q1,CUST-7203,San Antonio,Male,23,Electronics,Webcam,3,155.92,0,467.76,Apple Pay,Email Campaign,Delivered,4.2,FALSE
+ORD-10290,01-12-2023,December,2023,Q4,CUST-7609,San Antonio,Male,53,Electronics,Webcam,4,199.9,0.05,759.62,Google Pay,Website,Delivered,4.3,FALSE
+ORD-10291,24-06-2023,June,2023,Q2,CUST-1889,Seattle,Male,47,Other,Phone Stand,2,397.94,0.05,756.09,Debit Card,Organic Search,Delivered,4.1,FALSE
+ORD-10292,24-04-2023,April,2023,Q2,CUST-6818,Seattle,Non-binary,36,Home,Curtains,1,72,0.15,61.2,Google Pay,Organic Search,Delivered,2.5,TRUE
+ORD-10293,29-07-2023,July,2023,Q3,CUST-4209,Houston,Male,43,Electronics,Laptop Stand,4,97.16,0.15,330.34,PayPal,Email Campaign,Delivered,4.3,TRUE
+ORD-10294,11-12-2023,December,2023,Q4,CUST-8381,San Diego,Non-binary,55,Home,Coffee Maker,4,42.2,0.15,143.48,Google Pay,Mobile App,Delivered,4.9,TRUE
+ORD-10295,27-10-2023,October,2023,Q4,CUST-9328,Boston,Male,62,Other,Notebook,5,562.16,0.2,2248.64,Google Pay,Mobile App,Delivered,3.9,TRUE
+ORD-10296,16-09-2023,September,2023,Q3,CUST-7859,San Jose,Non-binary,33,Electronics,Earbuds,5,369.6,0,1848,Debit Card,Email Campaign,Processing,4.9,FALSE
+ORD-10297,20-09-2023,September,2023,Q3,CUST-9975,Seattle,Female,63,Sports,Resistance Bands,2,256.46,0.15,435.98,Google Pay,Mobile App,Delivered,1.8,FALSE
+ORD-10298,23-11-2023,November,2023,Q4,CUST-2890,Boston,Female,53,Home,Air Purifier,2,309.78,0.15,526.63,Apple Pay,Organic Search,Delivered,3.3,FALSE
+ORD-10299,24-02-2023,February,2023,Q1,CUST-3381,New York,Non-binary,21,Other,Watch,4,487.86,0.1,1756.3,PayPal,Social Media,Delivered,4,TRUE
+ORD-10300,01-06-2023,June,2023,Q2,CUST-9866,New York,Female,46,Home,Toaster,2,506.04,0.15,860.27,Credit Card,Organic Search,Delivered,4.5,TRUE
+ORD-10301,23-12-2023,December,2023,Q4,CUST-1769,Denver,Female,42,Other,Umbrella,2,313.89,0.2,502.22,Apple Pay,Social Media,Delivered,4.9,TRUE
+ORD-10302,15-08-2023,August,2023,Q3,CUST-7025,Boston,Non-binary,52,Electronics,Wireless Charger,2,378.03,0.2,604.85,Google Pay,Mobile App,Processing,4.1,TRUE
+ORD-10303,06-04-2023,April,2023,Q2,CUST-9418,Los Angeles,Female,20,Home,Curtains,2,590.32,0,1180.64,Apple Pay,Social Media,Returned,3.2,TRUE
+ORD-10304,30-12-2023,December,2023,Q4,CUST-1654,Chicago,Female,56,Clothing,Cap,3,18.3,0.05,52.16,Credit Card,Organic Search,Cancelled,4.4,FALSE
+ORD-10305,29-12-2023,December,2023,Q4,CUST-4603,Chicago,Non-binary,22,Sports,Knee Brace,5,224.48,0.2,897.92,Google Pay,Mobile App,Delivered,2.7,FALSE
+ORD-10306,19-06-2023,June,2023,Q2,CUST-5809,Houston,Non-binary,51,Electronics,Smart Watch,2,531.79,0.15,904.04,Apple Pay,Organic Search,Delivered,4.3,TRUE
+ORD-10307,11-11-2023,November,2023,Q4,CUST-4994,New York,Non-binary,38,Electronics,Smart Watch,4,155.6,0.15,529.04,Apple Pay,Website,Cancelled,2.5,FALSE
+ORD-10308,17-08-2023,August,2023,Q3,CUST-5856,Denver,Non-binary,30,Electronics,Keyboard,3,315.87,0.1,852.85,Debit Card,Organic Search,Delivered,1.3,TRUE
+ORD-10309,18-04-2023,April,2023,Q2,CUST-4492,Seattle,Non-binary,45,Clothing,Jeans,5,19.29,0,96.45,Credit Card,Mobile App,Shipped,3.2,FALSE
+ORD-10310,20-01-2023,January,2023,Q1,CUST-1889,Chicago,Female,53,Electronics,Laptop Stand,1,283.65,0,283.65,Credit Card,Organic Search,Delivered,4.3,FALSE
+ORD-10311,11-06-2023,June,2023,Q2,CUST-2938,Dallas,Male,59,Sports,Foam Roller,4,383.68,0.05,1457.98,Google Pay,Website,Delivered,4,TRUE
+ORD-10312,18-12-2023,December,2023,Q4,CUST-2417,Phoenix,Female,42,Electronics,Smart Watch,5,77.09,0.2,308.36,Apple Pay,Website,Delivered,2.9,TRUE
+ORD-10313,15-03-2023,March,2023,Q1,CUST-7113,New York,Non-binary,53,Clothing,Shorts,5,187.56,0.15,797.13,PayPal,Website,Delivered,1.2,FALSE
+ORD-10314,26-06-2023,June,2023,Q2,CUST-9397,Chicago,Male,29,Other,Phone Stand,1,193.24,0.15,164.25,PayPal,Organic Search,Delivered,4.3,TRUE
+ORD-10315,09-10-2023,October,2023,Q4,CUST-2198,Phoenix,Non-binary,22,Electronics,Laptop Stand,5,513.57,0.2,2054.28,Debit Card,Website,Delivered,1.8,FALSE
+ORD-10316,21-02-2023,February,2023,Q1,CUST-2143,Denver,Male,38,Home,Bed Sheets,2,407.71,0,815.42,Apple Pay,Email Campaign,Delivered,2.3,FALSE
+ORD-10317,11-06-2023,June,2023,Q2,CUST-3762,New York,Female,33,Other,Backpack,5,346.61,0.2,1386.44,PayPal,Email Campaign,Returned,2.1,FALSE
+ORD-10318,06-06-2023,June,2023,Q2,CUST-2783,Chicago,Non-binary,56,Clothing,Sneakers,4,285.77,0,1143.08,Credit Card,Social Media,Delivered,4.4,TRUE
+ORD-10319,09-02-2023,February,2023,Q1,CUST-1305,Seattle,Non-binary,58,Other,Sunglasses,3,444.12,0.15,1132.51,Credit Card,Organic Search,Shipped,3.3,TRUE
+ORD-10320,30-08-2023,August,2023,Q3,CUST-3435,Philadelphia,Female,32,Electronics,Keyboard,3,332.93,0.1,898.91,Google Pay,Social Media,Shipped,1.5,TRUE
+ORD-10321,11-11-2023,November,2023,Q4,CUST-9423,Chicago,Female,28,Sports,Gym Bag,5,21.2,0,106,PayPal,Organic Search,Shipped,4.8,TRUE
+ORD-10322,29-04-2023,April,2023,Q2,CUST-7052,Houston,Male,60,Sports,Gym Bag,1,143.01,0.05,135.86,PayPal,Organic Search,Delivered,4.6,FALSE
+ORD-10323,29-11-2023,November,2023,Q4,CUST-9542,Austin,Female,65,Sports,Skipping Rope,4,530.71,0,2122.84,Debit Card,Organic Search,Delivered,3.2,TRUE
+ORD-10324,09-02-2023,February,2023,Q1,CUST-7165,Denver,Male,51,Sports,Foam Roller,3,358.79,0.2,861.1,Apple Pay,Social Media,Delivered,4.3,FALSE
+ORD-10325,14-08-2023,August,2023,Q3,CUST-2263,Dallas,Non-binary,35,Sports,Skipping Rope,5,18.86,0,94.3,PayPal,Mobile App,Delivered,1.7,FALSE
+ORD-10326,28-02-2023,February,2023,Q1,CUST-8844,San Diego,Male,55,Other,Pen Set,2,257.55,0,515.1,PayPal,Email Campaign,Delivered,1.1,TRUE
+ORD-10327,20-09-2023,September,2023,Q3,CUST-3406,New York,Male,34,Clothing,Cap,5,109.26,0.15,464.36,PayPal,Organic Search,Delivered,4.8,TRUE
+ORD-10328,04-09-2023,September,2023,Q3,CUST-7730,San Jose,Male,55,Home,Coffee Maker,2,277.78,0.05,527.78,PayPal,Organic Search,Delivered,3.6,FALSE
+ORD-10329,28-04-2023,April,2023,Q2,CUST-3166,Los Angeles,Male,30,Clothing,Sneakers,4,363.97,0,1455.88,Google Pay,Organic Search,Delivered,3.7,TRUE
+ORD-10330,04-11-2023,November,2023,Q4,CUST-9706,Dallas,Male,23,Other,Pen Set,2,293.38,0.1,528.08,Apple Pay,Mobile App,Delivered,4.6,TRUE
+ORD-10331,24-12-2023,December,2023,Q4,CUST-4759,Boston,Female,42,Sports,Protein Shaker,4,231.67,0,926.68,Debit Card,Organic Search,Delivered,4.2,TRUE
+ORD-10332,12-02-2023,February,2023,Q1,CUST-9908,San Antonio,Female,30,Sports,Resistance Bands,3,294.13,0,882.39,Credit Card,Website,Delivered,3.3,TRUE
+ORD-10333,11-06-2023,June,2023,Q2,CUST-2746,Chicago,Female,59,Other,Notebook,4,397.91,0.15,1352.89,Google Pay,Social Media,Delivered,2,FALSE
+ORD-10334,23-07-2023,July,2023,Q3,CUST-7770,Dallas,Non-binary,48,Other,Wallet,5,176.2,0.15,748.85,PayPal,Social Media,Shipped,3.2,FALSE
+ORD-10335,23-07-2023,July,2023,Q3,CUST-2951,Jacksonville,Male,46,Home,Toaster,5,216.45,0.15,919.91,PayPal,Website,Shipped,1.9,FALSE
+ORD-10336,27-01-2023,January,2023,Q1,CUST-1086,Boston,Male,27,Home,Rug,5,422.78,0.15,1796.81,Apple Pay,Organic Search,Delivered,2.7,TRUE
+ORD-10337,16-07-2023,July,2023,Q3,CUST-7564,San Jose,Non-binary,51,Home,Blender,3,61.82,0,185.46,Debit Card,Organic Search,Cancelled,1.2,TRUE
+ORD-10338,23-09-2023,September,2023,Q3,CUST-1550,Boston,Non-binary,50,Sports,Skipping Rope,1,133,0.15,113.05,Google Pay,Mobile App,Delivered,3.5,TRUE
+ORD-10339,22-05-2023,May,2023,Q2,CUST-6785,Austin,Female,43,Home,Blender,1,585.75,0,585.75,Google Pay,Mobile App,Shipped,3.1,TRUE
+ORD-10340,26-10-2023,October,2023,Q4,CUST-5530,Houston,Non-binary,30,Electronics,Keyboard,3,439.79,0.1,1187.43,Apple Pay,Email Campaign,Delivered,3.3,FALSE
+ORD-10341,15-09-2023,September,2023,Q3,CUST-2917,Boston,Non-binary,34,Clothing,Shorts,5,77.28,0,386.4,Google Pay,Organic Search,Delivered,2,FALSE
+ORD-10342,23-06-2023,June,2023,Q2,CUST-8517,Austin,Female,55,Sports,Knee Brace,4,465.43,0.2,1489.38,Credit Card,Email Campaign,Returned,1.5,TRUE
+ORD-10343,30-06-2023,June,2023,Q2,CUST-1159,Jacksonville,Female,33,Sports,Jump Rope,2,483.09,0.05,917.87,Debit Card,Website,Delivered,2.6,FALSE
+ORD-10344,22-04-2023,April,2023,Q2,CUST-5408,Chicago,Non-binary,61,Electronics,Keyboard,2,293.78,0,587.56,PayPal,Email Campaign,Processing,3.9,TRUE
+ORD-10345,08-05-2023,May,2023,Q2,CUST-6833,Chicago,Male,25,Clothing,Jacket,2,149.09,0.2,238.54,Credit Card,Email Campaign,Processing,3.5,TRUE
+ORD-10346,21-05-2023,May,2023,Q2,CUST-9374,Phoenix,Female,32,Sports,Gym Bag,5,199.52,0.1,897.84,Google Pay,Mobile App,Delivered,1.2,FALSE
+ORD-10347,18-12-2023,December,2023,Q4,CUST-8490,Los Angeles,Non-binary,51,Sports,Protein Shaker,1,308.95,0.05,293.5,Apple Pay,Social Media,Shipped,3.8,TRUE
+ORD-10348,10-11-2023,November,2023,Q4,CUST-4066,Dallas,Female,33,Clothing,Shorts,5,73.94,0,369.7,Debit Card,Email Campaign,Processing,4.8,FALSE
+ORD-10349,25-12-2023,December,2023,Q4,CUST-6981,Seattle,Female,35,Home,Air Purifier,4,263.01,0.05,999.44,Apple Pay,Mobile App,Shipped,3.3,TRUE
+ORD-10350,15-07-2023,July,2023,Q3,CUST-3450,San Diego,Male,29,Electronics,Wireless Charger,2,339.87,0.2,543.79,Apple Pay,Email Campaign,Delivered,1.5,FALSE
+ORD-10351,25-01-2023,January,2023,Q1,CUST-3676,New York,Male,34,Sports,Water Bottle,3,343.85,0.1,928.4,Apple Pay,Website,Delivered,2.8,FALSE
+ORD-10352,12-05-2023,May,2023,Q2,CUST-7746,Los Angeles,Female,61,Home,Bed Sheets,3,342.8,0.2,822.72,Google Pay,Mobile App,Delivered,3.3,TRUE
+ORD-10353,17-08-2023,August,2023,Q3,CUST-7243,San Jose,Female,47,Home,Bed Sheets,3,408.82,0.05,1165.14,PayPal,Mobile App,Processing,3.6,FALSE
+ORD-10354,10-02-2023,February,2023,Q1,CUST-4739,Philadelphia,Female,59,Sports,Knee Brace,5,251.79,0,1258.95,Debit Card,Social Media,Delivered,3.4,FALSE
+ORD-10355,19-08-2023,August,2023,Q3,CUST-4012,Seattle,Male,26,Home,Curtains,3,452.52,0.1,1221.8,PayPal,Social Media,Delivered,4.8,TRUE
+ORD-10356,31-08-2023,August,2023,Q3,CUST-1431,Boston,Female,51,Clothing,T-Shirt,4,75.26,0,301.04,Credit Card,Website,Delivered,2,TRUE
+ORD-10357,26-05-2023,May,2023,Q2,CUST-3071,Chicago,Non-binary,28,Electronics,Earbuds,3,149.17,0.15,380.38,Credit Card,Website,Delivered,3.7,FALSE
+ORD-10358,16-08-2023,August,2023,Q3,CUST-9835,Chicago,Non-binary,56,Sports,Skipping Rope,5,561.89,0.1,2528.51,Apple Pay,Organic Search,Delivered,2.7,FALSE
+ORD-10359,15-08-2023,August,2023,Q3,CUST-7753,Phoenix,Male,37,Home,Curtains,5,147.87,0,739.35,Credit Card,Website,Delivered,3.1,TRUE
+ORD-10360,09-09-2023,September,2023,Q3,CUST-8816,Phoenix,Male,45,Home,Toaster,4,328.03,0.15,1115.3,Debit Card,Organic Search,Cancelled,1.9,TRUE
+ORD-10361,12-08-2023,August,2023,Q3,CUST-3675,Jacksonville,Non-binary,59,Other,Wallet,2,255.87,0.1,460.57,Apple Pay,Email Campaign,Delivered,1.9,TRUE
+ORD-10362,22-12-2023,December,2023,Q4,CUST-5664,Austin,Non-binary,52,Sports,Jump Rope,5,462.25,0.1,2080.12,Debit Card,Email Campaign,Shipped,1.8,TRUE
+ORD-10363,13-11-2023,November,2023,Q4,CUST-9060,Houston,Female,19,Clothing,T-Shirt,3,79.56,0.05,226.75,PayPal,Website,Delivered,4.9,TRUE
+ORD-10364,13-08-2023,August,2023,Q3,CUST-4814,Los Angeles,Male,18,Clothing,Yoga Pants,3,172.48,0.15,439.82,Apple Pay,Mobile App,Shipped,2.4,FALSE
+ORD-10365,19-06-2023,June,2023,Q2,CUST-3393,New York,Female,43,Sports,Gym Bag,4,422.71,0,1690.84,Credit Card,Organic Search,Delivered,2.9,TRUE
+ORD-10366,08-05-2023,May,2023,Q2,CUST-8257,Houston,Non-binary,20,Home,Pillow,1,86.35,0.2,69.08,PayPal,Email Campaign,Delivered,3.9,TRUE
+ORD-10367,15-06-2023,June,2023,Q2,CUST-1691,Jacksonville,Non-binary,51,Other,Sunglasses,4,242.64,0,970.56,Credit Card,Social Media,Delivered,2.9,FALSE
+ORD-10368,27-02-2023,February,2023,Q1,CUST-8113,Philadelphia,Male,28,Clothing,Sneakers,1,520.24,0,520.24,Debit Card,Organic Search,Delivered,1.5,TRUE
+ORD-10369,19-12-2023,December,2023,Q4,CUST-7084,Boston,Male,33,Electronics,iPhone Case,5,473.33,0.05,2248.32,PayPal,Email Campaign,Delivered,1.4,FALSE
+ORD-10370,02-10-2023,October,2023,Q4,CUST-3061,San Diego,Male,38,Electronics,iPhone Case,3,392.08,0.15,999.8,Google Pay,Social Media,Shipped,4.2,FALSE
+ORD-10371,09-05-2023,May,2023,Q2,CUST-8951,Jacksonville,Female,53,Clothing,Running Shoes,4,224.53,0,898.12,Debit Card,Organic Search,Processing,3.8,TRUE
+ORD-10372,28-08-2023,August,2023,Q3,CUST-3627,Los Angeles,Non-binary,27,Other,Backpack,5,218.38,0.15,928.12,Apple Pay,Social Media,Delivered,4.3,FALSE
+ORD-10373,10-01-2023,January,2023,Q1,CUST-6965,Boston,Non-binary,33,Sports,Yoga Mat,5,236.74,0,1183.7,Debit Card,Website,Shipped,3.6,FALSE
+ORD-10374,10-11-2023,November,2023,Q4,CUST-7714,Austin,Female,25,Clothing,Jeans,4,462.95,0,1851.8,Credit Card,Organic Search,Delivered,3.6,TRUE
+ORD-10375,09-04-2023,April,2023,Q2,CUST-7366,Austin,Female,51,Clothing,T-Shirt,1,133.22,0.05,126.56,Google Pay,Organic Search,Delivered,2,FALSE
+ORD-10376,02-12-2023,December,2023,Q4,CUST-2310,San Diego,Non-binary,21,Clothing,Cap,1,22.66,0,22.66,Debit Card,Organic Search,Delivered,4,FALSE
+ORD-10377,06-02-2023,February,2023,Q1,CUST-2276,Houston,Non-binary,24,Home,Desk Lamp,5,170.5,0,852.5,Credit Card,Mobile App,Processing,3.1,TRUE
+ORD-10378,13-10-2023,October,2023,Q4,CUST-7802,Jacksonville,Male,58,Clothing,Jeans,2,348.47,0,696.94,Google Pay,Social Media,Shipped,3.7,FALSE
+ORD-10379,22-06-2023,June,2023,Q2,CUST-9747,San Jose,Female,40,Electronics,Laptop Stand,2,336.73,0.1,606.11,Debit Card,Organic Search,Shipped,5,FALSE
+ORD-10380,08-11-2023,November,2023,Q4,CUST-9939,Houston,Female,53,Home,Pillow,4,498.3,0,1993.2,Debit Card,Social Media,Delivered,4.8,FALSE
+ORD-10381,09-01-2023,January,2023,Q1,CUST-5945,New York,Female,32,Sports,Yoga Mat,1,590.03,0.1,531.03,PayPal,Social Media,Delivered,1.1,FALSE
+ORD-10382,21-03-2023,March,2023,Q1,CUST-8542,Philadelphia,Male,26,Other,Phone Stand,5,348.84,0.1,1569.78,Debit Card,Social Media,Delivered,4.6,TRUE
+ORD-10383,19-10-2023,October,2023,Q4,CUST-2264,Jacksonville,Female,48,Clothing,Jacket,3,68.76,0.05,195.97,PayPal,Email Campaign,Cancelled,4.3,TRUE
+ORD-10384,15-07-2023,July,2023,Q3,CUST-1916,Denver,Female,40,Other,Watch,1,442.51,0.1,398.26,Apple Pay,Email Campaign,Delivered,4.7,TRUE
+ORD-10385,15-07-2023,July,2023,Q3,CUST-9591,New York,Female,52,Clothing,Cap,1,385.82,0.15,327.95,Google Pay,Mobile App,Delivered,2.3,TRUE
+ORD-10386,01-11-2023,November,2023,Q4,CUST-2475,Houston,Female,36,Clothing,Running Shoes,4,583.06,0.2,1865.79,Apple Pay,Mobile App,Delivered,1.5,TRUE
+ORD-10387,13-02-2023,February,2023,Q1,CUST-8118,Boston,Non-binary,26,Sports,Knee Brace,1,335.67,0,335.67,PayPal,Email Campaign,Delivered,3.2,FALSE
+ORD-10388,26-09-2023,September,2023,Q3,CUST-2173,Phoenix,Female,38,Sports,Knee Brace,2,343.28,0.15,583.58,Google Pay,Website,Delivered,1.5,FALSE
+ORD-10389,01-11-2023,November,2023,Q4,CUST-5994,Chicago,Female,57,Sports,Gym Bag,3,126.44,0,379.32,Apple Pay,Organic Search,Shipped,1.6,TRUE
+ORD-10390,13-02-2023,February,2023,Q1,CUST-1893,Houston,Non-binary,27,Clothing,Hoodie,3,106.25,0.15,270.94,Debit Card,Website,Delivered,2.4,TRUE
+ORD-10391,03-10-2023,October,2023,Q4,CUST-9952,Dallas,Female,53,Home,Curtains,4,28.31,0,113.24,Apple Pay,Organic Search,Delivered,3.9,TRUE
+ORD-10392,23-01-2023,January,2023,Q1,CUST-1984,Phoenix,Male,62,Electronics,Earbuds,5,545.03,0.1,2452.63,Google Pay,Social Media,Delivered,1.2,TRUE
+ORD-10393,04-07-2023,July,2023,Q3,CUST-1312,Phoenix,Non-binary,42,Electronics,Earbuds,3,402.84,0.15,1027.24,PayPal,Email Campaign,Processing,3,TRUE
+ORD-10394,12-04-2023,April,2023,Q2,CUST-8503,Dallas,Non-binary,19,Home,Curtains,5,325.96,0,1629.8,Credit Card,Mobile App,Delivered,4.7,FALSE
+ORD-10395,27-06-2023,June,2023,Q2,CUST-6822,Austin,Female,33,Home,Curtains,4,450.47,0,1801.88,Google Pay,Social Media,Shipped,4.2,FALSE
+ORD-10396,19-03-2023,March,2023,Q1,CUST-7436,Austin,Male,23,Sports,Yoga Mat,5,570.23,0,2851.15,Apple Pay,Organic Search,Delivered,4.8,TRUE
+ORD-10397,06-11-2023,November,2023,Q4,CUST-9883,Chicago,Male,59,Sports,Jump Rope,5,104.36,0,521.8,PayPal,Organic Search,Delivered,3.2,TRUE
+ORD-10398,16-03-2023,March,2023,Q1,CUST-3589,Philadelphia,Male,53,Clothing,Jacket,5,547.09,0.05,2598.68,Google Pay,Website,Shipped,1.7,TRUE
+ORD-10399,15-08-2023,August,2023,Q3,CUST-5485,Chicago,Male,24,Electronics,Smart Watch,4,577.3,0,2309.2,PayPal,Mobile App,Shipped,1.1,FALSE
+ORD-10400,29-04-2023,April,2023,Q2,CUST-6886,Los Angeles,Non-binary,48,Other,Sticky Notes,5,150.08,0,750.4,PayPal,Organic Search,Shipped,4.4,FALSE
+ORD-10401,25-03-2023,March,2023,Q1,CUST-1528,San Antonio,Male,35,Home,Air Purifier,4,302.5,0,1210,Apple Pay,Mobile App,Delivered,4,TRUE
+ORD-10402,12-11-2023,November,2023,Q4,CUST-6323,Seattle,Female,33,Clothing,Yoga Pants,2,557.36,0.05,1058.98,Apple Pay,Email Campaign,Delivered,4.1,FALSE
+ORD-10403,01-11-2023,November,2023,Q4,CUST-1630,Dallas,Male,46,Home,Pillow,5,564.4,0.1,2539.8,Apple Pay,Website,Delivered,4.5,TRUE
+ORD-10404,13-10-2023,October,2023,Q4,CUST-1807,Houston,Female,46,Other,Phone Stand,4,590.54,0,2362.16,Apple Pay,Social Media,Delivered,4.1,FALSE
+ORD-10405,20-12-2023,December,2023,Q4,CUST-3330,San Diego,Non-binary,46,Sports,Resistance Bands,4,187.24,0,748.96,Credit Card,Organic Search,Delivered,1.5,TRUE
+ORD-10406,21-08-2023,August,2023,Q3,CUST-4308,Denver,Female,23,Sports,Foam Roller,3,278.77,0,836.31,Debit Card,Social Media,Delivered,3.8,TRUE
+ORD-10407,05-07-2023,July,2023,Q3,CUST-7292,Jacksonville,Non-binary,57,Electronics,Bluetooth Speaker,1,428.14,0.15,363.92,PayPal,Email Campaign,Delivered,3.2,TRUE
+ORD-10408,18-03-2023,March,2023,Q1,CUST-3369,Chicago,Non-binary,21,Clothing,Sneakers,5,524.71,0.2,2098.84,Apple Pay,Social Media,Delivered,2.2,FALSE
+ORD-10409,02-01-2023,January,2023,Q1,CUST-5146,New York,Female,49,Home,Air Purifier,1,540.65,0,540.65,Apple Pay,Organic Search,Shipped,4.2,FALSE
+ORD-10410,29-07-2023,July,2023,Q3,CUST-1107,Houston,Non-binary,35,Clothing,Hoodie,5,400.79,0.05,1903.75,Google Pay,Organic Search,Delivered,4.3,TRUE
+ORD-10411,19-01-2023,January,2023,Q1,CUST-1531,Austin,Non-binary,56,Electronics,Laptop Stand,2,47.21,0,94.42,Debit Card,Social Media,Delivered,4.7,TRUE
+ORD-10412,09-11-2023,November,2023,Q4,CUST-3906,San Diego,Non-binary,55,Electronics,Earbuds,2,109.38,0,218.76,Debit Card,Website,Shipped,1.4,FALSE
+ORD-10413,07-08-2023,August,2023,Q3,CUST-2063,Phoenix,Female,26,Home,Bed Sheets,4,494.85,0.2,1583.52,Credit Card,Social Media,Processing,2.3,FALSE
+ORD-10414,20-10-2023,October,2023,Q4,CUST-9666,Los Angeles,Female,64,Other,Sunglasses,2,373.05,0,746.1,Google Pay,Social Media,Shipped,2.7,FALSE
+ORD-10415,08-03-2023,March,2023,Q1,CUST-9132,Dallas,Non-binary,58,Home,Rug,5,597.09,0,2985.45,Apple Pay,Email Campaign,Shipped,4.2,TRUE
+ORD-10416,17-11-2023,November,2023,Q4,CUST-4396,Boston,Non-binary,44,Home,Blender,1,84.15,0.05,79.94,Apple Pay,Website,Shipped,2.3,TRUE
+ORD-10417,07-06-2023,June,2023,Q2,CUST-6307,Boston,Male,25,Electronics,USB Hub,3,163.83,0,491.49,Debit Card,Social Media,Delivered,2.6,TRUE
+ORD-10418,03-09-2023,September,2023,Q3,CUST-1582,Austin,Male,48,Clothing,Hoodie,3,502.79,0.15,1282.11,PayPal,Email Campaign,Cancelled,4.6,FALSE
+ORD-10419,17-10-2023,October,2023,Q4,CUST-6169,Dallas,Non-binary,19,Sports,Foam Roller,1,503.54,0,503.54,PayPal,Organic Search,Shipped,3.7,FALSE
+ORD-10420,12-07-2023,July,2023,Q3,CUST-3719,San Jose,Non-binary,42,Electronics,Laptop Stand,3,506.83,0,1520.49,PayPal,Organic Search,Shipped,1.5,FALSE
+ORD-10421,02-05-2023,May,2023,Q2,CUST-5958,Houston,Non-binary,37,Home,Desk Lamp,3,257.11,0.05,732.76,PayPal,Website,Delivered,2.5,TRUE
+ORD-10422,05-09-2023,September,2023,Q3,CUST-3524,Houston,Female,48,Clothing,Yoga Pants,4,311.01,0.2,995.23,Google Pay,Social Media,Cancelled,4.1,TRUE
+ORD-10423,24-08-2023,August,2023,Q3,CUST-9558,Los Angeles,Male,37,Electronics,Keyboard,2,135.03,0,270.06,Credit Card,Organic Search,Delivered,4.5,FALSE
+ORD-10424,09-06-2023,June,2023,Q2,CUST-6114,Austin,Male,38,Sports,Yoga Mat,1,319.54,0.15,271.61,PayPal,Mobile App,Delivered,2.1,FALSE
+ORD-10425,28-02-2023,February,2023,Q1,CUST-9422,Los Angeles,Male,52,Sports,Dumbbells,3,102.35,0,307.05,Debit Card,Organic Search,Delivered,2.3,TRUE
+ORD-10426,10-11-2023,November,2023,Q4,CUST-9856,San Diego,Male,26,Home,Plant Pot,2,115.2,0,230.4,Credit Card,Email Campaign,Processing,4.6,TRUE
+ORD-10427,02-04-2023,April,2023,Q2,CUST-8304,San Jose,Female,37,Electronics,Earbuds,1,65.38,0.05,62.11,Debit Card,Mobile App,Shipped,3.9,TRUE
+ORD-10428,24-12-2023,December,2023,Q4,CUST-8464,Phoenix,Non-binary,59,Sports,Knee Brace,2,69.36,0.2,110.98,Apple Pay,Email Campaign,Delivered,1.9,TRUE
+ORD-10429,04-04-2023,April,2023,Q2,CUST-6412,Boston,Female,47,Clothing,Cap,3,549.02,0.05,1564.71,Apple Pay,Website,Shipped,1.3,TRUE
+ORD-10430,28-06-2023,June,2023,Q2,CUST-3087,Dallas,Male,43,Home,Curtains,4,509.77,0,2039.08,Credit Card,Social Media,Shipped,3.2,TRUE
+ORD-10431,03-05-2023,May,2023,Q2,CUST-9977,Chicago,Female,42,Home,Rug,4,249.48,0.05,948.02,Credit Card,Social Media,Shipped,1.8,FALSE
+ORD-10432,30-03-2023,March,2023,Q1,CUST-2276,Jacksonville,Non-binary,54,Sports,Knee Brace,3,333.55,0,1000.65,Apple Pay,Website,Shipped,3.4,FALSE
+ORD-10433,07-06-2023,June,2023,Q2,CUST-2140,San Jose,Male,61,Home,Rug,1,495.88,0,495.88,Google Pay,Email Campaign,Returned,2.3,TRUE
+ORD-10434,22-11-2023,November,2023,Q4,CUST-3403,Austin,Male,46,Electronics,USB Hub,2,534.05,0.2,854.48,Google Pay,Social Media,Processing,2.6,FALSE
+ORD-10435,14-12-2023,December,2023,Q4,CUST-8122,Jacksonville,Female,23,Clothing,Hoodie,3,190.35,0.2,456.84,Google Pay,Website,Delivered,3.4,FALSE
+ORD-10436,28-01-2023,January,2023,Q1,CUST-6885,Los Angeles,Female,19,Clothing,Jacket,1,231,0.1,207.9,PayPal,Email Campaign,Delivered,3.8,FALSE
+ORD-10437,19-04-2023,April,2023,Q2,CUST-8780,Chicago,Male,53,Home,Pillow,4,238.22,0.1,857.59,Apple Pay,Social Media,Shipped,4.4,TRUE
+ORD-10438,09-01-2023,January,2023,Q1,CUST-8974,Austin,Female,26,Home,Air Purifier,2,21.79,0.15,37.04,Credit Card,Mobile App,Delivered,3.6,FALSE
+ORD-10439,18-09-2023,September,2023,Q3,CUST-8373,San Antonio,Female,32,Sports,Knee Brace,4,379.6,0.05,1442.48,PayPal,Email Campaign,Delivered,3.4,FALSE
+ORD-10440,23-10-2023,October,2023,Q4,CUST-1620,San Jose,Female,63,Clothing,Jeans,3,255.34,0.1,689.42,Debit Card,Website,Delivered,3.3,TRUE
+ORD-10441,25-09-2023,September,2023,Q3,CUST-2449,Houston,Female,58,Clothing,Jeans,3,286.99,0,860.97,Credit Card,Organic Search,Processing,4.2,FALSE
+ORD-10442,29-08-2023,August,2023,Q3,CUST-8687,San Jose,Non-binary,39,Other,Notebook,3,327.99,0,983.97,Apple Pay,Social Media,Delivered,4.8,FALSE
+ORD-10443,05-06-2023,June,2023,Q2,CUST-5267,New York,Non-binary,48,Home,Air Purifier,1,421.6,0.1,379.44,Google Pay,Mobile App,Shipped,3.3,FALSE
+ORD-10444,16-09-2023,September,2023,Q3,CUST-5552,Phoenix,Male,57,Other,Notebook,3,298.58,0,895.74,Debit Card,Social Media,Delivered,4.4,TRUE
+ORD-10445,19-03-2023,March,2023,Q1,CUST-7058,Boston,Male,34,Electronics,Monitor,2,547.43,0.15,930.63,PayPal,Email Campaign,Shipped,1.7,TRUE
+ORD-10446,20-03-2023,March,2023,Q1,CUST-7765,Boston,Female,33,Home,Coffee Maker,2,363.39,0.2,581.42,Apple Pay,Mobile App,Processing,1.8,FALSE
+ORD-10447,24-07-2023,July,2023,Q3,CUST-8803,Jacksonville,Non-binary,32,Electronics,Wireless Charger,1,45.73,0.05,43.44,Apple Pay,Email Campaign,Delivered,2.9,TRUE
+ORD-10448,18-08-2023,August,2023,Q3,CUST-6172,Dallas,Non-binary,20,Other,Umbrella,1,183.94,0.2,147.15,Credit Card,Organic Search,Delivered,3.5,FALSE
+ORD-10449,20-02-2023,February,2023,Q1,CUST-7408,San Diego,Non-binary,65,Other,Watch,3,173.14,0.2,415.54,PayPal,Organic Search,Delivered,4.1,FALSE
+ORD-10450,04-02-2023,February,2023,Q1,CUST-2600,Dallas,Male,61,Clothing,Sneakers,5,21.19,0,105.95,Apple Pay,Social Media,Delivered,1.9,FALSE
+ORD-10451,30-01-2023,January,2023,Q1,CUST-4552,San Jose,Non-binary,25,Home,Blender,1,28.86,0,28.86,Credit Card,Website,Cancelled,4.4,TRUE
+ORD-10452,05-04-2023,April,2023,Q2,CUST-8650,Austin,Male,58,Sports,Knee Brace,2,539.16,0.15,916.57,Apple Pay,Social Media,Delivered,4.1,FALSE
+ORD-10453,15-07-2023,July,2023,Q3,CUST-1984,Phoenix,Female,29,Home,Air Purifier,1,177.21,0,177.21,Apple Pay,Website,Delivered,3,TRUE
+ORD-10454,15-03-2023,March,2023,Q1,CUST-8065,Houston,Non-binary,59,Other,Umbrella,2,392.61,0,785.22,Credit Card,Email Campaign,Delivered,3.9,TRUE
+ORD-10455,17-08-2023,August,2023,Q3,CUST-9154,Chicago,Non-binary,58,Electronics,Bluetooth Speaker,1,349.24,0,349.24,Credit Card,Website,Delivered,3.7,FALSE
+ORD-10456,29-12-2023,December,2023,Q4,CUST-9039,San Diego,Female,43,Clothing,Sneakers,4,351.16,0.1,1264.18,Credit Card,Organic Search,Cancelled,1.9,FALSE
+ORD-10457,20-06-2023,June,2023,Q2,CUST-7563,New York,Non-binary,59,Sports,Dumbbells,5,328.15,0,1640.75,Credit Card,Social Media,Shipped,3.1,FALSE
+ORD-10458,11-10-2023,October,2023,Q4,CUST-7294,Austin,Male,37,Electronics,Webcam,3,393.96,0,1181.88,Apple Pay,Website,Delivered,3.5,FALSE
+ORD-10459,19-01-2023,January,2023,Q1,CUST-4907,San Diego,Female,22,Sports,Dumbbells,4,445.16,0,1780.64,Google Pay,Social Media,Delivered,3,FALSE
+ORD-10460,22-01-2023,January,2023,Q1,CUST-4468,Boston,Non-binary,60,Electronics,iPhone Case,3,47.79,0.2,114.7,Google Pay,Email Campaign,Delivered,4.8,TRUE
+ORD-10461,08-09-2023,September,2023,Q3,CUST-8720,Denver,Non-binary,20,Other,Sunglasses,1,36.57,0,36.57,PayPal,Mobile App,Shipped,1.1,TRUE
+ORD-10462,30-10-2023,October,2023,Q4,CUST-2742,Los Angeles,Female,56,Home,Coffee Maker,4,372.57,0.2,1192.22,Google Pay,Mobile App,Delivered,1.3,TRUE
+ORD-10463,22-10-2023,October,2023,Q4,CUST-6268,Seattle,Male,20,Sports,Gym Bag,4,204.68,0.15,695.91,Google Pay,Mobile App,Delivered,2.3,TRUE
+ORD-10464,11-10-2023,October,2023,Q4,CUST-4991,Denver,Non-binary,20,Home,Air Purifier,4,113.31,0,453.24,PayPal,Website,Delivered,4.2,FALSE
+ORD-10465,02-04-2023,April,2023,Q2,CUST-5648,San Antonio,Non-binary,48,Clothing,Running Shoes,4,62.22,0,248.88,PayPal,Mobile App,Cancelled,1.6,FALSE
+ORD-10466,09-11-2023,November,2023,Q4,CUST-3949,Jacksonville,Female,57,Other,Travel Mug,4,154.96,0,619.84,Credit Card,Social Media,Shipped,2.4,TRUE
+ORD-10467,18-02-2023,February,2023,Q1,CUST-9842,Dallas,Male,47,Other,Sunglasses,2,83.74,0.1,150.73,PayPal,Social Media,Shipped,1.2,TRUE
+ORD-10468,23-01-2023,January,2023,Q1,CUST-6966,Phoenix,Male,45,Clothing,Dress,4,118.15,0.15,401.71,Debit Card,Social Media,Delivered,3.5,FALSE
+ORD-10469,22-03-2023,March,2023,Q1,CUST-8947,Dallas,Male,22,Electronics,Bluetooth Speaker,1,556.04,0,556.04,PayPal,Email Campaign,Shipped,3.4,FALSE
+ORD-10470,16-06-2023,June,2023,Q2,CUST-4884,Jacksonville,Female,30,Sports,Jump Rope,3,149.59,0,448.77,Apple Pay,Mobile App,Delivered,1.3,FALSE
+ORD-10471,21-08-2023,August,2023,Q3,CUST-7119,Chicago,Female,64,Electronics,Earbuds,2,141.46,0.1,254.63,PayPal,Social Media,Delivered,4.9,TRUE
+ORD-10472,24-05-2023,May,2023,Q2,CUST-8627,San Diego,Female,28,Home,Air Purifier,1,419.94,0,419.94,Debit Card,Mobile App,Delivered,4.5,TRUE
+ORD-10473,28-04-2023,April,2023,Q2,CUST-9548,San Diego,Male,55,Other,Backpack,5,582.53,0.2,2330.12,Apple Pay,Email Campaign,Delivered,2.1,FALSE
+ORD-10474,30-10-2023,October,2023,Q4,CUST-1083,San Antonio,Male,20,Clothing,Hoodie,3,269.04,0,807.12,Apple Pay,Organic Search,Cancelled,1.1,FALSE
+ORD-10475,13-10-2023,October,2023,Q4,CUST-7662,Houston,Male,40,Sports,Dumbbells,4,304.74,0,1218.96,Debit Card,Mobile App,Shipped,3.6,TRUE
+ORD-10476,20-10-2023,October,2023,Q4,CUST-1399,San Diego,Female,26,Electronics,Webcam,3,109.65,0.05,312.5,Apple Pay,Mobile App,Shipped,4.2,FALSE
+ORD-10477,20-06-2023,June,2023,Q2,CUST-5859,San Antonio,Female,62,Sports,Yoga Mat,1,240.15,0.15,204.13,Google Pay,Organic Search,Delivered,3.3,TRUE
+ORD-10478,21-09-2023,September,2023,Q3,CUST-6963,Denver,Male,25,Electronics,Monitor,3,445.42,0,1336.26,Apple Pay,Social Media,Cancelled,2.9,TRUE
+ORD-10479,04-02-2023,February,2023,Q1,CUST-4354,Chicago,Female,33,Home,Bed Sheets,2,394.18,0.15,670.11,Google Pay,Website,Delivered,3.6,TRUE
+ORD-10480,15-12-2023,December,2023,Q4,CUST-1892,Los Angeles,Female,40,Clothing,Sneakers,3,540.29,0.1,1458.78,Apple Pay,Email Campaign,Delivered,3,TRUE
+ORD-10481,14-11-2023,November,2023,Q4,CUST-2075,Houston,Female,23,Sports,Protein Shaker,5,541.18,0.05,2570.6,Credit Card,Email Campaign,Delivered,4.6,FALSE
+ORD-10482,17-03-2023,March,2023,Q1,CUST-4346,Dallas,Non-binary,19,Electronics,Bluetooth Speaker,2,176.43,0.15,299.93,Debit Card,Email Campaign,Delivered,4.9,TRUE
+ORD-10483,11-01-2023,January,2023,Q1,CUST-2031,New York,Male,51,Sports,Gym Bag,4,274.66,0.15,933.84,Debit Card,Email Campaign,Delivered,3.3,FALSE
+ORD-10484,23-08-2023,August,2023,Q3,CUST-3161,Denver,Female,28,Sports,Knee Brace,5,507.52,0.05,2410.72,Debit Card,Mobile App,Delivered,2.9,FALSE
+ORD-10485,13-11-2023,November,2023,Q4,CUST-9770,Phoenix,Male,29,Electronics,Laptop Stand,3,181.36,0,544.08,PayPal,Mobile App,Cancelled,2,TRUE
+ORD-10486,05-04-2023,April,2023,Q2,CUST-1568,Austin,Female,40,Home,Plant Pot,2,272.92,0,545.84,PayPal,Social Media,Delivered,2.8,TRUE
+ORD-10487,13-09-2023,September,2023,Q3,CUST-8504,Denver,Female,27,Other,Watch,1,553.45,0.05,525.78,Credit Card,Organic Search,Shipped,4.9,FALSE
+ORD-10488,21-10-2023,October,2023,Q4,CUST-8243,Philadelphia,Non-binary,25,Home,Curtains,3,582.22,0.2,1397.33,Apple Pay,Website,Shipped,1.6,TRUE
+ORD-10489,17-08-2023,August,2023,Q3,CUST-6347,New York,Non-binary,59,Home,Desk Lamp,4,376.25,0,1505,PayPal,Organic Search,Delivered,3.1,FALSE
+ORD-10490,13-12-2023,December,2023,Q4,CUST-2431,Dallas,Female,30,Clothing,Running Shoes,1,329.97,0.05,313.47,Apple Pay,Social Media,Shipped,3.4,TRUE
+ORD-10491,09-07-2023,July,2023,Q3,CUST-1199,Phoenix,Female,40,Home,Pillow,2,433.84,0.05,824.3,Debit Card,Email Campaign,Delivered,4.5,TRUE
+ORD-10492,25-03-2023,March,2023,Q1,CUST-7944,Jacksonville,Female,26,Clothing,Dress,4,485.16,0,1940.64,Google Pay,Organic Search,Processing,1.3,TRUE
+ORD-10493,30-10-2023,October,2023,Q4,CUST-2449,New York,Female,58,Home,Curtains,5,592.18,0,2960.9,Debit Card,Email Campaign,Shipped,1.7,FALSE
+ORD-10494,29-05-2023,May,2023,Q2,CUST-1691,Seattle,Female,55,Other,Backpack,2,123.81,0.05,235.24,Debit Card,Email Campaign,Delivered,3.2,FALSE
+ORD-10495,24-11-2023,November,2023,Q4,CUST-8742,Los Angeles,Non-binary,60,Clothing,Running Shoes,1,105.1,0,105.1,Debit Card,Email Campaign,Processing,1.7,TRUE
+ORD-10496,03-11-2023,November,2023,Q4,CUST-8872,San Jose,Female,34,Electronics,Bluetooth Speaker,3,303.43,0,910.29,Apple Pay,Website,Shipped,2.5,TRUE
+ORD-10497,25-08-2023,August,2023,Q3,CUST-3219,Philadelphia,Male,21,Home,Air Purifier,5,49.23,0,246.15,Debit Card,Social Media,Processing,2.7,FALSE
+ORD-10498,21-09-2023,September,2023,Q3,CUST-4002,Boston,Male,56,Electronics,Wireless Charger,3,324.82,0,974.46,PayPal,Organic Search,Delivered,2.3,FALSE
+ORD-10499,30-06-2023,June,2023,Q2,CUST-1211,Chicago,Non-binary,36,Home,Toaster,3,71.06,0.1,191.86,Debit Card,Email Campaign,Processing,2.6,TRUE
+ORD-10500,07-04-2023,April,2023,Q2,CUST-9612,Seattle,Non-binary,63,Electronics,USB Hub,2,309.48,0.2,495.17,Google Pay,Website,Shipped,2.7,TRUE
+ORD-10501,20-12-2023,December,2023,Q4,CUST-8240,Denver,Non-binary,51,Electronics,Laptop Stand,1,295.52,0,295.52,Debit Card,Mobile App,Delivered,3.8,TRUE
+ORD-10502,19-12-2023,December,2023,Q4,CUST-3053,Houston,Male,23,Electronics,USB Hub,2,516.24,0,1032.48,Apple Pay,Website,Delivered,1.3,FALSE
+ORD-10503,04-12-2023,December,2023,Q4,CUST-1971,San Diego,Male,34,Sports,Yoga Mat,2,78.07,0.2,124.91,Credit Card,Website,Delivered,2.2,TRUE
+ORD-10504,05-04-2023,April,2023,Q2,CUST-1479,Los Angeles,Male,65,Electronics,Bluetooth Speaker,5,135.16,0,675.8,Debit Card,Organic Search,Shipped,2.4,TRUE
+ORD-10505,20-02-2023,February,2023,Q1,CUST-1229,Dallas,Male,63,Other,Sticky Notes,2,310.37,0,620.74,PayPal,Social Media,Processing,1.7,TRUE
+ORD-10506,07-07-2023,July,2023,Q3,CUST-4033,San Diego,Non-binary,24,Electronics,USB Hub,5,513.01,0.05,2436.8,PayPal,Social Media,Shipped,4.9,FALSE
+ORD-10507,10-06-2023,June,2023,Q2,CUST-2807,Dallas,Male,49,Clothing,Jeans,2,253.43,0.2,405.49,Debit Card,Social Media,Delivered,3.2,TRUE
+ORD-10508,22-08-2023,August,2023,Q3,CUST-6111,Austin,Female,32,Electronics,Smart Watch,4,82.7,0,330.8,Google Pay,Email Campaign,Shipped,2.2,FALSE
+ORD-10509,02-04-2023,April,2023,Q2,CUST-9055,Austin,Male,43,Clothing,Yoga Pants,4,564.36,0,2257.44,Apple Pay,Organic Search,Delivered,3.6,TRUE
+ORD-10510,22-02-2023,February,2023,Q1,CUST-3764,Los Angeles,Female,30,Electronics,Laptop Stand,4,249.37,0.1,897.73,Debit Card,Mobile App,Shipped,3.4,FALSE
+ORD-10511,25-10-2023,October,2023,Q4,CUST-7557,Philadelphia,Female,60,Electronics,USB Hub,4,439.24,0,1756.96,Google Pay,Email Campaign,Delivered,5,FALSE
+ORD-10512,12-09-2023,September,2023,Q3,CUST-3205,New York,Male,65,Clothing,Dress,1,86.48,0.05,82.16,Credit Card,Website,Delivered,3,TRUE
+ORD-10513,05-06-2023,June,2023,Q2,CUST-2578,Boston,Male,60,Clothing,Shorts,5,412.33,0,2061.65,Google Pay,Email Campaign,Shipped,4.2,TRUE
+ORD-10514,25-06-2023,June,2023,Q2,CUST-9856,Dallas,Male,20,Home,Curtains,4,310.3,0.1,1117.08,Apple Pay,Website,Processing,2.5,FALSE
+ORD-10515,13-10-2023,October,2023,Q4,CUST-5965,Denver,Non-binary,28,Sports,Skipping Rope,4,36.05,0,144.2,Apple Pay,Email Campaign,Shipped,1.5,FALSE
+ORD-10516,11-10-2023,October,2023,Q4,CUST-8697,San Diego,Non-binary,28,Sports,Dumbbells,5,409.89,0.15,1742.03,Google Pay,Website,Shipped,2.6,FALSE
+ORD-10517,26-05-2023,May,2023,Q2,CUST-1461,San Jose,Male,26,Other,Umbrella,5,410.75,0.2,1643,Debit Card,Social Media,Delivered,4.2,TRUE
+ORD-10518,30-07-2023,July,2023,Q3,CUST-5001,Houston,Male,59,Home,Pillow,1,265.47,0,265.47,Debit Card,Organic Search,Delivered,1.3,TRUE
+ORD-10519,16-06-2023,June,2023,Q2,CUST-7921,San Jose,Non-binary,44,Home,Coffee Maker,3,114.32,0.1,308.66,Debit Card,Website,Delivered,3.8,TRUE
+ORD-10520,20-02-2023,February,2023,Q1,CUST-2639,Jacksonville,Non-binary,31,Home,Pillow,5,243.33,0.1,1094.99,Debit Card,Email Campaign,Processing,3,FALSE
+ORD-10521,14-04-2023,April,2023,Q2,CUST-2234,Seattle,Non-binary,31,Clothing,Cap,3,227.55,0.05,648.52,Debit Card,Social Media,Delivered,1.2,FALSE
+ORD-10522,18-02-2023,February,2023,Q1,CUST-5478,Los Angeles,Non-binary,51,Clothing,Cap,1,434.86,0.1,391.37,Apple Pay,Email Campaign,Delivered,1.8,TRUE
+ORD-10523,10-06-2023,June,2023,Q2,CUST-7591,Phoenix,Non-binary,50,Home,Rug,3,268.25,0.1,724.27,Apple Pay,Organic Search,Delivered,1.7,TRUE
+ORD-10524,28-08-2023,August,2023,Q3,CUST-9728,Boston,Non-binary,45,Other,Backpack,5,307.03,0.15,1304.88,Google Pay,Website,Delivered,3.1,FALSE
+ORD-10525,03-06-2023,June,2023,Q2,CUST-7721,Philadelphia,Male,58,Sports,Resistance Bands,2,103.03,0.15,175.15,PayPal,Email Campaign,Processing,2.1,FALSE
+ORD-10526,28-02-2023,February,2023,Q1,CUST-1453,Houston,Female,47,Clothing,Jacket,5,153.14,0,765.7,Apple Pay,Organic Search,Delivered,5,FALSE
+ORD-10527,13-05-2023,May,2023,Q2,CUST-5551,Austin,Non-binary,29,Electronics,USB Hub,2,174.54,0,349.08,Credit Card,Email Campaign,Shipped,4.1,TRUE
+ORD-10528,28-07-2023,July,2023,Q3,CUST-2479,San Antonio,Non-binary,26,Electronics,Smart Watch,5,189.32,0,946.6,PayPal,Website,Processing,3.3,TRUE
+ORD-10529,02-05-2023,May,2023,Q2,CUST-6134,Philadelphia,Non-binary,65,Other,Sticky Notes,5,162.31,0,811.55,Apple Pay,Mobile App,Delivered,4.7,TRUE
+ORD-10530,14-08-2023,August,2023,Q3,CUST-1916,San Diego,Non-binary,41,Clothing,Yoga Pants,2,140.25,0,280.5,Credit Card,Social Media,Delivered,3.2,FALSE
+ORD-10531,08-07-2023,July,2023,Q3,CUST-1345,Austin,Non-binary,20,Clothing,Jacket,2,227.35,0.15,386.5,Credit Card,Mobile App,Processing,2,FALSE
+ORD-10532,15-08-2023,August,2023,Q3,CUST-7438,Denver,Female,37,Home,Bed Sheets,1,327.92,0,327.92,Credit Card,Mobile App,Delivered,2.2,TRUE
+ORD-10533,11-02-2023,February,2023,Q1,CUST-9055,San Diego,Non-binary,44,Sports,Gym Bag,4,476.75,0,1907,Debit Card,Email Campaign,Processing,4.5,TRUE
+ORD-10534,05-11-2023,November,2023,Q4,CUST-9973,Jacksonville,Female,47,Clothing,Jacket,5,53.82,0.05,255.65,Credit Card,Website,Shipped,3.6,TRUE
+ORD-10535,06-06-2023,June,2023,Q2,CUST-2347,Los Angeles,Male,33,Sports,Resistance Bands,1,249.39,0.15,211.98,Google Pay,Mobile App,Delivered,4.4,FALSE
+ORD-10536,14-05-2023,May,2023,Q2,CUST-6367,Boston,Female,30,Home,Curtains,4,526,0,2104,Credit Card,Email Campaign,Delivered,2.5,FALSE
+ORD-10537,13-10-2023,October,2023,Q4,CUST-4747,Denver,Male,47,Sports,Knee Brace,2,27.13,0,54.26,PayPal,Social Media,Shipped,3.8,TRUE
+ORD-10538,18-03-2023,March,2023,Q1,CUST-7028,Chicago,Non-binary,25,Electronics,Earbuds,5,265.91,0,1329.55,Credit Card,Organic Search,Delivered,2.7,FALSE
+ORD-10539,17-05-2023,May,2023,Q2,CUST-9096,San Antonio,Male,45,Sports,Dumbbells,2,432.43,0,864.86,PayPal,Organic Search,Delivered,1.9,FALSE
+ORD-10540,15-01-2023,January,2023,Q1,CUST-5289,Houston,Non-binary,46,Clothing,Shorts,2,253.99,0,507.98,PayPal,Social Media,Delivered,3.3,FALSE
+ORD-10541,21-12-2023,December,2023,Q4,CUST-4476,Jacksonville,Female,63,Electronics,iPhone Case,4,92.92,0,371.68,Apple Pay,Organic Search,Delivered,2,TRUE
+ORD-10542,30-08-2023,August,2023,Q3,CUST-1745,New York,Female,50,Other,Notebook,1,209.72,0,209.72,Google Pay,Email Campaign,Cancelled,2.2,FALSE
+ORD-10543,14-05-2023,May,2023,Q2,CUST-9074,Denver,Female,47,Home,Air Purifier,5,39.06,0,195.3,PayPal,Website,Delivered,2.3,FALSE
+ORD-10544,13-09-2023,September,2023,Q3,CUST-5603,Jacksonville,Female,45,Clothing,Jacket,1,198.26,0,198.26,Debit Card,Social Media,Processing,3.5,FALSE
+ORD-10545,09-09-2023,September,2023,Q3,CUST-3478,Dallas,Non-binary,58,Other,Wallet,4,537.21,0,2148.84,Apple Pay,Website,Shipped,1.8,TRUE
+ORD-10546,28-12-2023,December,2023,Q4,CUST-2900,Denver,Female,20,Clothing,T-Shirt,1,290.09,0,290.09,Apple Pay,Social Media,Delivered,5,FALSE
+ORD-10547,17-03-2023,March,2023,Q1,CUST-2533,Houston,Female,29,Sports,Skipping Rope,1,509.82,0.2,407.86,PayPal,Organic Search,Delivered,4.3,TRUE
+ORD-10548,02-08-2023,August,2023,Q3,CUST-5033,Boston,Female,61,Other,Notebook,5,463.61,0,2318.05,Credit Card,Social Media,Cancelled,1.1,TRUE
+ORD-10549,15-06-2023,June,2023,Q2,CUST-2328,San Diego,Non-binary,60,Sports,Gym Bag,5,558.55,0,2792.75,Apple Pay,Email Campaign,Delivered,3.5,FALSE
+ORD-10550,15-11-2023,November,2023,Q4,CUST-6323,Jacksonville,Non-binary,54,Other,Notebook,3,582.32,0.15,1484.92,PayPal,Mobile App,Returned,4.5,FALSE
+ORD-10551,15-07-2023,July,2023,Q3,CUST-5180,Chicago,Male,43,Home,Desk Lamp,1,335.09,0.1,301.58,Credit Card,Website,Delivered,4.4,TRUE
+ORD-10552,20-03-2023,March,2023,Q1,CUST-9042,Boston,Female,65,Sports,Foam Roller,3,393.59,0.15,1003.65,Debit Card,Organic Search,Delivered,1.5,TRUE
+ORD-10553,01-09-2023,September,2023,Q3,CUST-7931,Los Angeles,Female,41,Home,Rug,2,301.43,0.05,572.72,Google Pay,Mobile App,Delivered,2.7,FALSE
+ORD-10554,13-12-2023,December,2023,Q4,CUST-3540,Denver,Female,51,Electronics,iPhone Case,5,214.92,0.05,1020.87,Google Pay,Website,Delivered,2.2,FALSE
+ORD-10555,17-12-2023,December,2023,Q4,CUST-5073,Dallas,Female,36,Electronics,Webcam,3,101.93,0,305.79,Google Pay,Website,Cancelled,3.2,TRUE
+ORD-10556,26-08-2023,August,2023,Q3,CUST-5151,Philadelphia,Female,55,Other,Pen Set,5,263.57,0,1317.85,Credit Card,Organic Search,Shipped,1.1,FALSE
+ORD-10557,27-12-2023,December,2023,Q4,CUST-8454,Boston,Non-binary,46,Clothing,T-Shirt,4,41.48,0.05,157.62,Google Pay,Social Media,Delivered,2.4,TRUE
+ORD-10558,13-05-2023,May,2023,Q2,CUST-2742,San Antonio,Non-binary,19,Clothing,T-Shirt,1,452.01,0.1,406.81,Credit Card,Email Campaign,Processing,1.5,TRUE
+ORD-10559,05-11-2023,November,2023,Q4,CUST-5961,San Jose,Non-binary,41,Sports,Skipping Rope,4,523.24,0.15,1779.02,Apple Pay,Social Media,Shipped,1.4,TRUE
+ORD-10560,07-04-2023,April,2023,Q2,CUST-4428,San Diego,Non-binary,27,Electronics,USB Hub,1,492.34,0.15,418.49,PayPal,Email Campaign,Processing,4.4,TRUE
+ORD-10561,12-01-2023,January,2023,Q1,CUST-3497,Jacksonville,Non-binary,46,Electronics,Wireless Charger,4,101.68,0.05,386.38,Apple Pay,Email Campaign,Delivered,1.1,FALSE
+ORD-10562,20-07-2023,July,2023,Q3,CUST-1129,Los Angeles,Non-binary,63,Other,Sunglasses,2,187.48,0.2,299.97,Apple Pay,Email Campaign,Delivered,4.4,FALSE
+ORD-10563,10-11-2023,November,2023,Q4,CUST-8993,Houston,Non-binary,21,Electronics,Webcam,4,299.37,0.1,1077.73,Google Pay,Website,Cancelled,2.7,FALSE
+ORD-10564,31-08-2023,August,2023,Q3,CUST-6681,San Diego,Non-binary,45,Other,Pen Set,3,537.33,0.05,1531.39,Credit Card,Mobile App,Delivered,2.2,TRUE
+ORD-10565,28-10-2023,October,2023,Q4,CUST-6556,Denver,Non-binary,63,Sports,Gym Bag,4,150.78,0,603.12,Apple Pay,Mobile App,Cancelled,4.5,FALSE
+ORD-10566,24-03-2023,March,2023,Q1,CUST-5627,Jacksonville,Non-binary,23,Sports,Gym Bag,4,482.86,0.2,1545.15,Apple Pay,Mobile App,Shipped,1.7,TRUE
+ORD-10567,05-06-2023,June,2023,Q2,CUST-1770,New York,Female,34,Other,Travel Mug,1,479.19,0.05,455.23,Debit Card,Mobile App,Delivered,1.7,TRUE
+ORD-10568,03-03-2023,March,2023,Q1,CUST-8968,Phoenix,Female,40,Electronics,Smart Watch,4,81.67,0,326.68,Credit Card,Organic Search,Delivered,2.1,TRUE
+ORD-10569,23-08-2023,August,2023,Q3,CUST-2817,Los Angeles,Non-binary,57,Other,Sticky Notes,1,428.25,0.05,406.84,Credit Card,Organic Search,Returned,1.2,TRUE
+ORD-10570,30-05-2023,May,2023,Q2,CUST-9288,San Diego,Non-binary,24,Clothing,Yoga Pants,2,547.93,0,1095.86,PayPal,Social Media,Shipped,2.3,TRUE
+ORD-10571,04-01-2023,January,2023,Q1,CUST-8760,Philadelphia,Female,50,Electronics,USB Hub,4,582.24,0.2,1863.17,PayPal,Website,Delivered,2.1,FALSE
+ORD-10572,04-08-2023,August,2023,Q3,CUST-3260,Boston,Female,44,Home,Blender,2,455.63,0.1,820.13,Apple Pay,Email Campaign,Shipped,4.8,FALSE
+ORD-10573,22-09-2023,September,2023,Q3,CUST-2389,Philadelphia,Female,43,Electronics,Webcam,2,465.54,0.15,791.42,PayPal,Email Campaign,Cancelled,1.2,TRUE
+ORD-10574,05-12-2023,December,2023,Q4,CUST-5845,San Antonio,Female,61,Clothing,Cap,1,586.97,0.15,498.92,Google Pay,Social Media,Processing,3.9,FALSE
+ORD-10575,17-03-2023,March,2023,Q1,CUST-8310,Austin,Male,52,Home,Desk Lamp,3,541.62,0.1,1462.37,Google Pay,Organic Search,Shipped,3.6,FALSE
+ORD-10576,21-06-2023,June,2023,Q2,CUST-3064,Dallas,Non-binary,36,Sports,Jump Rope,3,64.3,0.1,173.61,PayPal,Website,Delivered,3,FALSE
+ORD-10577,04-10-2023,October,2023,Q4,CUST-4954,Seattle,Female,64,Other,Wallet,2,28.7,0.2,45.92,Apple Pay,Organic Search,Delivered,1.4,TRUE
+ORD-10578,30-11-2023,November,2023,Q4,CUST-8352,Phoenix,Non-binary,65,Home,Toaster,5,222.37,0,1111.85,Credit Card,Email Campaign,Cancelled,2.4,TRUE
+ORD-10579,29-06-2023,June,2023,Q2,CUST-3293,Jacksonville,Female,51,Other,Sticky Notes,5,509.03,0,2545.15,PayPal,Website,Delivered,2.3,TRUE
+ORD-10580,30-07-2023,July,2023,Q3,CUST-2018,San Antonio,Male,48,Home,Curtains,1,100.73,0.05,95.69,PayPal,Email Campaign,Delivered,1.3,FALSE
+ORD-10581,16-05-2023,May,2023,Q2,CUST-7937,San Diego,Non-binary,49,Other,Phone Stand,5,470.61,0.2,1882.44,Apple Pay,Mobile App,Delivered,1.6,TRUE
+ORD-10582,28-09-2023,September,2023,Q3,CUST-4483,San Diego,Female,20,Sports,Skipping Rope,2,581.3,0.1,1046.34,PayPal,Organic Search,Delivered,2.5,TRUE
+ORD-10583,29-05-2023,May,2023,Q2,CUST-3511,Los Angeles,Female,37,Other,Umbrella,1,85.71,0.1,77.14,Debit Card,Social Media,Delivered,2.2,TRUE
+ORD-10584,26-05-2023,May,2023,Q2,CUST-9008,New York,Male,53,Clothing,T-Shirt,5,261.73,0,1308.65,Debit Card,Website,Delivered,4.5,FALSE
+ORD-10585,13-07-2023,July,2023,Q3,CUST-3175,Boston,Male,50,Sports,Knee Brace,3,345.97,0,1037.91,Apple Pay,Email Campaign,Delivered,3.7,TRUE
+ORD-10586,18-07-2023,July,2023,Q3,CUST-7478,Philadelphia,Non-binary,20,Home,Coffee Maker,5,403.73,0.05,1917.72,Apple Pay,Social Media,Delivered,3.6,TRUE
+ORD-10587,26-11-2023,November,2023,Q4,CUST-4152,San Jose,Non-binary,54,Electronics,Monitor,3,343.21,0,1029.63,Credit Card,Organic Search,Delivered,3.1,FALSE
+ORD-10588,03-04-2023,April,2023,Q2,CUST-5504,Boston,Male,33,Other,Notebook,1,400.08,0.1,360.07,Google Pay,Email Campaign,Returned,1.3,FALSE
+ORD-10589,24-06-2023,June,2023,Q2,CUST-7798,New York,Non-binary,38,Sports,Knee Brace,1,302.51,0,302.51,Apple Pay,Social Media,Delivered,1.4,TRUE
+ORD-10590,15-02-2023,February,2023,Q1,CUST-7672,Austin,Male,21,Other,Backpack,3,99.26,0,297.78,Google Pay,Social Media,Delivered,1.7,TRUE
+ORD-10591,15-06-2023,June,2023,Q2,CUST-2981,New York,Male,33,Home,Pillow,1,202.22,0.05,192.11,Google Pay,Organic Search,Delivered,1.9,FALSE
+ORD-10592,28-07-2023,July,2023,Q3,CUST-1473,San Antonio,Non-binary,32,Electronics,Wireless Charger,1,201.23,0.1,181.11,Credit Card,Social Media,Delivered,3.2,TRUE
+ORD-10593,17-08-2023,August,2023,Q3,CUST-9199,Houston,Male,41,Clothing,Jeans,2,193.2,0.05,367.08,Google Pay,Mobile App,Delivered,4.1,FALSE
+ORD-10594,14-11-2023,November,2023,Q4,CUST-3742,New York,Male,48,Other,Travel Mug,1,15.59,0.05,14.81,Debit Card,Organic Search,Delivered,2,FALSE
+ORD-10595,24-01-2023,January,2023,Q1,CUST-9750,San Jose,Male,37,Home,Blender,5,506.8,0,2534,Credit Card,Email Campaign,Delivered,3.8,TRUE
+ORD-10596,12-06-2023,June,2023,Q2,CUST-6613,Austin,Female,63,Other,Watch,4,138.35,0.1,498.06,Apple Pay,Social Media,Processing,2,FALSE
+ORD-10597,09-01-2023,January,2023,Q1,CUST-3190,Austin,Male,56,Home,Blender,4,576.01,0,2304.04,Apple Pay,Website,Cancelled,4.6,TRUE
+ORD-10598,11-02-2023,February,2023,Q1,CUST-2270,Dallas,Male,60,Sports,Protein Shaker,4,461.04,0.1,1659.74,Apple Pay,Website,Shipped,2.4,FALSE
+ORD-10599,23-12-2023,December,2023,Q4,CUST-3044,San Diego,Female,30,Other,Wallet,4,118.65,0.2,379.68,Apple Pay,Website,Returned,1.9,TRUE
+ORD-10600,17-11-2023,November,2023,Q4,CUST-4623,Houston,Female,41,Home,Bed Sheets,2,67.63,0.1,121.73,Credit Card,Social Media,Delivered,3,TRUE
+ORD-10601,19-10-2023,October,2023,Q4,CUST-3793,Dallas,Male,60,Electronics,USB Hub,4,79.9,0,319.6,Google Pay,Organic Search,Delivered,3.3,TRUE
+ORD-10602,27-04-2023,April,2023,Q2,CUST-5494,Houston,Non-binary,19,Other,Backpack,1,89.55,0.1,80.59,Google Pay,Organic Search,Processing,2,FALSE
+ORD-10603,10-08-2023,August,2023,Q3,CUST-7666,Phoenix,Male,61,Electronics,Earbuds,1,514.51,0,514.51,Google Pay,Email Campaign,Processing,3,TRUE
+ORD-10604,18-08-2023,August,2023,Q3,CUST-7420,Houston,Female,23,Clothing,Running Shoes,3,552.26,0.1,1491.1,Google Pay,Website,Delivered,5,TRUE
+ORD-10605,09-06-2023,June,2023,Q2,CUST-2584,New York,Female,45,Sports,Dumbbells,2,130.17,0,260.34,Credit Card,Organic Search,Delivered,4.2,FALSE
+ORD-10606,28-01-2023,January,2023,Q1,CUST-9514,Boston,Male,22,Home,Blender,1,292.04,0,292.04,Google Pay,Organic Search,Processing,2.8,TRUE
+ORD-10607,18-01-2023,January,2023,Q1,CUST-2065,Boston,Male,21,Sports,Knee Brace,1,65.04,0,65.04,Apple Pay,Website,Delivered,2.2,FALSE
+ORD-10608,15-07-2023,July,2023,Q3,CUST-7735,Houston,Non-binary,60,Electronics,Bluetooth Speaker,1,342.17,0,342.17,Google Pay,Website,Delivered,2.8,FALSE
+ORD-10609,12-12-2023,December,2023,Q4,CUST-8439,Dallas,Female,55,Sports,Knee Brace,5,74.25,0.15,315.56,PayPal,Website,Shipped,1.4,TRUE
+ORD-10610,12-05-2023,May,2023,Q2,CUST-8887,Jacksonville,Non-binary,46,Other,Sunglasses,5,88.7,0.1,399.15,PayPal,Mobile App,Delivered,1.6,TRUE
+ORD-10611,30-11-2023,November,2023,Q4,CUST-6098,San Jose,Non-binary,27,Electronics,Laptop Stand,3,356.95,0.1,963.76,PayPal,Email Campaign,Shipped,2.2,FALSE
+ORD-10612,14-12-2023,December,2023,Q4,CUST-4889,Dallas,Non-binary,21,Home,Bed Sheets,1,317.84,0.15,270.16,Apple Pay,Social Media,Delivered,1.8,TRUE
+ORD-10613,22-12-2023,December,2023,Q4,CUST-8657,San Jose,Non-binary,39,Clothing,Yoga Pants,3,125.77,0.05,358.44,Google Pay,Organic Search,Shipped,4.9,FALSE
+ORD-10614,22-01-2023,January,2023,Q1,CUST-1060,Austin,Male,62,Sports,Gym Bag,2,76.34,0.2,122.14,PayPal,Email Campaign,Delivered,3.5,TRUE
+ORD-10615,04-01-2023,January,2023,Q1,CUST-2208,Philadelphia,Male,53,Sports,Gym Bag,4,135.11,0,540.44,Credit Card,Mobile App,Delivered,2.2,TRUE
+ORD-10616,12-04-2023,April,2023,Q2,CUST-4587,Denver,Female,64,Other,Wallet,1,585.56,0,585.56,PayPal,Social Media,Delivered,4.4,TRUE
+ORD-10617,21-02-2023,February,2023,Q1,CUST-3248,San Antonio,Non-binary,25,Clothing,Hoodie,1,118.01,0,118.01,Debit Card,Mobile App,Delivered,2.2,TRUE
+ORD-10618,16-11-2023,November,2023,Q4,CUST-2071,Los Angeles,Male,26,Home,Bed Sheets,2,565.58,0.2,904.93,PayPal,Mobile App,Processing,3.1,FALSE
+ORD-10619,24-01-2023,January,2023,Q1,CUST-4098,Seattle,Non-binary,36,Home,Plant Pot,4,586.53,0,2346.12,PayPal,Social Media,Shipped,2,FALSE
+ORD-10620,11-02-2023,February,2023,Q1,CUST-2062,Chicago,Non-binary,42,Clothing,Jeans,5,533.21,0,2666.05,Google Pay,Social Media,Shipped,3,FALSE
+ORD-10621,11-09-2023,September,2023,Q3,CUST-7569,Austin,Non-binary,59,Clothing,Sneakers,3,322.4,0.05,918.84,Credit Card,Mobile App,Delivered,1.9,TRUE
+ORD-10622,13-07-2023,July,2023,Q3,CUST-7129,Phoenix,Non-binary,23,Sports,Jump Rope,4,142.88,0.05,542.94,PayPal,Website,Delivered,2.2,FALSE
+ORD-10623,22-06-2023,June,2023,Q2,CUST-8660,San Antonio,Female,41,Clothing,Cap,1,287.17,0.1,258.45,Apple Pay,Social Media,Delivered,2.1,TRUE
+ORD-10624,03-07-2023,July,2023,Q3,CUST-5825,Seattle,Non-binary,50,Clothing,Dress,2,170.39,0,340.78,Google Pay,Website,Cancelled,4.1,TRUE
+ORD-10625,13-04-2023,April,2023,Q2,CUST-6394,Phoenix,Female,65,Electronics,Bluetooth Speaker,1,225.74,0.1,203.17,Debit Card,Mobile App,Delivered,3.8,TRUE
+ORD-10626,27-06-2023,June,2023,Q2,CUST-7616,San Antonio,Non-binary,59,Other,Watch,1,465.49,0,465.49,Credit Card,Email Campaign,Shipped,3.6,TRUE
+ORD-10627,31-08-2023,August,2023,Q3,CUST-8679,Jacksonville,Female,39,Sports,Jump Rope,2,438.15,0,876.3,Credit Card,Social Media,Delivered,4.4,FALSE
+ORD-10628,16-01-2023,January,2023,Q1,CUST-3102,Phoenix,Non-binary,18,Sports,Jump Rope,4,278.23,0.1,1001.63,Apple Pay,Social Media,Delivered,2.4,FALSE
+ORD-10629,12-01-2023,January,2023,Q1,CUST-1527,Denver,Male,27,Sports,Foam Roller,5,190.29,0.1,856.3,Debit Card,Organic Search,Delivered,3.5,FALSE
+ORD-10630,07-04-2023,April,2023,Q2,CUST-6387,San Jose,Female,58,Sports,Jump Rope,4,52.27,0.05,198.63,Debit Card,Website,Delivered,1.7,TRUE
+ORD-10631,05-02-2023,February,2023,Q1,CUST-7322,Phoenix,Male,32,Electronics,Monitor,4,30.7,0,122.8,Debit Card,Organic Search,Cancelled,1.3,TRUE
+ORD-10632,30-07-2023,July,2023,Q3,CUST-2814,Chicago,Non-binary,44,Home,Rug,1,115.52,0.2,92.42,Apple Pay,Website,Delivered,2.6,TRUE
+ORD-10633,07-12-2023,December,2023,Q4,CUST-6084,San Jose,Male,50,Clothing,Hoodie,3,267.84,0.15,682.99,Apple Pay,Social Media,Delivered,1.8,TRUE
+ORD-10634,27-09-2023,September,2023,Q3,CUST-9043,San Diego,Female,54,Sports,Dumbbells,4,368.84,0,1475.36,Credit Card,Website,Delivered,2.2,FALSE
+ORD-10635,31-03-2023,March,2023,Q1,CUST-3942,Denver,Non-binary,64,Home,Toaster,4,373.62,0.2,1195.58,Apple Pay,Email Campaign,Delivered,2.5,TRUE
+ORD-10636,03-05-2023,May,2023,Q2,CUST-3587,Phoenix,Non-binary,52,Other,Pen Set,4,423.71,0,1694.84,Debit Card,Website,Processing,3.8,TRUE
+ORD-10637,09-02-2023,February,2023,Q1,CUST-9264,Boston,Female,44,Sports,Foam Roller,5,85.92,0,429.6,Apple Pay,Mobile App,Shipped,2,TRUE
+ORD-10638,25-08-2023,August,2023,Q3,CUST-7542,Seattle,Male,43,Sports,Yoga Mat,1,388.74,0.15,330.43,Credit Card,Website,Delivered,2,TRUE
+ORD-10639,08-10-2023,October,2023,Q4,CUST-8171,Chicago,Female,35,Home,Curtains,4,284.89,0,1139.56,PayPal,Mobile App,Shipped,4.4,TRUE
+ORD-10640,28-03-2023,March,2023,Q1,CUST-1183,Austin,Female,27,Clothing,Jacket,1,327.77,0.05,311.38,Apple Pay,Social Media,Delivered,1.7,TRUE
+ORD-10641,22-11-2023,November,2023,Q4,CUST-2684,San Antonio,Non-binary,37,Other,Sunglasses,4,422.59,0.2,1352.29,Apple Pay,Website,Processing,3.4,TRUE
+ORD-10642,13-04-2023,April,2023,Q2,CUST-7908,New York,Male,39,Sports,Jump Rope,2,234.17,0,468.34,PayPal,Website,Delivered,1.9,TRUE
+ORD-10643,17-06-2023,June,2023,Q2,CUST-4105,San Jose,Male,52,Clothing,T-Shirt,1,258.17,0,258.17,Apple Pay,Email Campaign,Delivered,1.5,TRUE
+ORD-10644,01-12-2023,December,2023,Q4,CUST-7376,Houston,Female,32,Electronics,Smart Watch,3,116.57,0.05,332.22,Credit Card,Social Media,Delivered,3.6,FALSE
+ORD-10645,03-11-2023,November,2023,Q4,CUST-2668,Jacksonville,Non-binary,54,Electronics,Bluetooth Speaker,2,255.49,0.2,408.78,PayPal,Social Media,Delivered,4.8,FALSE
+ORD-10646,19-12-2023,December,2023,Q4,CUST-8899,Los Angeles,Female,19,Sports,Resistance Bands,3,117.57,0.2,282.17,Google Pay,Organic Search,Delivered,2.8,TRUE
+ORD-10647,05-03-2023,March,2023,Q1,CUST-8020,Boston,Male,57,Other,Sticky Notes,1,151.07,0.1,135.96,Credit Card,Website,Delivered,1.6,FALSE
+ORD-10648,20-01-2023,January,2023,Q1,CUST-8270,Jacksonville,Female,26,Home,Blender,2,234.81,0.15,399.18,Debit Card,Social Media,Delivered,3.6,TRUE
+ORD-10649,19-06-2023,June,2023,Q2,CUST-4372,Dallas,Male,60,Other,Umbrella,3,454.07,0,1362.21,PayPal,Mobile App,Delivered,3.4,FALSE
+ORD-10650,03-02-2023,February,2023,Q1,CUST-2146,Houston,Male,58,Other,Wallet,2,273.78,0,547.56,PayPal,Mobile App,Processing,1.5,TRUE
+ORD-10651,07-08-2023,August,2023,Q3,CUST-6103,Chicago,Non-binary,30,Other,Phone Stand,2,153.24,0,306.48,PayPal,Email Campaign,Shipped,1.7,TRUE
+ORD-10652,14-04-2023,April,2023,Q2,CUST-8883,Los Angeles,Female,43,Home,Toaster,5,277.24,0.15,1178.27,Apple Pay,Mobile App,Delivered,2.9,FALSE
+ORD-10653,04-09-2023,September,2023,Q3,CUST-7249,San Antonio,Male,37,Other,Sticky Notes,4,459.79,0.2,1471.33,Google Pay,Organic Search,Delivered,1.6,TRUE
+ORD-10654,12-07-2023,July,2023,Q3,CUST-8878,Los Angeles,Female,26,Home,Pillow,4,193.92,0,775.68,Apple Pay,Mobile App,Delivered,1.6,TRUE
+ORD-10655,09-09-2023,September,2023,Q3,CUST-7812,San Antonio,Non-binary,41,Electronics,iPhone Case,5,442.27,0,2211.35,Apple Pay,Email Campaign,Delivered,2.2,TRUE
+ORD-10656,25-03-2023,March,2023,Q1,CUST-8148,Phoenix,Non-binary,40,Sports,Yoga Mat,1,240.12,0.1,216.11,Google Pay,Email Campaign,Delivered,3.5,FALSE
+ORD-10657,02-09-2023,September,2023,Q3,CUST-6921,Austin,Non-binary,61,Electronics,Earbuds,4,445.36,0,1781.44,Credit Card,Mobile App,Delivered,2,FALSE
+ORD-10658,24-03-2023,March,2023,Q1,CUST-2512,Austin,Non-binary,42,Clothing,Jacket,2,367.26,0.15,624.34,Apple Pay,Organic Search,Delivered,4.9,TRUE
+ORD-10659,10-05-2023,May,2023,Q2,CUST-9202,Dallas,Non-binary,42,Other,Sunglasses,4,112.01,0.05,425.64,Google Pay,Social Media,Shipped,3.9,TRUE
+ORD-10660,18-04-2023,April,2023,Q2,CUST-7520,Jacksonville,Female,18,Electronics,Monitor,3,491.32,0,1473.96,PayPal,Email Campaign,Cancelled,1,TRUE
+ORD-10661,09-08-2023,August,2023,Q3,CUST-7138,Chicago,Non-binary,26,Sports,Protein Shaker,4,397.89,0.15,1352.83,PayPal,Email Campaign,Delivered,1.7,TRUE
+ORD-10662,04-04-2023,April,2023,Q2,CUST-4143,Phoenix,Female,46,Sports,Knee Brace,2,123.6,0,247.2,Google Pay,Website,Processing,4.5,TRUE
+ORD-10663,02-02-2023,February,2023,Q1,CUST-4846,San Diego,Female,61,Electronics,Wireless Charger,1,235.97,0,235.97,Credit Card,Website,Delivered,1.2,TRUE
+ORD-10664,04-01-2023,January,2023,Q1,CUST-9520,Boston,Female,49,Other,Notebook,1,138.47,0.2,110.78,Apple Pay,Social Media,Delivered,3.4,FALSE
+ORD-10665,07-12-2023,December,2023,Q4,CUST-1937,Philadelphia,Female,24,Home,Bed Sheets,3,492.86,0,1478.58,Credit Card,Email Campaign,Delivered,4.5,FALSE
+ORD-10666,24-05-2023,May,2023,Q2,CUST-5072,Philadelphia,Female,57,Clothing,Running Shoes,5,86.89,0.1,391,Apple Pay,Organic Search,Returned,2.7,TRUE
+ORD-10667,24-01-2023,January,2023,Q1,CUST-6333,Austin,Female,32,Electronics,Smart Watch,1,385.76,0.2,308.61,Google Pay,Email Campaign,Returned,2.6,TRUE
+ORD-10668,25-12-2023,December,2023,Q4,CUST-7305,Phoenix,Non-binary,30,Home,Pillow,4,592.32,0.2,1895.42,PayPal,Organic Search,Cancelled,4.5,TRUE
+ORD-10669,08-10-2023,October,2023,Q4,CUST-8648,Chicago,Female,25,Clothing,Dress,1,191.29,0.15,162.6,Apple Pay,Organic Search,Returned,2,TRUE
+ORD-10670,15-01-2023,January,2023,Q1,CUST-6349,Denver,Female,35,Clothing,Yoga Pants,1,269.41,0.15,229,PayPal,Social Media,Delivered,3.7,TRUE
+ORD-10671,20-06-2023,June,2023,Q2,CUST-2059,Austin,Female,42,Clothing,Jeans,4,67.91,0.15,230.89,Apple Pay,Organic Search,Processing,4.9,FALSE
+ORD-10672,27-02-2023,February,2023,Q1,CUST-4082,Jacksonville,Male,54,Clothing,Hoodie,3,82.68,0,248.04,Debit Card,Mobile App,Delivered,4.4,FALSE
+ORD-10673,08-04-2023,April,2023,Q2,CUST-7941,Philadelphia,Female,61,Other,Notebook,3,51.2,0.1,138.24,PayPal,Organic Search,Processing,3.7,TRUE
+ORD-10674,11-06-2023,June,2023,Q2,CUST-5863,Seattle,Male,49,Electronics,Earbuds,1,329.9,0.05,313.4,Apple Pay,Mobile App,Delivered,3.4,TRUE
+ORD-10675,05-03-2023,March,2023,Q1,CUST-8836,Austin,Male,49,Electronics,Monitor,3,195.7,0.15,499.03,Debit Card,Email Campaign,Delivered,1.2,FALSE
+ORD-10676,02-04-2023,April,2023,Q2,CUST-7419,Phoenix,Non-binary,28,Clothing,Hoodie,2,424.74,0,849.48,Credit Card,Organic Search,Processing,2.6,FALSE
+ORD-10677,25-05-2023,May,2023,Q2,CUST-4196,Jacksonville,Non-binary,43,Sports,Gym Bag,4,243.77,0.1,877.57,Credit Card,Mobile App,Delivered,2.3,TRUE
+ORD-10678,23-12-2023,December,2023,Q4,CUST-3372,Houston,Male,65,Home,Curtains,2,352.64,0.05,670.02,PayPal,Website,Delivered,2.4,TRUE
+ORD-10679,29-01-2023,January,2023,Q1,CUST-8763,Chicago,Male,25,Clothing,Shorts,4,412.48,0,1649.92,Google Pay,Social Media,Delivered,3.4,TRUE
+ORD-10680,08-09-2023,September,2023,Q3,CUST-3826,Austin,Non-binary,42,Sports,Jump Rope,1,84.5,0.05,80.27,Credit Card,Email Campaign,Delivered,4.5,FALSE
+ORD-10681,12-02-2023,February,2023,Q1,CUST-9351,Houston,Male,55,Home,Curtains,3,21.79,0,65.37,Google Pay,Organic Search,Delivered,2.9,TRUE
+ORD-10682,26-12-2023,December,2023,Q4,CUST-3051,Los Angeles,Female,22,Other,Backpack,4,298.25,0.15,1014.05,Google Pay,Mobile App,Delivered,2.6,TRUE
+ORD-10683,08-09-2023,September,2023,Q3,CUST-9830,Jacksonville,Non-binary,25,Sports,Protein Shaker,5,473.33,0.1,2129.99,PayPal,Website,Delivered,1.7,TRUE
+ORD-10684,21-01-2023,January,2023,Q1,CUST-4378,Austin,Male,23,Electronics,Keyboard,4,483.3,0,1933.2,Google Pay,Social Media,Delivered,4.4,TRUE
+ORD-10685,29-03-2023,March,2023,Q1,CUST-1001,Houston,Female,20,Electronics,Bluetooth Speaker,5,189.67,0.1,853.51,Google Pay,Social Media,Delivered,3.6,FALSE
+ORD-10686,30-06-2023,June,2023,Q2,CUST-9365,Houston,Non-binary,24,Clothing,Cap,4,421.63,0.1,1517.87,Credit Card,Mobile App,Shipped,1.1,TRUE
+ORD-10687,30-10-2023,October,2023,Q4,CUST-3105,Jacksonville,Non-binary,45,Home,Blender,2,367.25,0,734.5,Credit Card,Organic Search,Delivered,2,FALSE
+ORD-10688,13-12-2023,December,2023,Q4,CUST-3346,Dallas,Male,22,Clothing,Shorts,4,63.7,0,254.8,Debit Card,Mobile App,Delivered,3.9,TRUE
+ORD-10689,14-07-2023,July,2023,Q3,CUST-5055,Los Angeles,Female,25,Sports,Resistance Bands,3,595.58,0.05,1697.4,Google Pay,Website,Delivered,3.7,FALSE
+ORD-10690,20-05-2023,May,2023,Q2,CUST-4698,Phoenix,Male,24,Electronics,Smart Watch,1,227.25,0,227.25,Apple Pay,Mobile App,Delivered,2.5,TRUE
+ORD-10691,29-10-2023,October,2023,Q4,CUST-9021,Los Angeles,Non-binary,40,Electronics,Laptop Stand,5,441.07,0,2205.35,Google Pay,Social Media,Processing,3.2,TRUE
+ORD-10692,03-04-2023,April,2023,Q2,CUST-9711,Dallas,Non-binary,43,Electronics,Laptop Stand,3,568.71,0.05,1620.82,Apple Pay,Organic Search,Delivered,1.5,TRUE
+ORD-10693,17-05-2023,May,2023,Q2,CUST-7064,Jacksonville,Male,61,Other,Backpack,2,98.46,0.1,177.23,Google Pay,Email Campaign,Delivered,3.8,TRUE
+ORD-10694,08-08-2023,August,2023,Q3,CUST-4748,Phoenix,Non-binary,23,Sports,Gym Bag,4,308.8,0,1235.2,Debit Card,Email Campaign,Delivered,4.1,TRUE
+ORD-10695,22-10-2023,October,2023,Q4,CUST-5683,Dallas,Female,18,Electronics,Bluetooth Speaker,2,567.75,0,1135.5,Apple Pay,Organic Search,Delivered,4.7,TRUE
+ORD-10696,30-09-2023,September,2023,Q3,CUST-7643,New York,Non-binary,30,Sports,Skipping Rope,5,415.8,0.15,1767.15,Credit Card,Email Campaign,Shipped,3.8,FALSE
+ORD-10697,28-03-2023,March,2023,Q1,CUST-9577,Denver,Male,29,Clothing,Jeans,5,39.78,0.05,188.95,Credit Card,Social Media,Shipped,4.4,FALSE
+ORD-10698,27-02-2023,February,2023,Q1,CUST-5092,Seattle,Non-binary,25,Electronics,Earbuds,4,236.77,0,947.08,Debit Card,Social Media,Delivered,2.9,FALSE
+ORD-10699,26-11-2023,November,2023,Q4,CUST-1580,Denver,Female,57,Clothing,Running Shoes,5,245.27,0,1226.35,Apple Pay,Website,Delivered,2.4,FALSE
+ORD-10700,06-04-2023,April,2023,Q2,CUST-1145,Los Angeles,Female,49,Home,Toaster,3,77.69,0,233.07,PayPal,Website,Delivered,3.1,TRUE
+ORD-10701,03-12-2023,December,2023,Q4,CUST-8711,San Antonio,Female,37,Sports,Dumbbells,4,19.04,0.2,60.93,Debit Card,Email Campaign,Delivered,4.6,FALSE
+ORD-10702,11-08-2023,August,2023,Q3,CUST-4251,Los Angeles,Male,36,Electronics,Webcam,4,109.67,0,438.68,Credit Card,Mobile App,Delivered,2.6,FALSE
+ORD-10703,17-05-2023,May,2023,Q2,CUST-9012,Dallas,Female,61,Electronics,Laptop Stand,2,569.8,0.15,968.66,PayPal,Social Media,Delivered,4,FALSE
+ORD-10704,11-01-2023,January,2023,Q1,CUST-6638,Dallas,Male,61,Other,Umbrella,2,79.19,0,158.38,PayPal,Website,Delivered,3.7,FALSE
+ORD-10705,25-05-2023,May,2023,Q2,CUST-8027,Houston,Non-binary,27,Sports,Knee Brace,1,269.08,0,269.08,Google Pay,Mobile App,Delivered,2,TRUE
+ORD-10706,22-02-2023,February,2023,Q1,CUST-9230,San Jose,Male,30,Home,Blender,4,131.07,0.15,445.64,Google Pay,Mobile App,Shipped,1.9,TRUE
+ORD-10707,07-08-2023,August,2023,Q3,CUST-4270,Los Angeles,Male,42,Sports,Yoga Mat,3,594.38,0,1783.14,Apple Pay,Organic Search,Delivered,2.2,TRUE
+ORD-10708,07-08-2023,August,2023,Q3,CUST-5985,Los Angeles,Female,41,Clothing,Sneakers,4,295.33,0.1,1063.19,Debit Card,Social Media,Shipped,3.8,TRUE
+ORD-10709,05-12-2023,December,2023,Q4,CUST-4473,Phoenix,Female,35,Home,Desk Lamp,2,38.92,0,77.84,Google Pay,Website,Shipped,2.7,FALSE
+ORD-10710,09-12-2023,December,2023,Q4,CUST-3134,Philadelphia,Female,65,Sports,Gym Bag,3,193.05,0,579.15,Debit Card,Organic Search,Delivered,3.1,FALSE
+ORD-10711,24-02-2023,February,2023,Q1,CUST-2971,New York,Non-binary,59,Clothing,Jacket,2,356.83,0,713.66,PayPal,Mobile App,Delivered,3.8,TRUE
+ORD-10712,31-08-2023,August,2023,Q3,CUST-4309,Dallas,Non-binary,27,Electronics,Keyboard,5,215.6,0.15,916.3,Credit Card,Mobile App,Returned,1.8,FALSE
+ORD-10713,02-03-2023,March,2023,Q1,CUST-2109,San Diego,Female,51,Other,Wallet,3,277.36,0.15,707.27,Google Pay,Website,Cancelled,1.7,FALSE
+ORD-10714,22-12-2023,December,2023,Q4,CUST-7512,San Diego,Non-binary,52,Clothing,Jacket,1,574.14,0,574.14,Google Pay,Website,Delivered,1.7,FALSE
+ORD-10715,05-04-2023,April,2023,Q2,CUST-4568,San Jose,Non-binary,18,Other,Umbrella,4,370.22,0,1480.88,Google Pay,Email Campaign,Delivered,3,FALSE
+ORD-10716,02-03-2023,March,2023,Q1,CUST-1747,Dallas,Male,36,Home,Blender,3,429.33,0.1,1159.19,Credit Card,Mobile App,Delivered,4.8,FALSE
+ORD-10717,18-04-2023,April,2023,Q2,CUST-1022,Austin,Female,58,Clothing,Jacket,1,390.81,0,390.81,Google Pay,Social Media,Delivered,2.3,FALSE
+ORD-10718,17-11-2023,November,2023,Q4,CUST-6824,Houston,Non-binary,35,Clothing,Shorts,5,187.51,0,937.55,PayPal,Social Media,Processing,4.9,TRUE
+ORD-10719,15-08-2023,August,2023,Q3,CUST-5403,Houston,Non-binary,58,Sports,Water Bottle,5,337.26,0.2,1349.04,Apple Pay,Mobile App,Delivered,2.8,FALSE
+ORD-10720,24-08-2023,August,2023,Q3,CUST-3885,Houston,Non-binary,49,Home,Air Purifier,4,69.81,0,279.24,PayPal,Social Media,Delivered,1.1,TRUE
+ORD-10721,06-02-2023,February,2023,Q1,CUST-8455,Denver,Non-binary,43,Clothing,Shorts,5,124.89,0,624.45,Credit Card,Organic Search,Delivered,1.5,TRUE
+ORD-10722,07-01-2023,January,2023,Q1,CUST-1716,Chicago,Male,23,Other,Pen Set,4,239.63,0,958.52,Debit Card,Mobile App,Shipped,4.8,TRUE
+ORD-10723,29-12-2023,December,2023,Q4,CUST-3281,San Diego,Non-binary,46,Electronics,Bluetooth Speaker,5,445.64,0,2228.2,PayPal,Social Media,Delivered,2.3,TRUE
+ORD-10724,06-10-2023,October,2023,Q4,CUST-1729,Los Angeles,Non-binary,36,Clothing,Running Shoes,5,419.84,0.15,1784.32,Credit Card,Organic Search,Delivered,4.5,FALSE
+ORD-10725,17-07-2023,July,2023,Q3,CUST-5699,Houston,Non-binary,42,Clothing,Running Shoes,2,29.04,0.05,55.18,Credit Card,Email Campaign,Delivered,1.7,TRUE
+ORD-10726,20-06-2023,June,2023,Q2,CUST-2389,Denver,Male,56,Clothing,Yoga Pants,3,224.03,0.1,604.88,PayPal,Mobile App,Delivered,2.7,FALSE
+ORD-10727,18-12-2023,December,2023,Q4,CUST-5702,Philadelphia,Male,35,Other,Backpack,4,102.88,0.15,349.79,Apple Pay,Social Media,Delivered,4.7,TRUE
+ORD-10728,17-08-2023,August,2023,Q3,CUST-8838,Seattle,Male,25,Electronics,Laptop Stand,2,202.35,0.05,384.46,Google Pay,Email Campaign,Shipped,4.8,FALSE
+ORD-10729,17-07-2023,July,2023,Q3,CUST-9097,San Antonio,Female,62,Clothing,Yoga Pants,3,596.94,0,1790.82,Apple Pay,Organic Search,Delivered,4.2,FALSE
+ORD-10730,03-10-2023,October,2023,Q4,CUST-9724,Dallas,Male,42,Clothing,Hoodie,4,259.92,0.05,987.7,Credit Card,Organic Search,Delivered,3.9,TRUE
+ORD-10731,09-01-2023,January,2023,Q1,CUST-8764,Chicago,Male,21,Electronics,USB Hub,3,16.68,0.2,40.03,Debit Card,Social Media,Delivered,4.4,TRUE
+ORD-10732,04-08-2023,August,2023,Q3,CUST-4679,New York,Non-binary,26,Home,Curtains,2,503.62,0.1,906.52,Credit Card,Mobile App,Delivered,2.5,TRUE
+ORD-10733,25-10-2023,October,2023,Q4,CUST-3591,New York,Male,41,Sports,Gym Bag,1,425.32,0.15,361.52,PayPal,Website,Delivered,2,TRUE
+ORD-10734,13-03-2023,March,2023,Q1,CUST-5907,San Diego,Female,64,Other,Umbrella,2,462.77,0.05,879.26,Debit Card,Email Campaign,Shipped,4.1,TRUE
+ORD-10735,17-01-2023,January,2023,Q1,CUST-3843,Dallas,Male,18,Home,Coffee Maker,2,50.1,0.15,85.17,Apple Pay,Email Campaign,Shipped,3.7,FALSE
+ORD-10736,27-04-2023,April,2023,Q2,CUST-3569,Phoenix,Male,51,Other,Watch,5,308.6,0.15,1311.55,Apple Pay,Mobile App,Delivered,4,FALSE
+ORD-10737,14-10-2023,October,2023,Q4,CUST-2264,Seattle,Non-binary,47,Other,Notebook,2,244.49,0.2,391.18,Apple Pay,Social Media,Shipped,3.6,FALSE
+ORD-10738,06-08-2023,August,2023,Q3,CUST-2776,Los Angeles,Male,41,Sports,Resistance Bands,1,484.95,0.15,412.21,Google Pay,Social Media,Delivered,1.1,FALSE
+ORD-10739,06-01-2023,January,2023,Q1,CUST-6064,Houston,Non-binary,30,Clothing,Jeans,1,53.21,0.1,47.89,Credit Card,Mobile App,Shipped,2.1,TRUE
+ORD-10740,08-06-2023,June,2023,Q2,CUST-6843,Boston,Female,43,Other,Travel Mug,1,43.11,0,43.11,Google Pay,Mobile App,Delivered,2.3,FALSE
+ORD-10741,15-09-2023,September,2023,Q3,CUST-3460,New York,Non-binary,42,Home,Air Purifier,1,208.82,0.15,177.5,Apple Pay,Organic Search,Delivered,4.5,TRUE
+ORD-10742,17-11-2023,November,2023,Q4,CUST-4794,Denver,Male,61,Home,Air Purifier,2,414.19,0,828.38,PayPal,Mobile App,Delivered,5,FALSE
+ORD-10743,09-08-2023,August,2023,Q3,CUST-7350,Houston,Male,57,Sports,Resistance Bands,3,185.14,0.1,499.88,Google Pay,Website,Delivered,4.8,FALSE
+ORD-10744,08-10-2023,October,2023,Q4,CUST-2428,San Diego,Male,47,Electronics,iPhone Case,2,463.3,0,926.6,Debit Card,Mobile App,Processing,4.7,TRUE
+ORD-10745,06-02-2023,February,2023,Q1,CUST-8548,Phoenix,Female,34,Electronics,Wireless Charger,5,227.55,0,1137.75,Apple Pay,Mobile App,Delivered,4.8,FALSE
+ORD-10746,14-11-2023,November,2023,Q4,CUST-3113,San Diego,Female,50,Electronics,Smart Watch,3,249.55,0.2,598.92,Google Pay,Social Media,Cancelled,2.5,FALSE
+ORD-10747,22-01-2023,January,2023,Q1,CUST-1934,Jacksonville,Male,62,Other,Travel Mug,3,528.28,0.15,1347.11,Google Pay,Website,Shipped,1.6,TRUE
+ORD-10748,07-02-2023,February,2023,Q1,CUST-8573,Austin,Male,40,Home,Pillow,2,348.53,0.2,557.65,Apple Pay,Email Campaign,Delivered,3.6,FALSE
+ORD-10749,10-08-2023,August,2023,Q3,CUST-6385,Los Angeles,Female,39,Electronics,Bluetooth Speaker,2,443.09,0.05,841.87,Google Pay,Email Campaign,Delivered,1.9,FALSE
+ORD-10750,29-08-2023,August,2023,Q3,CUST-4497,Philadelphia,Non-binary,20,Electronics,Wireless Charger,4,37.4,0,149.6,Google Pay,Email Campaign,Delivered,1.2,FALSE
+ORD-10751,12-01-2023,January,2023,Q1,CUST-7929,Phoenix,Female,58,Sports,Skipping Rope,2,46.64,0.2,74.62,PayPal,Website,Returned,1.6,FALSE
+ORD-10752,03-08-2023,August,2023,Q3,CUST-5250,Chicago,Male,23,Sports,Dumbbells,3,526.16,0.05,1499.56,Apple Pay,Social Media,Delivered,4.9,FALSE
+ORD-10753,01-09-2023,September,2023,Q3,CUST-3632,Jacksonville,Female,40,Clothing,Hoodie,3,566.04,0.05,1613.21,Google Pay,Email Campaign,Delivered,4.3,TRUE
+ORD-10754,12-06-2023,June,2023,Q2,CUST-8514,Denver,Male,49,Electronics,Monitor,5,99.6,0.15,423.3,Debit Card,Website,Delivered,4.2,FALSE
+ORD-10755,06-03-2023,March,2023,Q1,CUST-2596,New York,Male,65,Home,Rug,1,593.12,0.2,474.5,PayPal,Email Campaign,Shipped,3.8,TRUE
+ORD-10756,14-12-2023,December,2023,Q4,CUST-1235,Philadelphia,Female,19,Other,Umbrella,2,218.63,0,437.26,Debit Card,Social Media,Delivered,3,TRUE
+ORD-10757,05-10-2023,October,2023,Q4,CUST-6502,Los Angeles,Male,47,Sports,Skipping Rope,4,255.08,0,1020.32,Apple Pay,Social Media,Delivered,1.7,TRUE
+ORD-10758,19-12-2023,December,2023,Q4,CUST-5640,Jacksonville,Non-binary,24,Other,Umbrella,4,181.74,0.15,617.92,Credit Card,Website,Shipped,1.4,TRUE
+ORD-10759,16-11-2023,November,2023,Q4,CUST-2633,Austin,Female,50,Other,Umbrella,1,305.4,0.2,244.32,Google Pay,Website,Cancelled,3.7,FALSE
+ORD-10760,11-04-2023,April,2023,Q2,CUST-3038,Philadelphia,Female,44,Clothing,Hoodie,4,337.68,0,1350.72,Apple Pay,Website,Processing,4.8,TRUE
+ORD-10761,07-06-2023,June,2023,Q2,CUST-7794,Austin,Male,18,Other,Watch,3,529.57,0,1588.71,Apple Pay,Website,Processing,1.1,TRUE
+ORD-10762,20-10-2023,October,2023,Q4,CUST-4962,Dallas,Female,30,Home,Rug,5,200.72,0,1003.6,Google Pay,Email Campaign,Returned,4.3,FALSE
+ORD-10763,22-09-2023,September,2023,Q3,CUST-4784,Los Angeles,Non-binary,26,Clothing,Shorts,2,250.82,0,501.64,Google Pay,Website,Delivered,3.5,FALSE
+ORD-10764,17-02-2023,February,2023,Q1,CUST-8166,New York,Non-binary,55,Home,Rug,2,569.99,0,1139.98,PayPal,Website,Delivered,3.5,TRUE
+ORD-10765,21-08-2023,August,2023,Q3,CUST-6867,Chicago,Male,59,Other,Umbrella,1,449.27,0,449.27,PayPal,Social Media,Shipped,1.8,TRUE
+ORD-10766,18-11-2023,November,2023,Q4,CUST-2694,Los Angeles,Female,56,Sports,Water Bottle,1,175.85,0,175.85,Credit Card,Website,Delivered,1.6,FALSE
+ORD-10767,17-04-2023,April,2023,Q2,CUST-9045,Boston,Male,44,Clothing,Yoga Pants,1,304.13,0,304.13,Credit Card,Email Campaign,Delivered,4.8,TRUE
+ORD-10768,19-08-2023,August,2023,Q3,CUST-3945,Phoenix,Male,29,Clothing,Shorts,4,535.48,0.15,1820.63,Google Pay,Organic Search,Processing,4.4,TRUE
+ORD-10769,07-10-2023,October,2023,Q4,CUST-9548,Jacksonville,Female,25,Home,Bed Sheets,4,597.03,0.1,2149.31,PayPal,Organic Search,Delivered,1.1,TRUE
+ORD-10770,28-02-2023,February,2023,Q1,CUST-1483,Philadelphia,Male,32,Other,Phone Stand,2,141.54,0,283.08,Credit Card,Mobile App,Processing,2.1,FALSE
+ORD-10771,31-05-2023,May,2023,Q2,CUST-9123,San Antonio,Non-binary,43,Clothing,Yoga Pants,3,429.23,0.15,1094.54,PayPal,Social Media,Delivered,1.7,FALSE
+ORD-10772,09-06-2023,June,2023,Q2,CUST-4372,Jacksonville,Female,45,Sports,Dumbbells,5,478.99,0.1,2155.45,Apple Pay,Email Campaign,Delivered,3.4,FALSE
+ORD-10773,13-04-2023,April,2023,Q2,CUST-7126,Denver,Non-binary,22,Home,Plant Pot,1,370.27,0.05,351.76,Apple Pay,Mobile App,Delivered,4.6,FALSE
+ORD-10774,29-09-2023,September,2023,Q3,CUST-1490,Los Angeles,Male,38,Other,Umbrella,3,368.27,0.15,939.09,Apple Pay,Mobile App,Delivered,2.4,TRUE
+ORD-10775,04-03-2023,March,2023,Q1,CUST-1178,Jacksonville,Female,31,Clothing,Sneakers,3,99.85,0,299.55,Apple Pay,Organic Search,Delivered,4.2,TRUE
+ORD-10776,27-09-2023,September,2023,Q3,CUST-5555,Jacksonville,Non-binary,60,Other,Pen Set,4,180.91,0,723.64,Credit Card,Organic Search,Delivered,4.6,FALSE
+ORD-10777,10-09-2023,September,2023,Q3,CUST-5496,San Antonio,Male,25,Sports,Gym Bag,3,130.92,0,392.76,Apple Pay,Mobile App,Delivered,3.4,FALSE
+ORD-10778,22-10-2023,October,2023,Q4,CUST-8565,Phoenix,Male,43,Clothing,Cap,1,181.75,0.15,154.49,Credit Card,Organic Search,Returned,4.7,TRUE
+ORD-10779,01-08-2023,August,2023,Q3,CUST-5500,Philadelphia,Female,43,Home,Desk Lamp,1,289.89,0.2,231.91,Credit Card,Organic Search,Shipped,4.1,FALSE
+ORD-10780,10-09-2023,September,2023,Q3,CUST-2989,Seattle,Female,57,Other,Notebook,4,189.59,0.05,720.44,Credit Card,Website,Processing,1.9,TRUE
+ORD-10781,12-08-2023,August,2023,Q3,CUST-2442,Houston,Non-binary,41,Clothing,Yoga Pants,3,518.91,0.15,1323.22,Google Pay,Website,Delivered,4.7,TRUE
+ORD-10782,08-02-2023,February,2023,Q1,CUST-7218,Phoenix,Non-binary,28,Home,Desk Lamp,1,43.08,0,43.08,PayPal,Organic Search,Delivered,2.8,TRUE
+ORD-10783,23-11-2023,November,2023,Q4,CUST-3004,Dallas,Non-binary,33,Home,Air Purifier,5,534.36,0.05,2538.21,Google Pay,Email Campaign,Delivered,3.6,FALSE
+ORD-10784,01-06-2023,June,2023,Q2,CUST-6783,Dallas,Male,60,Home,Curtains,2,68.7,0.2,109.92,PayPal,Website,Shipped,1.3,FALSE
+ORD-10785,17-07-2023,July,2023,Q3,CUST-2712,Philadelphia,Male,55,Electronics,USB Hub,1,407.24,0.05,386.88,Google Pay,Organic Search,Delivered,4.4,FALSE
+ORD-10786,23-04-2023,April,2023,Q2,CUST-7317,San Diego,Non-binary,50,Sports,Resistance Bands,5,76.81,0,384.05,PayPal,Email Campaign,Cancelled,1.8,FALSE
+ORD-10787,28-11-2023,November,2023,Q4,CUST-8552,Denver,Male,65,Sports,Resistance Bands,3,571.62,0.1,1543.37,Credit Card,Mobile App,Delivered,1.1,FALSE
+ORD-10788,20-08-2023,August,2023,Q3,CUST-2938,Denver,Non-binary,23,Clothing,Jacket,1,293.6,0.1,264.24,Debit Card,Email Campaign,Delivered,1.8,FALSE
+ORD-10789,20-05-2023,May,2023,Q2,CUST-1805,Austin,Female,64,Other,Umbrella,5,210.24,0.05,998.64,Apple Pay,Mobile App,Delivered,2.2,FALSE
+ORD-10790,23-09-2023,September,2023,Q3,CUST-1817,Austin,Male,25,Clothing,Cap,3,324.79,0.05,925.65,PayPal,Website,Delivered,1.2,TRUE
+ORD-10791,22-05-2023,May,2023,Q2,CUST-7628,San Antonio,Female,24,Other,Watch,2,53.52,0,107.04,PayPal,Social Media,Delivered,3,TRUE
+ORD-10792,02-01-2023,January,2023,Q1,CUST-9245,Denver,Non-binary,57,Clothing,Sneakers,3,427.92,0,1283.76,Apple Pay,Social Media,Delivered,4.4,TRUE
+ORD-10793,22-08-2023,August,2023,Q3,CUST-1208,Austin,Female,45,Clothing,Sneakers,1,112.49,0,112.49,Debit Card,Website,Delivered,1.7,FALSE
+ORD-10794,26-10-2023,October,2023,Q4,CUST-5055,San Diego,Male,20,Electronics,Laptop Stand,1,362.49,0.05,344.37,Credit Card,Organic Search,Delivered,3.7,FALSE
+ORD-10795,18-02-2023,February,2023,Q1,CUST-6499,San Diego,Female,65,Clothing,Jeans,5,112.87,0,564.35,Debit Card,Organic Search,Delivered,2,FALSE
+ORD-10796,04-06-2023,June,2023,Q2,CUST-9484,Boston,Non-binary,56,Home,Bed Sheets,4,22.93,0,91.72,Apple Pay,Website,Shipped,2.1,TRUE
+ORD-10797,02-07-2023,July,2023,Q3,CUST-5003,San Jose,Non-binary,62,Clothing,Shorts,2,400.73,0,801.46,Apple Pay,Social Media,Delivered,1.8,TRUE
+ORD-10798,14-12-2023,December,2023,Q4,CUST-8360,Denver,Non-binary,29,Clothing,Shorts,1,579.79,0.15,492.82,Debit Card,Social Media,Delivered,4.6,FALSE
+ORD-10799,24-10-2023,October,2023,Q4,CUST-6624,Seattle,Non-binary,25,Other,Umbrella,3,195.95,0,587.85,Apple Pay,Email Campaign,Delivered,3.3,FALSE
+ORD-10800,17-03-2023,March,2023,Q1,CUST-3461,Dallas,Female,57,Home,Coffee Maker,1,306.87,0.15,260.84,Google Pay,Mobile App,Delivered,2.2,FALSE
+ORD-10801,25-05-2023,May,2023,Q2,CUST-3022,New York,Female,37,Electronics,Wireless Charger,1,280.51,0,280.51,Credit Card,Email Campaign,Processing,2.4,TRUE
+ORD-10802,15-09-2023,September,2023,Q3,CUST-3540,Los Angeles,Non-binary,35,Electronics,Wireless Charger,2,219.88,0,439.76,PayPal,Mobile App,Shipped,2.7,TRUE
+ORD-10803,08-05-2023,May,2023,Q2,CUST-7328,San Antonio,Female,24,Home,Blender,1,291.81,0,291.81,Debit Card,Social Media,Processing,3.4,TRUE
+ORD-10804,16-12-2023,December,2023,Q4,CUST-5096,Chicago,Female,53,Other,Umbrella,3,485.56,0,1456.68,PayPal,Social Media,Shipped,2.2,FALSE
+ORD-10805,12-08-2023,August,2023,Q3,CUST-9627,San Diego,Non-binary,38,Other,Travel Mug,5,122.27,0.2,489.08,Google Pay,Social Media,Delivered,2.9,FALSE
+ORD-10806,14-01-2023,January,2023,Q1,CUST-7896,Los Angeles,Male,57,Sports,Foam Roller,4,284.85,0.1,1025.46,Debit Card,Mobile App,Returned,3.3,FALSE
+ORD-10807,28-01-2023,January,2023,Q1,CUST-7433,Chicago,Female,60,Clothing,Cap,5,541.45,0,2707.25,Credit Card,Email Campaign,Shipped,4.2,FALSE
+ORD-10808,24-02-2023,February,2023,Q1,CUST-2595,Seattle,Female,54,Electronics,Bluetooth Speaker,1,173.05,0.15,147.09,Apple Pay,Social Media,Delivered,4.5,TRUE
+ORD-10809,15-03-2023,March,2023,Q1,CUST-9115,Chicago,Male,61,Other,Phone Stand,1,425.42,0.1,382.88,PayPal,Social Media,Delivered,3.5,TRUE
+ORD-10810,20-03-2023,March,2023,Q1,CUST-2983,Dallas,Male,33,Sports,Knee Brace,2,82.1,0,164.2,PayPal,Website,Shipped,2.9,FALSE
+ORD-10811,05-04-2023,April,2023,Q2,CUST-9957,Phoenix,Non-binary,61,Sports,Yoga Mat,1,190.46,0.05,180.94,Apple Pay,Organic Search,Processing,1.5,TRUE
+ORD-10812,04-05-2023,May,2023,Q2,CUST-9956,Houston,Female,48,Electronics,Laptop Stand,2,493.85,0.15,839.55,Debit Card,Social Media,Delivered,3.7,FALSE
+ORD-10813,24-02-2023,February,2023,Q1,CUST-7960,Chicago,Male,36,Home,Toaster,4,240.71,0.2,770.27,Apple Pay,Website,Delivered,3.3,TRUE
+ORD-10814,14-11-2023,November,2023,Q4,CUST-6811,Chicago,Female,64,Other,Watch,1,392.39,0.15,333.53,Apple Pay,Social Media,Delivered,1,TRUE
+ORD-10815,26-09-2023,September,2023,Q3,CUST-2028,Chicago,Non-binary,27,Home,Rug,5,138.31,0.15,587.82,Debit Card,Organic Search,Delivered,2.4,TRUE
+ORD-10816,27-11-2023,November,2023,Q4,CUST-8729,San Jose,Non-binary,29,Home,Toaster,4,54.9,0.2,175.68,Google Pay,Organic Search,Delivered,4.1,FALSE
+ORD-10817,27-10-2023,October,2023,Q4,CUST-7615,Los Angeles,Male,19,Clothing,Sneakers,5,573.79,0,2868.95,PayPal,Mobile App,Shipped,1.4,TRUE
+ORD-10818,02-05-2023,May,2023,Q2,CUST-3850,Jacksonville,Female,44,Sports,Skipping Rope,3,459.55,0.2,1102.92,Credit Card,Website,Delivered,3.4,TRUE
+ORD-10819,20-11-2023,November,2023,Q4,CUST-3851,Philadelphia,Male,62,Electronics,Bluetooth Speaker,4,461.56,0.1,1661.62,Apple Pay,Email Campaign,Processing,1.5,TRUE
+ORD-10820,26-04-2023,April,2023,Q2,CUST-3655,San Antonio,Non-binary,30,Clothing,Jacket,4,270.95,0,1083.8,Credit Card,Organic Search,Delivered,1.1,TRUE
+ORD-10821,28-07-2023,July,2023,Q3,CUST-2179,Philadelphia,Male,61,Clothing,Running Shoes,2,537.58,0,1075.16,Google Pay,Email Campaign,Delivered,1.8,TRUE
+ORD-10822,14-10-2023,October,2023,Q4,CUST-2100,San Diego,Female,58,Other,Travel Mug,5,220.98,0.1,994.41,Apple Pay,Website,Processing,3.3,TRUE
+ORD-10823,27-01-2023,January,2023,Q1,CUST-6421,New York,Male,36,Other,Watch,1,83.99,0,83.99,Debit Card,Email Campaign,Shipped,3.8,TRUE
+ORD-10824,23-09-2023,September,2023,Q3,CUST-9192,Phoenix,Female,57,Clothing,Jacket,1,327.64,0,327.64,Credit Card,Organic Search,Cancelled,3.8,TRUE
+ORD-10825,23-06-2023,June,2023,Q2,CUST-4285,Philadelphia,Male,26,Other,Travel Mug,3,397.14,0,1191.42,PayPal,Organic Search,Delivered,4.3,FALSE
+ORD-10826,09-11-2023,November,2023,Q4,CUST-1579,Philadelphia,Male,44,Electronics,USB Hub,4,57.65,0.1,207.54,Google Pay,Organic Search,Shipped,4.7,FALSE
+ORD-10827,17-09-2023,September,2023,Q3,CUST-6738,San Antonio,Female,37,Clothing,Jacket,1,75.88,0.05,72.09,PayPal,Website,Delivered,4.7,TRUE
+ORD-10828,17-12-2023,December,2023,Q4,CUST-8899,New York,Female,42,Clothing,Jeans,5,518.27,0.15,2202.65,PayPal,Email Campaign,Shipped,3.8,TRUE
+ORD-10829,30-06-2023,June,2023,Q2,CUST-8152,Denver,Male,33,Electronics,Webcam,1,539.83,0,539.83,PayPal,Website,Delivered,3.4,TRUE
+ORD-10830,08-01-2023,January,2023,Q1,CUST-5094,Seattle,Male,22,Sports,Protein Shaker,5,41.78,0.2,167.12,Credit Card,Mobile App,Processing,2.8,FALSE
+ORD-10831,30-05-2023,May,2023,Q2,CUST-7517,San Diego,Non-binary,25,Electronics,Smart Watch,3,367.41,0,1102.23,Credit Card,Website,Delivered,2,TRUE
+ORD-10832,07-07-2023,July,2023,Q3,CUST-5795,Seattle,Non-binary,33,Sports,Gym Bag,2,274.47,0,548.94,Google Pay,Social Media,Shipped,2.3,TRUE
+ORD-10833,06-09-2023,September,2023,Q3,CUST-4335,Denver,Male,51,Electronics,Smart Watch,4,427.72,0.1,1539.79,PayPal,Social Media,Delivered,4,TRUE
+ORD-10834,24-12-2023,December,2023,Q4,CUST-8434,Los Angeles,Male,49,Electronics,Smart Watch,2,35.98,0,71.96,Credit Card,Social Media,Delivered,2.1,FALSE
+ORD-10835,16-07-2023,July,2023,Q3,CUST-7268,San Antonio,Female,20,Home,Coffee Maker,1,178.27,0.1,160.44,PayPal,Mobile App,Delivered,2.5,FALSE
+ORD-10836,28-06-2023,June,2023,Q2,CUST-6508,Denver,Female,55,Other,Notebook,3,33.31,0.2,79.94,PayPal,Website,Cancelled,2.4,FALSE
+ORD-10837,14-12-2023,December,2023,Q4,CUST-9761,San Diego,Female,54,Sports,Yoga Mat,1,338.68,0.15,287.88,Google Pay,Organic Search,Delivered,2,FALSE
+ORD-10838,16-12-2023,December,2023,Q4,CUST-2401,Houston,Non-binary,36,Sports,Jump Rope,2,546.01,0,1092.02,Debit Card,Organic Search,Returned,2.6,FALSE
+ORD-10839,08-11-2023,November,2023,Q4,CUST-6028,San Jose,Non-binary,38,Home,Toaster,3,472.72,0.2,1134.53,Debit Card,Mobile App,Delivered,2.8,TRUE
+ORD-10840,03-09-2023,September,2023,Q3,CUST-4569,San Antonio,Male,55,Sports,Yoga Mat,4,36.65,0,146.6,Credit Card,Social Media,Shipped,4.6,FALSE
+ORD-10841,22-05-2023,May,2023,Q2,CUST-9108,Chicago,Male,58,Electronics,Webcam,2,165.93,0.2,265.49,PayPal,Mobile App,Delivered,4.5,TRUE
+ORD-10842,14-08-2023,August,2023,Q3,CUST-1687,Dallas,Non-binary,32,Clothing,Yoga Pants,1,122.79,0.1,110.51,Credit Card,Social Media,Delivered,4.9,TRUE
+ORD-10843,25-02-2023,February,2023,Q1,CUST-8271,Los Angeles,Non-binary,22,Home,Rug,1,366.34,0,366.34,PayPal,Mobile App,Delivered,2.3,FALSE
+ORD-10844,13-01-2023,January,2023,Q1,CUST-6902,Philadelphia,Female,59,Sports,Dumbbells,4,527.37,0,2109.48,Debit Card,Email Campaign,Delivered,4.8,FALSE
+ORD-10845,18-03-2023,March,2023,Q1,CUST-1418,Los Angeles,Non-binary,31,Other,Notebook,2,230.46,0,460.92,Debit Card,Organic Search,Cancelled,3.9,FALSE
+ORD-10846,18-03-2023,March,2023,Q1,CUST-2285,Los Angeles,Male,54,Clothing,Shorts,5,34.07,0.15,144.8,Google Pay,Organic Search,Delivered,3.5,FALSE
+ORD-10847,30-08-2023,August,2023,Q3,CUST-9525,San Diego,Female,35,Other,Pen Set,5,481.95,0.1,2168.78,PayPal,Organic Search,Shipped,2.2,TRUE
+ORD-10848,01-03-2023,March,2023,Q1,CUST-8291,Jacksonville,Female,41,Home,Blender,3,150.07,0,450.21,Credit Card,Social Media,Shipped,3.2,TRUE
+ORD-10849,03-08-2023,August,2023,Q3,CUST-3052,Denver,Non-binary,33,Home,Curtains,5,149.75,0.2,599,Apple Pay,Organic Search,Delivered,3.7,FALSE
+ORD-10850,04-08-2023,August,2023,Q3,CUST-3431,San Jose,Female,58,Home,Bed Sheets,3,84.01,0.05,239.43,PayPal,Mobile App,Delivered,4.5,TRUE
+ORD-10851,31-12-2023,December,2023,Q4,CUST-2654,Chicago,Male,45,Clothing,Yoga Pants,4,169.08,0.1,608.69,Credit Card,Mobile App,Cancelled,5,TRUE
+ORD-10852,07-03-2023,March,2023,Q1,CUST-4955,Jacksonville,Female,25,Other,Phone Stand,4,543.99,0,2175.96,Debit Card,Social Media,Delivered,3.4,TRUE
+ORD-10853,19-11-2023,November,2023,Q4,CUST-8138,Phoenix,Female,62,Electronics,Bluetooth Speaker,3,570.7,0.05,1626.5,PayPal,Mobile App,Delivered,3.9,TRUE
+ORD-10854,29-11-2023,November,2023,Q4,CUST-6250,San Diego,Male,50,Clothing,Running Shoes,5,361.93,0.15,1538.2,Google Pay,Social Media,Delivered,4.8,TRUE
+ORD-10855,23-09-2023,September,2023,Q3,CUST-9326,Seattle,Female,36,Clothing,Jacket,4,214.55,0.1,772.38,Debit Card,Email Campaign,Processing,2.3,TRUE
+ORD-10856,22-10-2023,October,2023,Q4,CUST-6150,Los Angeles,Female,36,Clothing,Running Shoes,2,266.86,0,533.72,PayPal,Website,Processing,2.2,FALSE
+ORD-10857,07-11-2023,November,2023,Q4,CUST-4795,Austin,Female,27,Sports,Jump Rope,2,183.76,0,367.52,Credit Card,Mobile App,Shipped,3.2,TRUE
+ORD-10858,03-10-2023,October,2023,Q4,CUST-1109,San Diego,Male,41,Electronics,Monitor,1,576.52,0.1,518.87,PayPal,Social Media,Shipped,4.8,FALSE
+ORD-10859,26-02-2023,February,2023,Q1,CUST-2965,San Diego,Female,49,Sports,Protein Shaker,2,501.16,0,1002.32,Debit Card,Website,Shipped,4.5,FALSE
+ORD-10860,08-02-2023,February,2023,Q1,CUST-9307,Philadelphia,Female,47,Electronics,Smart Watch,1,450.4,0,450.4,Google Pay,Website,Delivered,3.8,FALSE
+ORD-10861,24-09-2023,September,2023,Q3,CUST-1583,Austin,Non-binary,18,Electronics,Earbuds,1,560.44,0.2,448.35,PayPal,Mobile App,Delivered,3.3,TRUE
+ORD-10862,06-04-2023,April,2023,Q2,CUST-5630,Chicago,Male,58,Clothing,Jacket,4,103.59,0.2,331.49,Credit Card,Organic Search,Shipped,4.4,TRUE
+ORD-10863,17-04-2023,April,2023,Q2,CUST-1635,San Antonio,Non-binary,34,Electronics,Earbuds,1,302.05,0.1,271.85,Google Pay,Email Campaign,Shipped,3.5,TRUE
+ORD-10864,03-06-2023,June,2023,Q2,CUST-5786,Austin,Female,49,Home,Curtains,5,399.31,0,1996.55,Apple Pay,Organic Search,Processing,2.4,FALSE
+ORD-10865,28-05-2023,May,2023,Q2,CUST-8326,Philadelphia,Male,60,Home,Coffee Maker,2,80.73,0.2,129.17,Apple Pay,Website,Delivered,1.7,FALSE
+ORD-10866,05-09-2023,September,2023,Q3,CUST-9014,San Jose,Female,61,Electronics,Smart Watch,4,427.32,0.2,1367.42,PayPal,Website,Processing,2.2,TRUE
+ORD-10867,12-12-2023,December,2023,Q4,CUST-7412,Boston,Female,45,Sports,Yoga Mat,5,466.5,0,2332.5,Apple Pay,Social Media,Delivered,4.6,FALSE
+ORD-10868,07-06-2023,June,2023,Q2,CUST-4625,San Jose,Male,52,Sports,Jump Rope,3,387.22,0,1161.66,PayPal,Website,Delivered,4.8,FALSE
+ORD-10869,11-01-2023,January,2023,Q1,CUST-2478,Boston,Non-binary,39,Clothing,Cap,5,26.65,0.15,113.26,Debit Card,Organic Search,Processing,1.3,TRUE
+ORD-10870,02-10-2023,October,2023,Q4,CUST-4757,Phoenix,Male,41,Other,Sunglasses,3,328.25,0,984.75,Debit Card,Email Campaign,Delivered,1.9,TRUE
+ORD-10871,22-02-2023,February,2023,Q1,CUST-8944,New York,Male,36,Electronics,iPhone Case,1,456.75,0.1,411.07,Debit Card,Website,Delivered,1.9,TRUE
+ORD-10872,02-12-2023,December,2023,Q4,CUST-5423,Seattle,Male,22,Electronics,Wireless Charger,1,490.6,0.05,466.07,Credit Card,Organic Search,Delivered,3.9,FALSE
+ORD-10873,18-02-2023,February,2023,Q1,CUST-7408,Houston,Non-binary,37,Electronics,iPhone Case,5,368.85,0,1844.25,Debit Card,Email Campaign,Shipped,3,TRUE
+ORD-10874,02-12-2023,December,2023,Q4,CUST-7169,Phoenix,Female,23,Home,Toaster,4,133.56,0,534.24,PayPal,Email Campaign,Delivered,3.2,FALSE
+ORD-10875,12-09-2023,September,2023,Q3,CUST-7106,Boston,Non-binary,63,Home,Rug,5,158.1,0,790.5,Credit Card,Email Campaign,Shipped,1.9,TRUE
+ORD-10876,25-02-2023,February,2023,Q1,CUST-6446,Chicago,Non-binary,23,Sports,Jump Rope,4,231.35,0.1,832.86,Credit Card,Organic Search,Shipped,1.7,FALSE
+ORD-10877,31-08-2023,August,2023,Q3,CUST-4808,New York,Female,34,Other,Sunglasses,1,97.68,0.1,87.91,Apple Pay,Social Media,Delivered,4,TRUE
+ORD-10878,03-01-2023,January,2023,Q1,CUST-4427,Boston,Non-binary,49,Electronics,Smart Watch,5,365.26,0.2,1461.04,Google Pay,Email Campaign,Delivered,2.3,TRUE
+ORD-10879,11-02-2023,February,2023,Q1,CUST-7974,Jacksonville,Male,42,Home,Curtains,4,315.94,0.2,1011.01,PayPal,Website,Cancelled,1.6,TRUE
+ORD-10880,20-01-2023,January,2023,Q1,CUST-9113,Chicago,Non-binary,51,Clothing,Hoodie,4,523.8,0,2095.2,Apple Pay,Mobile App,Processing,4,FALSE
+ORD-10881,13-12-2023,December,2023,Q4,CUST-6281,San Jose,Female,54,Sports,Yoga Mat,3,83.79,0,251.37,PayPal,Mobile App,Delivered,2.2,TRUE
+ORD-10882,25-08-2023,August,2023,Q3,CUST-6409,Denver,Non-binary,64,Other,Wallet,5,368.64,0.05,1751.04,PayPal,Mobile App,Delivered,3.1,FALSE
+ORD-10883,04-02-2023,February,2023,Q1,CUST-1091,Phoenix,Non-binary,30,Electronics,Smart Watch,4,119.85,0.05,455.43,PayPal,Website,Returned,3.2,FALSE
+ORD-10884,04-02-2023,February,2023,Q1,CUST-4703,Philadelphia,Non-binary,18,Electronics,iPhone Case,5,289.19,0,1445.95,PayPal,Social Media,Delivered,2.1,FALSE
+ORD-10885,11-05-2023,May,2023,Q2,CUST-4319,Los Angeles,Non-binary,27,Other,Watch,3,380.33,0.05,1083.94,Credit Card,Mobile App,Delivered,2.1,FALSE
+ORD-10886,27-11-2023,November,2023,Q4,CUST-6409,San Jose,Non-binary,56,Other,Pen Set,2,481.18,0.1,866.12,Debit Card,Organic Search,Shipped,3.7,FALSE
+ORD-10887,16-02-2023,February,2023,Q1,CUST-3400,Chicago,Male,48,Clothing,T-Shirt,1,473.27,0,473.27,Credit Card,Social Media,Cancelled,1.3,TRUE
+ORD-10888,17-06-2023,June,2023,Q2,CUST-2921,Houston,Non-binary,43,Clothing,Jeans,4,263.86,0.05,1002.67,Apple Pay,Email Campaign,Delivered,3.8,FALSE
+ORD-10889,20-04-2023,April,2023,Q2,CUST-5550,Jacksonville,Male,45,Home,Rug,3,325.45,0.1,878.71,Google Pay,Email Campaign,Returned,3,FALSE
+ORD-10890,13-01-2023,January,2023,Q1,CUST-8636,Boston,Non-binary,40,Electronics,Keyboard,4,396.47,0,1585.88,Apple Pay,Mobile App,Processing,3.5,TRUE
+ORD-10891,11-04-2023,April,2023,Q2,CUST-9618,Houston,Male,55,Sports,Gym Bag,2,560.92,0,1121.84,Debit Card,Social Media,Delivered,1.4,FALSE
+ORD-10892,28-11-2023,November,2023,Q4,CUST-8843,San Antonio,Male,62,Home,Rug,1,369.96,0,369.96,Debit Card,Social Media,Delivered,3.5,TRUE
+ORD-10893,28-11-2023,November,2023,Q4,CUST-2702,New York,Female,19,Sports,Knee Brace,4,301.83,0.05,1146.95,Google Pay,Mobile App,Shipped,3.8,TRUE
+ORD-10894,29-01-2023,January,2023,Q1,CUST-2021,Philadelphia,Male,52,Clothing,Yoga Pants,4,502.93,0,2011.72,Debit Card,Mobile App,Delivered,3.6,TRUE
+ORD-10895,07-07-2023,July,2023,Q3,CUST-7605,San Antonio,Non-binary,60,Home,Bed Sheets,2,544.85,0.1,980.73,Credit Card,Website,Delivered,1.8,TRUE
+ORD-10896,08-11-2023,November,2023,Q4,CUST-9281,San Antonio,Male,58,Home,Coffee Maker,2,274.39,0,548.78,Credit Card,Social Media,Delivered,2.1,FALSE
+ORD-10897,14-02-2023,February,2023,Q1,CUST-8585,Los Angeles,Male,23,Electronics,Smart Watch,4,347.38,0.15,1181.09,PayPal,Website,Delivered,1.7,TRUE
+ORD-10898,11-02-2023,February,2023,Q1,CUST-5042,Phoenix,Non-binary,59,Clothing,Running Shoes,2,388.2,0.05,737.58,PayPal,Mobile App,Processing,2.2,FALSE
+ORD-10899,31-07-2023,July,2023,Q3,CUST-4084,Phoenix,Male,29,Home,Air Purifier,3,97.15,0,291.45,Debit Card,Social Media,Delivered,3.8,FALSE
+ORD-10900,25-11-2023,November,2023,Q4,CUST-3793,New York,Non-binary,42,Electronics,Webcam,3,353.54,0,1060.62,PayPal,Organic Search,Delivered,3.3,FALSE
+ORD-10901,10-10-2023,October,2023,Q4,CUST-5406,Los Angeles,Non-binary,31,Home,Toaster,2,215.18,0.1,387.32,Debit Card,Mobile App,Processing,2.9,TRUE
+ORD-10902,28-10-2023,October,2023,Q4,CUST-7191,Austin,Non-binary,20,Electronics,Keyboard,2,293,0.05,556.7,Debit Card,Website,Delivered,3.5,TRUE
+ORD-10903,21-02-2023,February,2023,Q1,CUST-6865,Phoenix,Male,47,Clothing,Shorts,4,210.81,0.15,716.75,Google Pay,Mobile App,Delivered,4,FALSE
+ORD-10904,24-07-2023,July,2023,Q3,CUST-4990,Phoenix,Non-binary,41,Other,Travel Mug,5,351.94,0.05,1671.71,Google Pay,Social Media,Delivered,2.9,FALSE
+ORD-10905,25-02-2023,February,2023,Q1,CUST-5413,San Jose,Female,55,Home,Desk Lamp,2,461.46,0.1,830.63,Credit Card,Mobile App,Delivered,3,FALSE
+ORD-10906,13-03-2023,March,2023,Q1,CUST-6458,Boston,Male,23,Other,Phone Stand,2,571.62,0.1,1028.92,Debit Card,Mobile App,Delivered,4.2,FALSE
+ORD-10907,13-04-2023,April,2023,Q2,CUST-5936,Phoenix,Male,29,Sports,Resistance Bands,4,15.49,0,61.96,PayPal,Mobile App,Processing,2.7,TRUE
+ORD-10908,26-06-2023,June,2023,Q2,CUST-7456,Jacksonville,Male,48,Clothing,Jeans,3,17.89,0,53.67,Apple Pay,Email Campaign,Delivered,3.8,TRUE
+ORD-10909,24-07-2023,July,2023,Q3,CUST-5639,Seattle,Non-binary,64,Sports,Resistance Bands,3,461.38,0,1384.14,Apple Pay,Organic Search,Shipped,2.6,TRUE
+ORD-10910,02-04-2023,April,2023,Q2,CUST-7047,Philadelphia,Female,50,Home,Curtains,5,30.73,0.1,138.28,Credit Card,Organic Search,Shipped,3.4,FALSE
+ORD-10911,19-04-2023,April,2023,Q2,CUST-2521,Philadelphia,Female,59,Electronics,USB Hub,2,307.47,0,614.94,PayPal,Email Campaign,Delivered,1.6,FALSE
+ORD-10912,02-04-2023,April,2023,Q2,CUST-9476,Seattle,Male,47,Sports,Skipping Rope,1,167.7,0.05,159.31,Credit Card,Social Media,Delivered,3.7,TRUE
+ORD-10913,17-09-2023,September,2023,Q3,CUST-8449,New York,Female,59,Sports,Yoga Mat,2,201.63,0.1,362.93,Apple Pay,Email Campaign,Delivered,4.1,FALSE
+ORD-10914,19-08-2023,August,2023,Q3,CUST-8758,Jacksonville,Female,52,Sports,Water Bottle,1,368.13,0.2,294.5,Debit Card,Website,Delivered,4.1,FALSE
+ORD-10915,29-12-2023,December,2023,Q4,CUST-4237,Dallas,Non-binary,64,Other,Umbrella,1,102.98,0,102.98,Apple Pay,Email Campaign,Delivered,1.2,FALSE
+ORD-10916,03-11-2023,November,2023,Q4,CUST-5134,San Antonio,Female,61,Electronics,Bluetooth Speaker,4,284.25,0,1137,Debit Card,Website,Shipped,3.2,TRUE
+ORD-10917,02-06-2023,June,2023,Q2,CUST-2829,Philadelphia,Non-binary,20,Home,Bed Sheets,4,25.25,0,101,Google Pay,Email Campaign,Shipped,2,TRUE
+ORD-10918,10-09-2023,September,2023,Q3,CUST-5500,Philadelphia,Female,62,Other,Pen Set,2,440.17,0.15,748.29,Google Pay,Mobile App,Delivered,4.7,FALSE
+ORD-10919,08-11-2023,November,2023,Q4,CUST-2656,San Antonio,Non-binary,64,Electronics,Bluetooth Speaker,3,233.09,0,699.27,Credit Card,Social Media,Returned,4.7,FALSE
+ORD-10920,12-05-2023,May,2023,Q2,CUST-2298,Seattle,Female,25,Sports,Foam Roller,1,122.6,0.15,104.21,PayPal,Organic Search,Shipped,2,FALSE
+ORD-10921,22-12-2023,December,2023,Q4,CUST-7131,San Jose,Female,31,Other,Phone Stand,5,514.73,0,2573.65,Apple Pay,Social Media,Shipped,4,TRUE
+ORD-10922,14-12-2023,December,2023,Q4,CUST-1082,San Antonio,Male,19,Home,Rug,1,368.7,0,368.7,Apple Pay,Mobile App,Delivered,2.1,FALSE
+ORD-10923,30-12-2023,December,2023,Q4,CUST-2044,San Jose,Female,64,Other,Wallet,1,144.47,0,144.47,Google Pay,Email Campaign,Delivered,3.4,FALSE
+ORD-10924,25-06-2023,June,2023,Q2,CUST-6674,Seattle,Female,27,Other,Umbrella,4,558.98,0,2235.92,Apple Pay,Email Campaign,Delivered,1.8,TRUE
+ORD-10925,20-10-2023,October,2023,Q4,CUST-8971,Dallas,Female,23,Sports,Water Bottle,4,33.88,0.2,108.42,PayPal,Organic Search,Returned,2.5,FALSE
+ORD-10926,27-10-2023,October,2023,Q4,CUST-6761,San Jose,Female,44,Home,Curtains,4,32.3,0.1,116.28,Credit Card,Social Media,Delivered,3.2,FALSE
+ORD-10927,05-03-2023,March,2023,Q1,CUST-4576,Houston,Male,54,Clothing,Shorts,5,92.04,0.1,414.18,Debit Card,Mobile App,Delivered,4.5,FALSE
+ORD-10928,03-11-2023,November,2023,Q4,CUST-6950,Austin,Male,60,Other,Umbrella,3,454.5,0.05,1295.33,Debit Card,Organic Search,Delivered,3.1,FALSE
+ORD-10929,19-08-2023,August,2023,Q3,CUST-3910,San Antonio,Female,18,Clothing,Shorts,4,457.74,0,1830.96,Google Pay,Social Media,Delivered,4.1,TRUE
+ORD-10930,30-07-2023,July,2023,Q3,CUST-1475,San Jose,Male,26,Electronics,Earbuds,5,397.07,0.05,1886.08,Google Pay,Organic Search,Delivered,3,TRUE
+ORD-10931,09-11-2023,November,2023,Q4,CUST-8731,Austin,Male,41,Other,Sticky Notes,4,568.11,0,2272.44,Credit Card,Organic Search,Delivered,4.5,FALSE
+ORD-10932,23-08-2023,August,2023,Q3,CUST-4920,Chicago,Female,63,Other,Phone Stand,2,512.43,0,1024.86,PayPal,Social Media,Delivered,1.5,TRUE
+ORD-10933,17-12-2023,December,2023,Q4,CUST-4963,Boston,Male,47,Electronics,USB Hub,5,284.79,0,1423.95,Google Pay,Website,Shipped,4.2,FALSE
+ORD-10934,04-01-2023,January,2023,Q1,CUST-7657,Seattle,Non-binary,48,Clothing,Hoodie,4,437.4,0,1749.6,Apple Pay,Website,Shipped,4.1,FALSE
+ORD-10935,13-01-2023,January,2023,Q1,CUST-1979,Phoenix,Female,64,Other,Pen Set,5,393.55,0.1,1770.98,Credit Card,Social Media,Delivered,2.6,FALSE
+ORD-10936,24-10-2023,October,2023,Q4,CUST-2831,Jacksonville,Male,41,Sports,Dumbbells,1,100.4,0,100.4,Apple Pay,Social Media,Shipped,1.6,TRUE
+ORD-10937,22-12-2023,December,2023,Q4,CUST-9053,Boston,Male,34,Sports,Jump Rope,3,71.82,0.15,183.14,Debit Card,Social Media,Delivered,3.8,FALSE
+ORD-10938,13-03-2023,March,2023,Q1,CUST-5725,New York,Male,41,Sports,Water Bottle,5,176.05,0,880.25,Google Pay,Social Media,Delivered,3.9,FALSE
+ORD-10939,11-12-2023,December,2023,Q4,CUST-3106,Chicago,Non-binary,36,Clothing,Cap,3,293.04,0.05,835.16,Apple Pay,Social Media,Delivered,3.5,TRUE
+ORD-10940,13-05-2023,May,2023,Q2,CUST-9332,Jacksonville,Non-binary,43,Clothing,Cap,3,101.79,0,305.37,Apple Pay,Organic Search,Delivered,4.6,FALSE
+ORD-10941,13-07-2023,July,2023,Q3,CUST-8950,Austin,Male,51,Clothing,Cap,5,198.86,0,994.3,Apple Pay,Mobile App,Processing,2.9,FALSE
+ORD-10942,25-04-2023,April,2023,Q2,CUST-2959,Austin,Male,40,Electronics,Bluetooth Speaker,3,146.52,0,439.56,Apple Pay,Email Campaign,Delivered,3.3,TRUE
+ORD-10943,24-07-2023,July,2023,Q3,CUST-6398,Dallas,Male,35,Other,Sunglasses,2,227.68,0,455.36,Google Pay,Organic Search,Shipped,4.4,TRUE
+ORD-10944,12-05-2023,May,2023,Q2,CUST-3993,Jacksonville,Non-binary,33,Electronics,Webcam,5,320.93,0,1604.65,PayPal,Email Campaign,Shipped,1.7,FALSE
+ORD-10945,02-02-2023,February,2023,Q1,CUST-3171,Dallas,Female,21,Other,Watch,1,449.72,0.15,382.26,PayPal,Mobile App,Cancelled,2,FALSE
+ORD-10946,13-06-2023,June,2023,Q2,CUST-2196,Houston,Female,25,Sports,Dumbbells,5,530.76,0,2653.8,Apple Pay,Website,Shipped,2.9,TRUE
+ORD-10947,19-10-2023,October,2023,Q4,CUST-8041,Seattle,Male,64,Other,Sticky Notes,2,365,0,730,Apple Pay,Mobile App,Delivered,3.4,FALSE
+ORD-10948,20-11-2023,November,2023,Q4,CUST-9311,San Diego,Non-binary,36,Electronics,Wireless Charger,4,366.79,0.05,1393.8,Debit Card,Social Media,Delivered,4.5,TRUE
+ORD-10949,14-08-2023,August,2023,Q3,CUST-3984,San Diego,Male,38,Home,Toaster,5,309.29,0.15,1314.48,Google Pay,Email Campaign,Delivered,3,TRUE
+ORD-10950,15-08-2023,August,2023,Q3,CUST-9824,Seattle,Male,30,Electronics,Earbuds,3,70.32,0.2,168.77,Credit Card,Mobile App,Delivered,1.9,FALSE
+ORD-10951,09-11-2023,November,2023,Q4,CUST-3532,Philadelphia,Male,30,Home,Rug,4,75.21,0,300.84,Apple Pay,Mobile App,Delivered,4.4,TRUE
+ORD-10952,02-08-2023,August,2023,Q3,CUST-5413,Houston,Female,48,Home,Rug,4,397.29,0.2,1271.33,Debit Card,Social Media,Shipped,1.6,FALSE
+ORD-10953,21-07-2023,July,2023,Q3,CUST-1092,Boston,Female,21,Home,Bed Sheets,4,195.19,0.1,702.68,Apple Pay,Social Media,Shipped,3.6,TRUE
+ORD-10954,17-04-2023,April,2023,Q2,CUST-5193,Phoenix,Female,19,Sports,Water Bottle,1,493.84,0,493.84,Debit Card,Email Campaign,Shipped,4.2,FALSE
+ORD-10955,15-09-2023,September,2023,Q3,CUST-5488,Los Angeles,Male,33,Other,Phone Stand,2,481.52,0.1,866.74,PayPal,Social Media,Delivered,3.9,FALSE
+ORD-10956,28-10-2023,October,2023,Q4,CUST-2661,New York,Non-binary,39,Electronics,Earbuds,4,161.16,0.1,580.18,Debit Card,Organic Search,Delivered,2.5,FALSE
+ORD-10957,16-06-2023,June,2023,Q2,CUST-7779,Seattle,Male,27,Electronics,Webcam,2,530.3,0,1060.6,Google Pay,Social Media,Returned,3.3,TRUE
+ORD-10958,05-12-2023,December,2023,Q4,CUST-9700,Seattle,Female,62,Sports,Jump Rope,3,350.05,0.2,840.12,Credit Card,Mobile App,Delivered,4.1,TRUE
+ORD-10959,05-04-2023,April,2023,Q2,CUST-4730,San Diego,Female,39,Home,Bed Sheets,4,452.15,0,1808.6,PayPal,Social Media,Delivered,2,TRUE
+ORD-10960,07-09-2023,September,2023,Q3,CUST-9657,New York,Non-binary,41,Clothing,Yoga Pants,4,264.99,0.2,847.97,Credit Card,Organic Search,Shipped,2.7,TRUE
+ORD-10961,20-06-2023,June,2023,Q2,CUST-2237,San Jose,Male,53,Other,Wallet,5,302.83,0.1,1362.73,Credit Card,Organic Search,Shipped,1.6,TRUE
+ORD-10962,07-02-2023,February,2023,Q1,CUST-8060,Seattle,Female,47,Other,Travel Mug,5,395.35,0,1976.75,Apple Pay,Mobile App,Shipped,3.6,TRUE
+ORD-10963,21-12-2023,December,2023,Q4,CUST-8084,Denver,Male,43,Clothing,Cap,3,280.62,0.2,673.49,Google Pay,Social Media,Shipped,1,FALSE
+ORD-10964,13-05-2023,May,2023,Q2,CUST-6351,Dallas,Female,59,Electronics,iPhone Case,2,203.59,0,407.18,PayPal,Organic Search,Processing,4.7,TRUE
+ORD-10965,14-01-2023,January,2023,Q1,CUST-1646,Boston,Male,52,Clothing,T-Shirt,2,195.46,0,390.92,Debit Card,Website,Delivered,2.3,FALSE
+ORD-10966,19-05-2023,May,2023,Q2,CUST-4559,Boston,Female,19,Clothing,Hoodie,2,192.21,0.05,365.2,PayPal,Email Campaign,Delivered,1.5,FALSE
+ORD-10967,13-08-2023,August,2023,Q3,CUST-4369,Boston,Female,55,Electronics,Webcam,2,237.54,0.05,451.33,Credit Card,Website,Delivered,4.9,TRUE
+ORD-10968,06-11-2023,November,2023,Q4,CUST-6191,San Antonio,Male,31,Clothing,Hoodie,1,565.31,0.15,480.51,Credit Card,Organic Search,Delivered,2.4,FALSE
+ORD-10969,04-08-2023,August,2023,Q3,CUST-2639,Philadelphia,Female,37,Other,Pen Set,4,24.45,0.05,92.91,Credit Card,Email Campaign,Delivered,4.8,FALSE
+ORD-10970,21-05-2023,May,2023,Q2,CUST-6296,New York,Male,33,Clothing,Yoga Pants,4,527.43,0,2109.72,PayPal,Organic Search,Shipped,1,TRUE
+ORD-10971,18-04-2023,April,2023,Q2,CUST-5801,Philadelphia,Non-binary,44,Clothing,Dress,1,50.79,0.2,40.63,PayPal,Email Campaign,Processing,1.7,TRUE
+ORD-10972,12-09-2023,September,2023,Q3,CUST-7613,Austin,Female,34,Clothing,Sneakers,1,475.14,0,475.14,Google Pay,Social Media,Delivered,1.1,TRUE
+ORD-10973,15-03-2023,March,2023,Q1,CUST-1761,Dallas,Female,56,Home,Desk Lamp,4,35.02,0.2,112.06,Google Pay,Mobile App,Cancelled,1.6,TRUE
+ORD-10974,27-02-2023,February,2023,Q1,CUST-8609,San Antonio,Non-binary,46,Home,Blender,1,260.63,0,260.63,PayPal,Organic Search,Returned,4.2,TRUE
+ORD-10975,07-03-2023,March,2023,Q1,CUST-9847,Philadelphia,Non-binary,60,Home,Curtains,4,541.24,0,2164.96,Credit Card,Email Campaign,Delivered,3,TRUE
+ORD-10976,26-04-2023,April,2023,Q2,CUST-2553,Jacksonville,Female,36,Clothing,Hoodie,5,90.94,0,454.7,Google Pay,Website,Shipped,2,FALSE
+ORD-10977,09-12-2023,December,2023,Q4,CUST-9468,San Jose,Female,26,Clothing,Jacket,3,430.62,0.05,1227.27,Debit Card,Email Campaign,Delivered,2.5,TRUE
+ORD-10978,12-04-2023,April,2023,Q2,CUST-1234,Chicago,Non-binary,20,Other,Notebook,4,384.65,0.2,1230.88,PayPal,Mobile App,Returned,2.6,TRUE
+ORD-10979,18-11-2023,November,2023,Q4,CUST-7646,San Diego,Male,47,Other,Travel Mug,4,516.74,0,2066.96,Google Pay,Social Media,Processing,3.2,TRUE
+ORD-10980,11-05-2023,May,2023,Q2,CUST-8984,Boston,Non-binary,47,Home,Rug,3,212.29,0,636.87,Credit Card,Social Media,Delivered,4.1,FALSE
+ORD-10981,06-03-2023,March,2023,Q1,CUST-8494,Seattle,Male,25,Electronics,Smart Watch,4,390.74,0.1,1406.66,Google Pay,Social Media,Delivered,1.5,FALSE
+ORD-10982,16-09-2023,September,2023,Q3,CUST-9370,Houston,Male,61,Home,Curtains,4,338.68,0,1354.72,PayPal,Website,Delivered,1.8,FALSE
+ORD-10983,26-09-2023,September,2023,Q3,CUST-9735,Philadelphia,Non-binary,32,Other,Sticky Notes,2,344.29,0.1,619.72,Google Pay,Mobile App,Delivered,2.5,TRUE
+ORD-10984,19-03-2023,March,2023,Q1,CUST-7947,Seattle,Male,35,Clothing,Cap,2,508.29,0.2,813.26,Credit Card,Email Campaign,Delivered,2.2,FALSE
+ORD-10985,01-01-2023,January,2023,Q1,CUST-6105,Houston,Non-binary,57,Sports,Skipping Rope,3,94.63,0,283.89,Google Pay,Website,Delivered,1.2,FALSE
+ORD-10986,05-05-2023,May,2023,Q2,CUST-3612,Austin,Female,43,Clothing,T-Shirt,4,496.13,0.2,1587.62,Google Pay,Mobile App,Delivered,2,FALSE
+ORD-10987,05-03-2023,March,2023,Q1,CUST-3487,Houston,Female,27,Electronics,USB Hub,3,97.16,0.05,276.91,Debit Card,Social Media,Shipped,1,TRUE
+ORD-10988,03-11-2023,November,2023,Q4,CUST-8180,Phoenix,Male,52,Other,Watch,5,75.03,0.15,318.88,Google Pay,Email Campaign,Delivered,1.6,FALSE
+ORD-10989,27-02-2023,February,2023,Q1,CUST-7978,San Jose,Male,63,Home,Desk Lamp,4,505.22,0,2020.88,Apple Pay,Social Media,Shipped,1.9,TRUE
+ORD-10990,07-12-2023,December,2023,Q4,CUST-8085,San Antonio,Male,58,Electronics,Monitor,5,521.07,0,2605.35,Credit Card,Social Media,Delivered,4.4,FALSE
+ORD-10991,09-05-2023,May,2023,Q2,CUST-2361,New York,Male,63,Home,Rug,3,260.49,0.2,625.18,Apple Pay,Mobile App,Returned,3.3,TRUE
+ORD-10992,29-12-2023,December,2023,Q4,CUST-7157,San Jose,Non-binary,60,Other,Umbrella,3,75.82,0.2,181.97,Apple Pay,Website,Delivered,3.4,TRUE
+ORD-10993,04-07-2023,July,2023,Q3,CUST-7911,Seattle,Female,63,Other,Pen Set,1,580.54,0,580.54,Credit Card,Social Media,Delivered,3.6,FALSE
+ORD-10994,18-11-2023,November,2023,Q4,CUST-8074,Austin,Male,31,Sports,Knee Brace,5,36.81,0.05,174.85,Google Pay,Mobile App,Shipped,1.1,FALSE
+ORD-10995,22-08-2023,August,2023,Q3,CUST-5153,Philadelphia,Non-binary,40,Electronics,Wireless Charger,4,484.11,0.15,1645.97,Debit Card,Mobile App,Processing,2.1,TRUE
+ORD-10996,18-04-2023,April,2023,Q2,CUST-9966,Austin,Female,65,Home,Curtains,3,464.64,0,1393.92,Apple Pay,Social Media,Delivered,4.1,TRUE
+ORD-10997,27-04-2023,April,2023,Q2,CUST-6010,Los Angeles,Non-binary,23,Sports,Dumbbells,3,220.81,0.1,596.19,Apple Pay,Social Media,Delivered,3.5,TRUE
+ORD-10998,29-06-2023,June,2023,Q2,CUST-8172,Denver,Female,28,Sports,Jump Rope,3,515.75,0.05,1469.89,PayPal,Social Media,Delivered,1.1,TRUE
+ORD-10999,01-06-2023,June,2023,Q2,CUST-9818,Chicago,Female,57,Other,Watch,5,424.63,0.1,1910.84,Credit Card,Mobile App,Shipped,1.4,FALSE
+ORD-11000,10-03-2023,March,2023,Q1,CUST-2697,Seattle,Non-binary,36,Home,Air Purifier,3,326.7,0.05,931.09,Google Pay,Organic Search,Cancelled,4.9,FALSE

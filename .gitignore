@@ -1,0 +1,32 @@
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+ 
+# VS Code
+.vscode/
+ 
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ 
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+venv/
+env/
+ 
+# Jupyter
+.jupyter/
+ 
+# Logs
+*.log
+logs/
+ 
